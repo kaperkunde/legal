@@ -27,6 +27,14 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [hosting-tos-2026.5] — 2026-12-01
+
+**Effective date:** 1 December 2026
+
+- §12: if you connect your own mail server, mail your site sends through it is sent by you, under your provider's terms, and plek.je is not responsible for its delivery, limits or reputation
+
+---
+
 ## [hosting-tos-2026.4] — 2026-09-09
 
 **Effective date:** 9 September 2026

@@ -1,6 +1,6 @@
 # plek.je Terms of Service
 
-**Effective date:** 9 September 2026  
+**Effective date:** 1 December 2026  
 **Provider:** Kaperkunde, operating as **[plek.je](https://plek.je)**  
 **Website:** [https://plek.je](https://plek.je)  
 **KVK number:** 42061326  
@@ -186,7 +186,9 @@ Ghost supports newsletters through email providers such as Mailgun. Two options 
 
 **BYO Mailgun:** You set up, maintain, and contract directly with Mailgun or another email provider. In this case, the provider is a direct relationship between you and that third party, not a plek.je subprocessor.
 
-In both cases, you are responsible for your sending practices, newsletter content, recipient lists, and compliance with applicable law and your email provider’s terms of service. plek.je is not responsible for deliverability, inbox placement, spam-filter results, or third-party enforcement actions.
+**Your own mail server:** If you connect your own mail server, mail your site sends through it is sent by you, under your provider’s terms. Plek.je is not responsible for its delivery, limits or reputation.
+
+In every case, you are responsible for your sending practices, newsletter content, recipient lists, and compliance with applicable law and your email provider’s terms of service. plek.je is not responsible for deliverability, inbox placement, spam-filter results, or third-party enforcement actions.
 
 Email deliverability, inbox placement, spam-filter results, IP reputation, and third-party email availability are not guaranteed. Further email rules are in the [AUP](aup.md).
 
