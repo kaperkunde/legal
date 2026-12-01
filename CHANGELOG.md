@@ -40,6 +40,14 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.14] — 2026-12-01
+
+**Effective date:** 1 December 2026
+
+- §5.3: if you connect your own mail server to a hosted site, we store its login (password encrypted) and send the site's emails, newsletters if chosen, through it; your provider then processes your readers' addresses
+
+---
+
 ## [privacy-2026.13] — 2026-11-24
 
 **Effective date:** 24 November 2026

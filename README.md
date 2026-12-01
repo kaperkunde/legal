@@ -8,7 +8,7 @@ This repository is the source of truth for terms, privacy notices, and related p
 
 ## Current documents
 
-**Effective date: 24 November 2026**
+**Effective date: 1 December 2026**
 
 | Document | Description |
 |----------|-------------|
