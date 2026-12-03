@@ -27,9 +27,9 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 
 ---
 
-## [studyguild-privacy-2026.5] — 2026-12-02 (draft, not yet tagged)
+## [studyguild-privacy-2026.5] — 2026-12-03
 
-**Effective date:** 2 December 2026
+**Effective date:** 3 December 2026
 
 - New waiting list for accounts made while Study Guild is in testing, kept by Kaperkunde's Token
   Center: the address, whether it is verified, the name members see, the decision and its date;
@@ -37,7 +37,7 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
   account is let in, which mails are sent, and that accounts from before the list are not on it
 - The Token Center is named as Kaperkunde's own service, used for this alone, and not a
   subprocessor
-- How long an entry is kept: `TODO(owner)`
+- How long an entry is kept: deleted with the account (the app asks the Token Center to delete it); an application that is turned down is kept 12 months, then deleted automatically
 - Only adds information; nothing a member could rely on is taken away
 
 ---

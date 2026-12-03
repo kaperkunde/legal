@@ -40,14 +40,14 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
-## [privacy-2026.15] — 2026-12-02 (draft, not yet tagged)
+## [privacy-2026.15] — 2026-12-03
 
-**Effective date:** 2 December 2026
+**Effective date:** 3 December 2026
 
 - §2.5: AJ's waitlist, and accounts made with an invite or by a guest device, are now also
   recorded in the Token Center (address, whether verified, name, how the person joined, the
   decision); the administrator is emailed about each sign-up; the mails sent; retention row for
-  the entry, with the period left as `TODO(owner)`
+  the entry: deleted with the account, and 12 months for an application turned down
 - §5.4: the Token Center also keeps the waiting list, for AJ and Kaperkunde's other apps
 - Only adds information; nothing a user could rely on is taken away
 

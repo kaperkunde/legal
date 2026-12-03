@@ -1,6 +1,6 @@
 # Lore Spawner Privacy Notice
 
-**Effective date:** 2 December 2026  
+**Effective date:** 3 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -106,7 +106,7 @@ application is turned down.
 | Notifications the app has written for you | As long as the account — they are the record of what we told you, and the list in the app is where you read it |
 | A conversation with the AI about a world | Until you delete the conversation or the world, or close your account |
 | The record of what the AI has cost | As long as the account. It is the meter the spending cap is read from, so it outlives the world it was spent on |
-| Your waiting-list entry in the Token Center | For as long as the entry exists. **[TODO(owner): state how long a waiting-list entry is kept after the account is deleted, and after an application is turned down. Until decided, this notice says only what is true today: the entry is kept for as long as it exists.]** |
+| Your waiting-list entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | A device you turned notifications on in | Until you forget that device, or its push service tells us the browser is gone |
 | An invitation you sent | Until it is accepted, declined, or taken back |
 

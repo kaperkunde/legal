@@ -27,15 +27,15 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
-## [pcpgg-privacy-2026.3] — 2026-12-02 (draft, not yet tagged)
+## [pcpgg-privacy-2026.3] — 2026-12-03
 
-**Effective date:** 2 December 2026
+**Effective date:** 3 December 2026
 
 - The waitlist is now also kept by Kaperkunde's Token Center: address, whether verified, name,
   the answers to the form (what you hope to connect, kind of computer), how the person joined and
   the decision; the administrator is emailed about each entry; a sign-up with an invite is
   recorded there as let in; no mail if turned down; none of it touches the relay or an owner's PCP
-- How long an entry is kept there: `TODO(owner)`
+- How long an entry is kept: deleted with the account (the app asks the Token Center to delete it); an application that is turned down is kept 12 months, then deleted automatically
 - Only adds information; nothing an owner could rely on is taken away
 
 ---

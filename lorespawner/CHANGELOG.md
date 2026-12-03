@@ -27,9 +27,9 @@ submodule pointer bumped in the app before it reaches the site.
 
 ---
 
-## [lorespawner-privacy-2026.4] — 2026-12-02 (draft, not yet tagged)
+## [lorespawner-privacy-2026.4] — 2026-12-03
 
-**Effective date:** 2 December 2026
+**Effective date:** 3 December 2026
 
 - The waiting list for early access is now kept by Kaperkunde's Token Center: the address,
   whether it is verified, the display name, how the person joined, the decision and its date,
@@ -37,7 +37,7 @@ submodule pointer bumped in the app before it reaches the site.
   list and another that they are in, which may mention free tokens; no mail if turned down
 - The Token Center now knows a player by their account id rather than their display name, and
   keeps the verified email address of the account
-- How long an entry is kept: `TODO(owner)`
+- How long an entry is kept: deleted with the account (the app asks the Token Center to delete it); an application that is turned down is kept 12 months, then deleted automatically
 - Only adds information; nothing a player could rely on is taken away
 
 ---

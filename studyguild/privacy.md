@@ -1,6 +1,6 @@
 # Study Guild Privacy Notice
 
-**Effective date:** 2 December 2026  
+**Effective date:** 3 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -203,7 +203,7 @@ shows which are on, and what time they come at, in your own zone. We send no mar
 | A picture on a card or a banner | As long as any wording of the card, or the guild, points at it |
 | A picture uploaded but never put on a card | One day |
 | Reports you made about cards | As long as the card exists, and erased with your account if that comes first |
-| Your waiting-list entry in the Token Center | For as long as the entry exists. **[TODO(owner): state how long a waiting-list entry is kept after the account is deleted, and after an application is turned down. Until decided, this notice says only what is true today: the entry is kept for as long as it exists.]** |
+| Your waiting-list entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | Sign-in sessions | Thirty days from their last use; signing out ends one, a password reset ends all the others |
 | Emailed sign-in links | Ten minutes |
 | Password-reset links | One hour |

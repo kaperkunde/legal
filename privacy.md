@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 2 December 2026  
+**Effective date:** 3 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -208,7 +208,7 @@ Guests' phones load neither service.
 | A host's account, parties, and everything voted on and played in them | Until the host deletes the party, or the account, which deletes all of it at once |
 | The record of what the AI cost, and the host's AI choices | As long as the host's account |
 | The waitlist | Until the address is admitted and the account deleted, or until you ask us to remove it |
-| The waitlist entry in the Token Center | For as long as the entry exists. **[TODO(owner): state how long a waiting-list entry is kept after the account is deleted, and after an application is turned down. Until decided, this notice says only what is true today: the entry is kept for as long as it exists.]** |
+| The waitlist entry in the Token Center | Until the account is deleted, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | Chat messages | 90 days after each message was sent, then it is deleted, whether or not the party is still there |
 | A guest's name in a party, and their votes | As long as the host keeps the party or the account, or until the guest asks us to remove them |
 | A guest's device id and taste list, with no account | 90 days after the device was last used in AJ; then it is deleted |
