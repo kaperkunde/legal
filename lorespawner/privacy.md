@@ -1,6 +1,6 @@
 # Lore Spawner Privacy Notice
 
-**Effective date:** 24 November 2026  
+**Effective date:** 3 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -54,6 +54,12 @@ person reads it. That address is also where support requests go.
 - **What the AI has cost.** A line per call saying who it was for, which world it was about,
   what kind of work it was, and how many tokens it took. It is a meter, so that a runaway agent
   is visible and can be capped; it holds nothing of what was written.
+- **The waiting list.** While Lore Spawner is in closed testing, your place on the list for early
+  access is kept by Kaperkunde's Token Center (tokens.kaperkun.de), Kaperkunde's own service. It holds your email address and whether
+  you have verified it, your display name, how you joined, whether you are waiting, accepted or
+  turned down, and when. A second record sits in Lore Spawner itself: whether you are held back
+  or let in. Kaperkunde's administrator is emailed about each new sign-up, with that same
+  information, so somebody can decide.
 - **Tokens.** Your token balance, held by Kaperkunde's Token Center, and a record of each
   purchase and refund: when, the amount and the number of tokens. Your card details are never
   ours: they go to Stripe, which takes the payment.
@@ -84,8 +90,10 @@ whether you are currently here, rest on our legitimate interest in keeping the s
 secure, and quiet when it should be.
 
 We email you about your account (verification, password resets, sign-in links) and, while Lore
-Spawner is in closed testing, to tell you when there is room for you — which is the thing you
-signed up to be told.
+Spawner is in closed testing, to tell you that you are on the waiting list and, when somebody has
+let you in, that there is room for you — which is the thing you signed up to be told. That
+second mail may mention any free tokens that came with being let in. We do not mail you if an
+application is turned down.
 
 ---
 
@@ -98,6 +106,7 @@ signed up to be told.
 | Notifications the app has written for you | As long as the account — they are the record of what we told you, and the list in the app is where you read it |
 | A conversation with the AI about a world | Until you delete the conversation or the world, or close your account |
 | The record of what the AI has cost | As long as the account. It is the meter the spending cap is read from, so it outlives the world it was spent on |
+| Your waiting-list entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | A device you turned notifications on in | Until you forget that device, or its push service tells us the browser is gone |
 | An invitation you sent | Until it is accepted, declined, or taken back |
 
@@ -117,6 +126,12 @@ delivery network, no mail provider. The one thing that leaves the EU is what the
 is sent, which goes to [Anthropic](https://www.anthropic.com) in the United States through
 Kaperkunde's Token Center (see below). When you buy tokens, [Stripe](https://stripe.com) takes the
 payment and returns it if you ask for a refund.
+
+**The Token Center and your account id.** The Token Center knows you by your account id, a
+random identifier that does not change, rather than by your display name, so renaming yourself
+does not start a new token balance. It also keeps the email address of your account once it is
+verified, as it does for your tokens. The waiting list is part of the same service and is run by
+Kaperkunde alone: nobody outside Kaperkunde sees the list.
 
 **Push services, if you turn notifications on.** A notification to a browser has to travel
 through whoever made that browser — Google, Apple or Mozilla. They relay a message encrypted to

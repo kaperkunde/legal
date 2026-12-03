@@ -1,6 +1,6 @@
 # Study Guild Privacy Notice
 
-**Effective date:** 25 November 2026  
+**Effective date:** 3 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -105,6 +105,13 @@ yours or anybody else's, and nothing you need to keep private.
 - **Moderation.** If an account is suspended we keep that and the reason. Every moderation
   action (who acted, on which content, and why) is recorded. The record is kept for two years, and stays after the affected account is
   deleted, with the link to the member cleared.
+- **The waiting list.** While Study Guild is being tested, a new account waits to be let in. The
+  list is kept by Kaperkunde's Token Center (tokens.kaperkun.de), Kaperkunde's own service, and holds your email address and whether
+  you have verified it (at sign-up, you have not yet), your name as other members see it, that
+  you signed up, whether you are waiting, accepted or turned down, and when. A mark on your
+  account here says whether you are held back or let in. Kaperkunde's administrator is emailed
+  about each new sign-up. Accounts that existed before the waiting list were let in and are not
+  on it.
 - **Your age.** That you confirmed you are 16 or over, and when. No date of birth.
 - **Invitations.** Your invite link for each guild, and who joined through whose link. Both
   members can see that much: you see how many joined through yours, and the guild page tells a
@@ -170,7 +177,13 @@ duplicate log and the visit record rest on our legitimate interest in keeping th
 secure and worth using. An assistant you connect rests on your own choice to connect it. Nothing
 here is decided about you by a machine, apart from refusing a card that duplicates another.
 
-**Email.** We send two kinds. *Essential account mail* (the welcome, sign-in links, password
+**The waiting list.** The waiting list is there so that we can let people in a few at a time
+while Study Guild is tested; keeping your place on it rests on our legitimate interest in
+doing that, and on your having asked for an account. Until you are let in you can sign in and
+sign out, and nothing else.
+
+**Email.** We send two kinds. *Essential account mail* (the note that you are on the waiting
+list, the welcome once you are let in, sign-in links, password
 resets, and the explanation we owe you when we act on your content or account) goes with having
 an account. *Optional study notifications*, such as training reminders, streak notices and a
 single note after a month away, each have their own switch in Settings, and every one carries a
@@ -190,6 +203,7 @@ shows which are on, and what time they come at, in your own zone. We send no mar
 | A picture on a card or a banner | As long as any wording of the card, or the guild, points at it |
 | A picture uploaded but never put on a card | One day |
 | Reports you made about cards | As long as the card exists, and erased with your account if that comes first |
+| Your waiting-list entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | Sign-in sessions | Thirty days from their last use; signing out ends one, a password reset ends all the others |
 | Emailed sign-in links | Ten minutes |
 | Password-reset links | One hour |
@@ -208,6 +222,10 @@ Everything else goes when the account does.
 
 **We do not sell your data, share it, rent it, give it away, or hand it to advertisers, data
 brokers or AI training sets.**
+
+**Kaperkunde's Token Center, for the waiting list.** The list described under "What we hold" is
+kept by the Token Center (tokens.kaperkun.de), a service Kaperkunde runs itself. Study Guild
+uses it for nothing else. It is not a subprocessor: nobody outside Kaperkunde sees the list.
 
 **Everyone, for what is public.** What the first section lists as public is public, and the open
 web is the open web: search engines and other crawlers read public pages, as they can any page

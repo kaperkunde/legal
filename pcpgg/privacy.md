@@ -1,6 +1,6 @@
 # pcp.gg Privacy Notice
 
-**Effective date:** 6 October 2026  
+**Effective date:** 3 December 2026  
 **Controller:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -71,7 +71,13 @@ the promise ends.
   connected and was last seen.
 - **The waitlist.** If you joined it: your email address, and, if you gave them, your name, what
   you hope to connect and which kind of computer you use; when you joined and when you were sent
-  an invite.
+  an invite. The list is kept in two places: here, and in Kaperkunde's Token Center (tokens.kaperkun.de), Kaperkunde's
+  own service, which holds the address, whether it is verified (a form entry is not), the name,
+  your answers to the form (what you hope to connect and which kind of computer), how you joined,
+  and the decision with its date. Kaperkunde's administrator is emailed about each new entry and
+  decides there; being let in sends you an invite. Somebody who signs up with an invite is
+  recorded there too, as let in. None of this involves your PCP or what passes between it and
+  your assistants.
 - **Invites.** An invite sent to you records your email address, so only you can use it.
 - **Apps you allow, once the pcp.gg app is available.** Which app you allowed, for which PCP,
   when, when it was last used, and whether you disconnected it. Never the PCP token you give it.
@@ -115,7 +121,9 @@ waitlist is there because you asked to be told when there is room. The relay's l
 records and the rate limits rest on our legitimate interest in keeping the service up, secure
 and worth using.
 
-We email you about your account: that you are on the waitlist, your invite, and password resets.
+We email you about your account: that you are on the waitlist, your invite (which is the mail
+telling you that you are let in), and password resets. We do not mail you if an application is
+turned down.
 Mail goes out from a mail server Kaperkunde runs itself. We send no marketing mail.
 
 ---
@@ -130,6 +138,7 @@ Mail goes out from a mail server Kaperkunde runs itself. We send no marketing ma
 | Sign-in sessions | Seven days from their last use; signing out ends one, a password reset ends all of them |
 | Password-reset links | One hour |
 | A waitlist entry | Until you have an account, or ask to be taken off; at the latest when the waitlist closes |
+| A waitlist entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | An invite sent to your address | As long as the account made with it, or until it expires unused |
 | An app you allowed | Until the account goes; disconnecting stops it at once, and only the record that you once allowed it remains |
 | The relay's log of connects and disconnects | Until the server's logs are rotated |
