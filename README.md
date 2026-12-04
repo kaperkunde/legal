@@ -161,6 +161,14 @@ the words.
 The package is published as `UNLICENSED`: it is public so the products can install it without a
 token, but the documents remain Kaperkunde's, and publishing them grants no right to reuse them.
 
+**A tag must exist before the publish run that should carry it.** The manifest reads the tags at
+publish time, so a run that starts before a document's release tag exists publishes a manifest
+naming the previous tag, and that version is never rewritten (a version already published is
+skipped). Tag the merge commit as soon as the pull request is merged, and the next commit on
+`main` publishes the manifest with the new tag; or tag the pull request's head before merging, so
+the merge's own run already sees it, provided the tag points at a commit that stays in `main`'s
+history (a plain merge commit keeps it).
+
 The changelogs and the tooling are not in the package. Run `node scripts/manifest.mjs` in a
 full clone to see the manifest a commit would publish.
 
