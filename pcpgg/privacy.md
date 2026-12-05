@@ -1,6 +1,6 @@
 # pcp.gg Privacy Notice
 
-**Effective date:** 3 December 2026  
+**Effective date:** 5 December 2026  
 **Controller:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -78,7 +78,15 @@ the promise ends.
   decides there; being let in sends you an invite. Somebody who signs up with an invite is
   recorded there too, as let in. None of this involves your PCP or what passes between it and
   your assistants.
-- **Invites.** An invite sent to you records your email address, so only you can use it.
+- **Invites.** An invite sent to you records your email address, so only you can use it. Invites
+  and invite codes are now kept by Kaperkunde's Token Center (tokens.kaperkun.de), Kaperkunde's own
+  service: a personal invite keeps your address there until it is used, or for 30 days after it
+  ends, and then the address is cleared. The Token Center also records which code let an account
+  in, and when; pcp.gg keeps the code as it was typed on the account. When Kaperkunde's
+  administrator sends an invite by mail, the Token Center asks pcp.gg to send it, so the mail
+  still goes out from pcp.gg's own mail server; the address is passed to pcp.gg for that and the
+  Token Center sends nothing itself. The administrator sees these records in the Token Center,
+  with a weekly summary of counts per campaign.
 - **Apps you allow, once the pcp.gg app is available.** Which app you allowed, for which PCP,
   when, when it was last used, and whether you disconnected it. Never the PCP token you give it.
 - **The relay's own log.** One line each time a PCP connects or disconnects, naming the
@@ -140,6 +148,9 @@ Mail goes out from a mail server Kaperkunde runs itself. We send no marketing ma
 | A waitlist entry | Until you have an account, or ask to be taken off; at the latest when the waitlist closes |
 | A waitlist entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | An invite sent to your address | As long as the account made with it, or until it expires unused |
+| The address of a personal invite, in the Token Center | Cleared once the invite is used, or 30 days after it ends |
+| The record of which invite code let an account in, in the Token Center | Until you delete your account, which deletes it |
+| Daily totals of sign-ups per campaign, which name nobody | Without end |
 | An app you allowed | Until the account goes; disconnecting stops it at once, and only the record that you once allowed it remains |
 | The relay's log of connects and disconnects | Until the server's logs are rotated |
 | The web server's request log | Until the server's logs are rotated |

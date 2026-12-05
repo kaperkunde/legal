@@ -27,6 +27,20 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
+## [pcpgg-privacy-2026.4] — 2026-12-05
+
+**Effective date:** 5 December 2026
+
+- Invites and invite codes are now kept by Kaperkunde's Token Center: a personal invite's address
+  is cleared once it is used or 30 days after it ends; the code that let an account in is
+  recorded; invites sent by mail are still sent from pcp.gg's own mail server, at the Token
+  Center's request; the administrator sees the records, with a weekly summary of counts
+- How long: the record of which code let an account in goes with the account; daily totals that
+  name nobody are kept
+- Only adds information; nothing a user could rely on is taken away
+
+---
+
 ## [pcpgg-privacy-2026.3] — 2026-12-03
 
 **Effective date:** 3 December 2026

@@ -27,6 +27,20 @@ submodule pointer bumped in the app before it reaches the site.
 
 ---
 
+## [lorespawner-privacy-2026.5] — 2026-12-05
+
+**Effective date:** 5 December 2026
+
+- Invite codes and friend invitations are now recorded by Kaperkunde's Token Center: which code
+  or whose invitation let a player in, whether a player may let friends in and how many, seen by
+  the administrator with a weekly summary of counts
+- How long: the record of what let you in goes with your account; the record that you let a
+  friend in stays after you delete your account with your name taken off; daily totals that name
+  nobody are kept
+- Only adds information; nothing a user could rely on is taken away
+
+---
+
 ## [lorespawner-privacy-2026.4] — 2026-12-03
 
 **Effective date:** 3 December 2026

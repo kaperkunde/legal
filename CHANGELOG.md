@@ -40,6 +40,17 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.16] — 2026-12-05
+
+**Effective date:** 5 December 2026
+
+- §2.5: AJ's invite codes are now checked and recorded by the Token Center: which code let a host
+  in, a personal code's address until used or 30 days after it ends, the administrator's weekly
+  summary of counts; retention rows for each; §5.4 names the invite codes beside the waiting list
+- Only adds information; nothing a user could rely on is taken away
+
+---
+
 ## [privacy-2026.15] — 2026-12-03
 
 **Effective date:** 3 December 2026
