@@ -1,6 +1,6 @@
 # Study Guild Privacy Notice
 
-**Effective date:** 3 December 2026  
+**Effective date:** 5 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -115,7 +115,17 @@ yours or anybody else's, and nothing you need to keep private.
 - **Your age.** That you confirmed you are 16 or over, and when. No date of birth.
 - **Invitations.** Your invite link for each guild, and who joined through whose link. Both
   members can see that much: you see how many joined through yours, and the guild page tells a
-  visitor who invited them.
+  visitor who invited them. These are kept by Kaperkunde's Token Center (tokens.kaperkun.de),
+  Kaperkunde's own service, which holds your link, the guild it is for, the guild's name, your
+  member id and the member id of everyone who joined through it, when they joined, whether they
+  have trained for seven days (which is when the link credits you), and whether it was credited.
+  A friend who opens your link skips the waiting list. Kaperkunde's administrator sees these
+  records in the Token Center, with a weekly summary of counts per campaign. An invite code
+  from Kaperkunde itself, typed at sign-up or on the waiting page, is recorded there the same
+  way, as the code that let that account in.
+- **What an invitation earns you.** When a friend you invited has studied for seven days, the
+  Token Center tells Study Guild, and Study Guild adds 50 XP to you, at most ten times a month,
+  and gives your friend one streak freeze on their first such invitation.
 - **Notifications.** For each kind of optional email, whether it is on, and when we last sent it
   to you, so you never get two; for streak notices, what was offered to you and whether you
   declined it. The last day you visited is kept so that we do not nag you when you have just
@@ -208,7 +218,9 @@ shows which are on, and what time they come at, in your own zone. We send no mar
 | Emailed sign-in links | Ten minutes |
 | Password-reset links | One hour |
 | The invitation cookie | Thirty days, or until you join the guild it was for |
-| Who joined through whose invite link | As long as both accounts |
+| Who joined through whose invite link, in the Token Center | As long as both accounts: deleting an account deletes its links and the invitations it received; invitations it made stay, with the name taken off |
+| The invite code an account came in with | Until the account is deleted |
+| Daily totals of sign-ups per campaign, which name nobody | Without end |
 | An assistant's access | Until you disconnect it, reset your password or prove your address for the first time, or while your account is suspended. Its access tokens last an hour and its refresh tokens sixty days; disconnecting stops it at once, whatever it still holds |
 | Moderation records (who acted, on what, why) | Two years |
 | Application logs | Limited by size (about 30 MB per container, oldest lines overwritten first) and gone when the app is next deployed; no fixed period |
@@ -223,9 +235,10 @@ Everything else goes when the account does.
 **We do not sell your data, share it, rent it, give it away, or hand it to advertisers, data
 brokers or AI training sets.**
 
-**Kaperkunde's Token Center, for the waiting list.** The list described under "What we hold" is
-kept by the Token Center (tokens.kaperkun.de), a service Kaperkunde runs itself. Study Guild
-uses it for nothing else. It is not a subprocessor: nobody outside Kaperkunde sees the list.
+**Kaperkunde's Token Center, for the waiting list and invitations.** The list and the invitation
+records described under "What we hold" are kept by the Token Center (tokens.kaperkun.de), a
+service Kaperkunde runs itself. Study Guild uses it for nothing else. It is not a subprocessor:
+nobody outside Kaperkunde sees them.
 
 **Everyone, for what is public.** What the first section lists as public is public, and the open
 web is the open web: search engines and other crawlers read public pages, as they can any page
@@ -325,8 +338,8 @@ yours that nobody else has studied, voted on or edited goes with you. "Studied, 
 edited" means another member's progress, review or vote, or an edit by another member. A guild you founded
 stays without a founder, and is erased only if nothing of anyone else remains in it. Banners
 nobody else backs, and uploads no surviving card uses, are erased; banners others back and
-uploads on surviving cards stay, with your name taken off. Referrals you made stay, credited to
-no one. Deleted data may remain in the server snapshots until they expire, about seven days later.
+uploads on surviving cards stay, with your name taken off. Invitations you made stay in the
+Token Center, credited to no one. Deleted data may remain in the server snapshots until they expire, about seven days later.
 
 ---
 

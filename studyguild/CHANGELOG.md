@@ -27,6 +27,22 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 
 ---
 
+## [studyguild-privacy-2026.6] — 2026-12-05
+
+**Effective date:** 5 December 2026
+
+- Invite links and who joined through them are now kept by Kaperkunde's Token Center instead of
+  Study Guild; a friend who opens a link skips the waiting list; the administrator sees the
+  records, with a weekly summary of counts; an invite code from Kaperkunde is recorded as the code
+  that let an account in
+- What an invitation earns: 50 XP once the friend has studied for seven days, at most ten a month,
+  and one streak freeze for the friend
+- How long: as long as both accounts; deleting an account deletes its links and the invitations
+  it received, those it made stay with the name taken off; daily totals that name nobody are kept
+- Only adds information; nothing a user could rely on is taken away
+
+---
+
 ## [studyguild-privacy-2026.5] — 2026-12-03
 
 **Effective date:** 3 December 2026

@@ -1,6 +1,6 @@
 # Lore Spawner Privacy Notice
 
-**Effective date:** 3 December 2026  
+**Effective date:** 5 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -60,6 +60,13 @@ person reads it. That address is also where support requests go.
   turned down, and when. A second record sits in Lore Spawner itself: whether you are held back
   or let in. Kaperkunde's administrator is emailed about each new sign-up, with that same
   information, so somebody can decide.
+- **Invite codes, and friends let in.** If you let somebody in with an invite code, or a friend
+  you invited or asked to beta-read a story is let in past the waiting list, Kaperkunde's Token
+  Center records which code, or whose invitation, it was: the code, your account id and your
+  friend's account id, how they were let in, and when. It also records whether you may let
+  friends in at all, and how many. It holds no address or name for this: the waiting-list entry
+  above does. Kaperkunde's administrator sees these records in the Token Center, with a weekly
+  summary of counts per campaign, and may switch the permission on or off for you.
 - **Tokens.** Your token balance, held by Kaperkunde's Token Center, and a record of each
   purchase and refund: when, the amount and the number of tokens. Your card details are never
   ours: they go to Stripe, which takes the payment.
@@ -75,6 +82,10 @@ signed in, which is why you have never been asked to dismiss a cookie banner her
 Inviting a friend means giving us their email address so we can send them one invitation. We use
 it for that and nothing else, we do not add it to any list, and if they decline — or never
 answer — the invitation can be taken back, which deletes the address with it.
+
+When the person you invited accepts, and you have been given the permission to let friends in,
+the Token Center records that they were let in by you (see "What we hold"). Lore Spawner sends
+the invitation mail itself; the Token Center never mails the person you invited.
 
 If you got an invitation from us and had never heard of Lore Spawner, that is where your address
 came from, and **privacy@kaperkun.de** will remove it on request.
@@ -109,6 +120,9 @@ application is turned down.
 | Your waiting-list entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | A device you turned notifications on in | Until you forget that device, or its push service tells us the browser is gone |
 | An invitation you sent | Until it is accepted, declined, or taken back |
+| The record of which invite code, or whose invitation, let you in, in the Token Center | Until you delete your account, which deletes it with the waiting-list entry |
+| The record that you let a friend in, in the Token Center | After you delete your account it stays, with your name taken off |
+| Daily totals of sign-ups per app and campaign, which name nobody | Without end |
 
 Everything else goes when the account does.
 
@@ -131,7 +145,7 @@ payment and returns it if you ask for a refund.
 random identifier that does not change, rather than by your display name, so renaming yourself
 does not start a new token balance. It also keeps the email address of your account once it is
 verified, as it does for your tokens. The waiting list is part of the same service and is run by
-Kaperkunde alone: nobody outside Kaperkunde sees the list.
+Kaperkunde alone: nobody outside Kaperkunde sees the list, the invite codes or who let whom in.
 
 **Push services, if you turn notifications on.** A notification to a browser has to travel
 through whoever made that browser — Google, Apple or Mozilla. They relay a message encrypted to

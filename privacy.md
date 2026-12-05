@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 3 December 2026  
+**Effective date:** 5 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -117,6 +117,13 @@ code, give a name for the party, and have no account.
   Kaperkunde's administrator can decide in one place. The administrator is emailed about each
   new sign-up. We mail you that you are on the list and that you are let in, which may mention
   free tokens, and not if an application is turned down.
+- **Invite codes.** An invite code typed at sign-up is checked by the Token Center, which records
+  which code let the host in and when, against the same entry. It holds no address of its own for
+  that unless the code was made for one address: such a personal code keeps that address until it
+  is used, or for 30 days after it ends. AJ keeps the code as typed on the host's account.
+  Kaperkunde's administrator sees these records in the Token Center, with a weekly summary of
+  counts per campaign. A guest who joins a party from a device, with no account, is not asked
+  for a code.
 - **Parties.** Each party's name, what the host told the DJ, the artists and genres the host ruled
   out, the party's settings and join code, and which device is playing the music (a random id
   and the label the device gave itself).
@@ -209,6 +216,9 @@ Guests' phones load neither service.
 | The record of what the AI cost, and the host's AI choices | As long as the host's account |
 | The waitlist | Until the address is admitted and the account deleted, or until you ask us to remove it |
 | The waitlist entry in the Token Center | Until the account is deleted, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
+| Which invite code let a host in, in the Token Center | Until the account is deleted, which deletes it with the entry |
+| The address of a personal invite code, in the Token Center | Cleared once the code is used, or 30 days after it ends |
+| Daily totals of sign-ups per campaign, which name nobody | Without end |
 | Chat messages | 90 days after each message was sent, then it is deleted, whether or not the party is still there |
 | A guest's name in a party, and their votes | As long as the host keeps the party or the account, or until the guest asks us to remove them |
 | A guest's device id and taste list, with no account | 90 days after the device was last used in AJ; then it is deleted |
@@ -325,7 +335,7 @@ The **Token Center** (tokens.kaperkun.de) is Kaperkunde's own service, which run
 for Kaperkunde's apps and holds each host's token balance; it is not a subprocessor. It passes
 each call to the provider above, and keeps the host's account id and verified email address, and
 a record of each call and what it cost, so the balance can be charged. It also keeps the waiting
-list described in §2.5, and Kaperkunde's other apps use it for theirs.
+list and the invite codes described in §2.5, and Kaperkunde's other apps use it for theirs.
 
 **Reached on your behalf, and not processors of ours:**
 
