@@ -40,6 +40,25 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.17] — 2026-12-05
+
+**Effective date:** 5 December 2026
+
+- §3, "Website analytics": says what Kaperkunde's own websites now record (page, referring site,
+  campaign tag, invite or referral code when a link carried one, device class with browser and
+  operating system, approximate country, a daily visitor number from a hashed IP address); that it is
+  kept in the Token Center on Kaperkunde's own server; that individual rows are kept for 14 months
+  and daily totals that identify nobody indefinitely; that Do Not Track and Global Privacy Control
+  are honoured; and that a code is removed from the statistics when its owner's account is deleted
+- §3: the IP address and user agent are read on the site's server and never sent to the Token Center;
+  no cookie, only the browser tab's session storage; the GeoLite2 paragraph is unchanged
+- A product's own notice still says whether it takes part; those notices change when each product
+  starts measuring
+- Adds information about statistics already collected on the websites; nothing a user could rely on
+  is taken away
+
+---
+
 ## [privacy-2026.16] — 2026-12-05
 
 **Effective date:** 5 December 2026
