@@ -1,6 +1,6 @@
 # Lore Spawner Privacy Notice
 
-**Effective date:** 5 December 2026  
+**Effective date:** 7 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -73,9 +73,25 @@ person reads it. That address is also where support requests go.
 - **Ordinary server logs.** Requests to the site, with IP address and timestamp, kept briefly so
   we can fix things that break and stop people abusing the service.
 
-That is the whole list. There is no analytics, no advertising, no tracking pixel and no
-profiling of you anywhere in Lore Spawner. The only cookies we set are the ones that keep you
-signed in, which is why you have never been asked to dismiss a cookie banner here.
+- **Usage statistics.** Kaperkunde counts how Lore Spawner's pages are used, signed-in pages
+  included. For each page opened we record which page it was, with any name, number or token in
+  the address taken out (a universe is counted as "a universe", never as yours), the site that sent
+  you, any campaign tag and invite or referral code the link carried, whether the device is a
+  desktop, mobile or tablet, its browser and operating system, the approximate country, and a
+  visitor number made from a hashed IP address that changes every day. The IP address itself is
+  not kept, and your name, email address and account are never part of a statistics record, so
+  the statistics cannot tell which player a visit was. They are kept in Kaperkunde's own Token
+  Center, on Kaperkunde's own server, and used by Kaperkunde alone, to see what to fix and
+  build next; they are never sold or given to anyone. Individual records are kept for 14 months;
+  daily totals that name nobody are kept indefinitely. We rely on our legitimate interest in
+  understanding how the service is used, which is why we ask for no consent. If your browser
+  sends Do Not Track or Global Privacy Control, nothing is recorded about your visit. An invite or
+  referral code is removed from the statistics when the account that owns it is deleted.
+
+That is the whole list. There is no advertising, no tracking pixel, no profiling of you and no
+analytics service run by anyone else in Lore Spawner. The statistics above set no cookie and
+keep nothing in your browser. The only cookies we set are the ones that keep you signed in, which
+is why you have never been asked to dismiss a cookie banner here.
 
 ### If somebody invites you
 
@@ -135,7 +151,7 @@ brokers or AI training sets.**
 
 **Three processors.** Lore Spawner runs on servers rented from [Hetzner](https://www.hetzner.com),
 in the European Union. Everything else the service is made of — the database, the API, the mail
-server — is Kaperkunde's own software running on those servers. No analytics service, no content
+server — is Kaperkunde's own software running on those servers. No outside analytics service, no content
 delivery network, no mail provider. The one thing that leaves the EU is what the AI at the fire
 is sent, which goes to [Anthropic](https://www.anthropic.com) in the United States through
 Kaperkunde's Token Center (see below). When you buy tokens, [Stripe](https://stripe.com) takes the

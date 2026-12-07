@@ -27,6 +27,25 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
+## [pcpgg-privacy-2026.5] — 2026-12-07
+
+**Effective date:** 7 December 2026
+
+- Usage statistics: Kaperkunde counts how pcp.gg's website is used, signed-in pages included: the page with any name, number or
+  token in the address taken out, the referring site, campaign tag, invite or referral code from a
+  link, device class with browser and operating system, approximate country, and a daily-changing
+  visitor number from a hashed IP address; no raw IP address, no account or name, no cookie and
+  nothing kept in the browser
+- Kept in Kaperkunde's own Token Center on its own server, used by Kaperkunde alone and never sold;
+  individual records 14 months, daily totals that name nobody indefinitely; legitimate interest, so
+  no consent is asked; Do Not Track and Global Privacy Control are honoured; an invite or referral
+  code is removed from the statistics when its owner's account is deleted
+- pcp.gg's relay and the connections it carries are never measured
+- Adds information about statistics that begin to be collected; nothing a user could rely on is
+  taken away
+
+---
+
 ## [pcpgg-privacy-2026.4] — 2026-12-05
 
 **Effective date:** 5 December 2026
