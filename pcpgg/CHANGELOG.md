@@ -31,7 +31,7 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 **Effective date:** 7 December 2026
 
-- Usage statistics: Kaperkunde counts how pcp.gg's website are used, signed-in pages included: the page with any name, number or
+- Usage statistics: Kaperkunde counts how pcp.gg's website is used, signed-in pages included: the page with any name, number or
   token in the address taken out, the referring site, campaign tag, invite or referral code from a
   link, device class with browser and operating system, approximate country, and a daily-changing
   visitor number from a hashed IP address; no raw IP address, no account or name, no cookie and

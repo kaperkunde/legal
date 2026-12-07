@@ -44,7 +44,7 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 **Effective date:** 7 December 2026
 
-- §2.5 (AJ): the statement that AJ has no analytics is replaced by AJ's usage statistics: counts how AJ's pages are used, signed-in pages included: the page with any name, number or
+- §2.5 (AJ): the statement that AJ has no analytics is replaced by AJ's usage statistics: Kaperkunde counts how AJ's pages are used, signed-in pages included: the page with any name, number or
   token in the address taken out, the referring site, campaign tag, invite or referral code from a
   link, device class with browser and operating system, approximate country, and a daily-changing
   visitor number from a hashed IP address; no raw IP address, no account or name, no cookie and
