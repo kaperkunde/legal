@@ -1,6 +1,6 @@
 # Study Guild Privacy Notice
 
-**Effective date:** 5 December 2026  
+**Effective date:** 7 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -138,8 +138,24 @@ yours or anybody else's, and nothing you need to keep private.
   a mail error, an email address. There is no access log of requests, and the logs are not sent
   to any other service.
 
-That is the whole list. There is no analytics, no advertising, no tracking pixel and no
-profiling of you anywhere in Study Guild.
+- **Usage statistics.** Kaperkunde counts how Study Guild's pages are used, signed-in pages
+  included. For each page opened we record which page it was, with any name, number or token in
+  the address taken out (a deck or a training session is counted as "a deck" or "a session",
+  never as yours), the site that sent you, any campaign tag and any invite or referral code the
+  link carried, whether the device is a desktop, mobile or tablet, its browser and operating
+  system, the approximate country, and a visitor number made from a hashed IP address that
+  changes every day. The IP address itself is not kept, and your name, email address and account
+  are never part of a statistics record, so the statistics cannot tell which member a visit was.
+  They are kept in Kaperkunde's own Token Center, on Kaperkunde's own server, and used by
+  Kaperkunde alone, to see what to fix and build next; they are never sold or given to anyone.
+  Individual records are kept for 14 months; daily totals that name nobody are kept
+  indefinitely. We rely on our legitimate interest in understanding how the service is used,
+  which is why we ask for no consent. If your browser sends Do Not Track or Global Privacy
+  Control, nothing is recorded about your visit. An invite or referral code is removed from the
+  statistics when the account that owns it is deleted.
+
+That is the whole list. There is no advertising, no tracking pixel, no profiling of you and no
+analytics service run by anyone else in Study Guild.
 
 ### Cookies
 
@@ -152,7 +168,7 @@ Study Guild sets two kinds of cookie, both its own and neither used to track you
   and is removed when you join or after thirty days, whichever comes first.
 
 We ask for no consent because neither cookie is used for analytics or advertising and neither is
-shared with anyone. If you do not want the invitation remembered, clear your cookies, or do not
+shared with anyone. (The usage statistics above set no cookie of their own.) If you do not want the invitation remembered, clear your cookies, or do not
 open the link.
 
 ### Pictures on cards and banners
@@ -248,7 +264,7 @@ detail and your private settings never leave the database.
 **One processor for the servers.** Study Guild runs on servers rented from
 [Hetzner](https://www.hetzner.com), in Falkenstein, Germany. Everything else the service is made
 of (the database, the pictures, the mail server that sends your sign-in links and notifications)
-is Kaperkunde's own software running on those servers. No analytics service, no content
+is Kaperkunde's own software running on those servers. No outside analytics service, no content
 delivery network, no mail provider.
 
 **Backups.** Hetzner takes automatic snapshots of the server, which include the database and

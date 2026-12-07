@@ -1,6 +1,6 @@
 # pcp.gg Privacy Notice
 
-**Effective date:** 5 December 2026  
+**Effective date:** 7 December 2026  
 **Controller:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -100,10 +100,27 @@ the promise ends.
   encrypted connections to your name that carry what your assistant and your PCP say to each
   other: those are handed to the relay unopened, as above.
 
-That is the whole list. pcp.gg's own code keeps no log of requests or connections.
-There is no analytics, no advertising, no tracking pixel and no profiling of you anywhere in
-pcp.gg. The only cookie pcp.gg sets is the one that keeps you signed in, which is why you have
-never been asked to dismiss a cookie banner here.
+- **Usage statistics of pcp.gg's own pages.** Kaperkunde counts how pcp.gg's website is used,
+  signed-in pages included. For each page opened we record which page it was, with any name,
+  number or token in the address taken out, the site that sent you, any campaign tag and invite
+  or referral code the link carried, whether the device is a desktop, mobile or tablet, its
+  browser and operating system, the approximate country, and a visitor number made from a hashed
+  IP address that changes every day. The IP address itself is not kept, and your name, email
+  address and account are never part of a statistics record. They are kept in Kaperkunde's own
+  Token Center, on Kaperkunde's own server, and used by Kaperkunde alone; they are never sold or
+  given to anyone. Individual records are kept for 14 months; daily totals that name nobody are
+  kept indefinitely. We rely on our legitimate interest in understanding how the website is
+  used, which is why we ask for no consent. If your browser sends Do Not Track or Global Privacy
+  Control, nothing is recorded about your visit. An invite or referral code is removed from the
+  statistics when the account that owns it is deleted. This covers pcp.gg's pages only: the
+  encrypted connections to your name that carry what your assistant and your PCP say to each
+  other are never measured, and pcp.gg learns nothing about them.
+
+That is the whole list. pcp.gg's own code keeps no log of requests or connections beyond the
+statistics above. There is no advertising, no tracking pixel and no profiling of you anywhere in
+pcp.gg. The statistics set no cookie and keep nothing in your browser. The only cookie pcp.gg
+sets is the one that keeps you signed in, which is why you have never been asked to dismiss a
+cookie banner here.
 
 ### Rate limits
 
@@ -169,7 +186,7 @@ brokers or AI training sets.**
 **One processor for the servers.** pcp.gg runs on a server rented from
 [Hetzner](https://www.hetzner.com), in Germany. Everything the service is made of — the site,
 the database, the relay, the proxy in front of them and the mail server that sends your invite
-and reset links — is software Kaperkunde runs itself on that server. No analytics service, no content delivery network, no
+and reset links — is software Kaperkunde runs itself on that server. No outside analytics service, no content delivery network, no
 mail provider, and nothing in front of the relay that could open a connection to your name.
 
 **Certificate Transparency logs, for your name.** Once your PCP has a certificate for your name,

@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 5 December 2026  
+**Effective date:** 7 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -156,8 +156,24 @@ code, give a name for the party, and have no account.
   sessions, AJ's own code keeps no record of internet addresses; it counts requests per address
   in memory, for a minute, to stop floods.
 
-There is no analytics, advertising, tracking or profiling in AJ beyond the guest's taste list
-above, which exists only so the DJ plays what the room likes.
+- **Usage statistics.** Kaperkunde counts how AJ's pages are used, signed-in and party pages
+  included. For each page opened we record which page it was, with any party code, name, number
+  or token in the address taken out, the site that sent the visitor, any campaign tag and invite
+  or referral code the link carried, whether the device is a desktop, mobile or tablet, its
+  browser and operating system, the approximate country, and a visitor number made from a hashed
+  IP address that changes every day. The IP address itself is not kept, and no host or guest
+  name, email address, account or device id is part of a statistics record. They are kept
+  in Kaperkunde's own Token Center, on Kaperkunde's own server, and used by Kaperkunde alone;
+  they are never sold or given to anyone. Individual records are kept for 14 months; daily totals
+  that name nobody are kept indefinitely. The legal basis is our legitimate interest in
+  understanding how AJ is used, so no consent is asked. A browser that sends Do Not Track or
+  Global Privacy Control is not recorded. An invite or referral code is removed from the
+  statistics when the account that owns it is deleted. They set no cookie and keep nothing in
+  the browser.
+
+There is no advertising, tracking across other sites or profiling in AJ, and no analytics service
+run by anyone else, beyond the guest's taste list above, which exists only so the DJ plays what
+the room likes.
 
 #### Why
 
@@ -263,7 +279,7 @@ Deleted data may remain in backups until those expire or are overwritten.
 | Service-related email | Account notices, billing, security alerts, important service changes | Contract; legitimate interests |
 | Optional marketing email | Product news or offers, if you have not opted out | Consent or legitimate interests, where permitted |
 
-Website analytics covers Kaperkunde's own websites. Each visit is recorded by the site's own server and kept in the Token Center, Kaperkunde's own service, running on our own server. The IP address and the browser's user agent are read on the site's server to work out the country, the device class and the daily visitor number, and are not sent to the Token Center or stored. We set no cookie for this; a random number kept in the browser tab's session storage, which disappears when the tab closes, links the steps of one sign-up. A person's name, email address or account number is never part of a statistics record. We honour Do Not Track and Global Privacy Control: if your browser sends either, nothing is recorded about your visit. Where a product's own notice says it does not measure visits, it does not.
+Website analytics covers Kaperkunde's own websites. Each visit is recorded by the site's own server and kept in the Token Center, Kaperkunde's own service, running on our own server. The IP address and the browser's user agent are read on the site's server to work out the country, the device class and the daily visitor number, and are not sent to the Token Center or stored. We set no cookie for this and keep nothing in the browser: no identifier in cookies, local storage or session storage. The pages measured include signed-in pages, where the address is recorded as its pattern only (a universe, a deck, a party) with any name, number or token taken out. A person's name, email address or account number is never part of a statistics record. We honour Do Not Track and Global Privacy Control: if your browser sends either, nothing is recorded about your visit. Each product's notice says where its pages are measured.
 
 An invite or referral code is kept with the visits it brought, so we can tell which invitations work. When the account that owns a code is deleted, the code is removed from the statistics: the visits stay in the daily totals, credited to no one.
 
@@ -373,7 +389,7 @@ No online service can guarantee absolute security. You remain responsible for se
 
 ### 8.1 Kaperkunde websites and applications
 
-Our websites and applications use only first-party cookies that make something you asked for work — for example, keeping you signed in to your account, or remembering an invitation link you opened until you have signed up. Each product's notice names its cookies. We do not use analytics, advertising, or tracking cookies, so no cookie consent banner is needed anywhere on our own properties. If that ever changes, we will describe the cookies in a notice on those sites and ask for consent where required before any non-essential cookie is placed.
+Our websites and applications use only first-party cookies that make something you asked for work — for example, keeping you signed in to your account, or remembering an invitation link you opened until you have signed up. Each product's notice names its cookies. Our usage statistics (§3) set no cookie and we use no advertising or tracking cookies, so no cookie consent banner is needed anywhere on our own properties. If that ever changes, we will describe the cookies in a notice on those sites and ask for consent where required before any non-essential cookie is placed.
 
 **AJ** keeps a host signed in with a session cookie, and recognises a guest's phone with a
 signed cookie and a random id in the browser's storage, which also holds the name the guest last

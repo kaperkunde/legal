@@ -40,6 +40,28 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.18] — 2026-12-07
+
+**Effective date:** 7 December 2026
+
+- §2.5 (AJ): the statement that AJ has no analytics is replaced by AJ's usage statistics: counts how AJ's pages are used, signed-in pages included: the page with any name, number or
+  token in the address taken out, the referring site, campaign tag, invite or referral code from a
+  link, device class with browser and operating system, approximate country, and a daily-changing
+  visitor number from a hashed IP address; no raw IP address, no account or name, no cookie and
+  nothing kept in the browser
+- Kept in Kaperkunde's own Token Center on its own server, used by Kaperkunde alone and never sold;
+  individual records 14 months, daily totals that name nobody indefinitely; legitimate interest, so
+  no consent is asked; Do Not Track and Global Privacy Control are honoured; an invite or referral
+  code is removed from the statistics when its owner's account is deleted
+- §3, "Website analytics": says that nothing at all is kept in the browser (the earlier mention of
+  session storage is removed), that signed-in pages are measured by their pattern only, and that each
+  product's notice says where its pages are measured
+- §8.1: our usage statistics set no cookie
+- Adds information about statistics that begin to be collected; nothing a user could rely on is
+  taken away
+
+---
+
 ## [privacy-2026.17] — 2026-12-05
 
 **Effective date:** 5 December 2026
