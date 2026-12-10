@@ -40,6 +40,28 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.19] — 2026-12-10
+
+**Effective date:** 10 December 2026
+
+- §2.5 (AJ): the product is named AJ Radio, at ajrad.io, with AJ as its DJ; the introduction names it
+  too
+- §2.5: new "The DJ's thread" entry: the DJ's ongoing conversation per party (what it was told, what it
+  answered, its tool calls and notes, a summary of older turns) and the checker's verdicts on proposed
+  queue changes, kept so the DJ remembers what it did; read by AJ's server alone, a host reads the
+  verdicts for their own parties; the checker is also sent a proposed change
+- §2.5: new entry for the browser of the device that plays the music: the party and service last
+  played (12 hours), whether music was playing (2 minutes, in the open tab) and the service last
+  used; none of it leaves the device
+- §2.5 retention: rows for the thread and verdicts (deleted with the party or account, otherwise 48
+  hours after the party ended or the thread was last written) and for the browser's memory; account
+  deletion also deletes the thread; the legitimate-interest basis names the thread
+- §5.4: Anthropic also receives the DJ's thread of earlier turns in the party
+- §8.1: AJ's three small entries on the device that plays the music
+- Adds information about data that began to be kept; nothing a user could rely on is taken away
+
+---
+
 ## [privacy-2026.18] — 2026-12-07
 
 **Effective date:** 7 December 2026
