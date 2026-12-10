@@ -40,6 +40,19 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.20] — 2026-12-10
+
+**Effective date:** 10 December 2026
+
+- §2.5 (AJ): new "Song requests" entry: while AJ is resting because the host is out of tokens, a guest
+  can search for a song and ask the host for it; the request (guest, party, song, time, whether it was
+  added or dismissed) goes to the host, who adds or dismisses it
+- §2.5 retention: song requests are deleted 90 days after they were made, by the same purge as chat;
+  account deletion also deletes them
+- Adds information about data that began to be kept; nothing a user could rely on is taken away
+
+---
+
 ## [privacy-2026.19] — 2026-12-10
 
 **Effective date:** 10 December 2026
