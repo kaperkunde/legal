@@ -40,6 +40,20 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.21] — 2026-12-10
+
+**Effective date:** 10 December 2026
+
+- §2.5 (AJ): new "Listening along" entry: a guest can play the party's song on their own phone and music service, in
+  time with the host's deck; AJ keeps one entry per listening guest (the device's random id and label, the music
+  service, whether it is in sync and why not, how far off, which song, and who the listener is so they are in one place
+  at a time, which nobody can read back); the host sees the guest's name, service and state, never the device
+- §2.5 retention: the entry is deleted when the guest stops, is removed, the host switches listening off, the party ends
+  or the account claims the deck, and an hour after AJ last heard from the device
+- Adds information about data that began to be kept; nothing a user could rely on is taken away
+
+---
+
 ## [privacy-2026.20] — 2026-12-10
 
 **Effective date:** 10 December 2026
