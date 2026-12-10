@@ -135,6 +135,10 @@ code, give a name for the party, and have no account.
   room. It is tied to no account, email or name until the guest makes an account themselves.
 - **What happens in a party.** Chat messages with the name of whoever wrote them, votes and
   reactions, the songs asked for, queued and played, and who added each.
+- **Song requests.** When AJ is resting because the host is out of tokens, a guest can search for
+  a song and ask the host for it. AJ keeps the request: which guest asked, in which party, for
+  which song, when, and what became of it (waiting, added or dismissed). It goes to the host, who
+  adds the song to the queue or dismisses it; the guest sees what became of their own request.
 - **What the DJ did.** A log of the DJ's actions with the reason it gave, and a record of each
   time it looked at the room: when, why (a chat message, a vote, or a queue running low, with
   the guest whose message prompted it), how it went and what it cost.
@@ -256,6 +260,7 @@ Guests' phones load neither service.
 | The address of a personal invite code, in the Token Center | Cleared once the code is used, or 30 days after it ends |
 | Daily totals of sign-ups per campaign, which name nobody | Without end |
 | Chat messages | 90 days after each message was sent, then it is deleted, whether or not the party is still there |
+| Song requests | 90 days after each request was made, then it is deleted, whether or not the party is still there |
 | A guest's name in a party, and their votes | As long as the host keeps the party or the account, or until the guest asks us to remove them |
 | A guest's device id and taste list, with no account | 90 days after the device was last used in AJ; then it is deleted |
 | A guest's taste list, once they make an account | As long as that account |
@@ -274,7 +279,7 @@ Deleted data may remain in backups until those expire or are overwritten.
 - **A host can delete a party** from the parties page in AJ, with its guests, chat, votes,
   queue and history.
 - **A host can delete their account** from the parties page in AJ, confirmed by an emailed link. That deletes the account, its
-  parties and everything in them — guests' names, chat, votes, the queue, the DJ's log, its
+  parties and everything in them — guests' names, chat, song requests, votes, the queue, the DJ's log, its
   thread and its spoken breaks — and the host's own taste list, at once. A token balance is held by the Token
   Center rather than by AJ; ask **privacy@kaperkun.de** to have that closed as well.
 - **A guest** can ask **privacy@kaperkun.de**, with the party's code and the name they used, to
