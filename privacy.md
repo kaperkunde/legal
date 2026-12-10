@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 7 December 2026  
+**Effective date:** 10 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -10,7 +10,7 @@
 **Privacy/GDPR requests:** privacy@kaperkun.de  
 **Legal notices:** legal@kaperkun.de  
 
-This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name, or **AJ**, the AI DJ for parties.
+This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name, or **AJ Radio** (ajrad.io), the AI DJ for parties.
 
 This Policy is the company-wide one and applies to everything Kaperkunde runs. Each product also publishes a short notice of its own covering what that product holds, who it relies on, and how long it keeps things; where the two speak to the same question, the product notice is the more specific answer.
 
@@ -94,7 +94,8 @@ Those notices add detail. They never take away a right this Policy gives you.
 
 ### 2.5 AJ
 
-AJ, the AI DJ for parties, has no notice of its own: this section is it. Its terms are the
+AJ Radio, at ajrad.io, is a party's own radio station with an AI DJ called AJ; "AJ" below means
+both. It has no notice of its own: this section is it. Its terms are the
 [AJ Terms of Use](aj/terms.md). Kaperkunde is the controller for everything below. Everything
 else in this Policy — your rights, transfers, security, the minimum age — applies to AJ as it
 does to every Kaperkunde service.
@@ -137,6 +138,17 @@ code, give a name for the party, and have no account.
 - **What the DJ did.** A log of the DJ's actions with the reason it gave, and a record of each
   time it looked at the room: when, why (a chat message, a vote, or a queue running low, with
   the guest whose message prompted it), how it went and what it cost.
+- **The DJ's thread.** For each party whose host switched the DJ on, AJ keeps the DJ's ongoing
+  conversation, so that it remembers what it did, promised and was refused without being sent the
+  whole room again each time. It holds what the DJ was told each time something happened (the
+  party's rules and instructions, the queue, the chat lines with the names of whoever wrote them,
+  votes counted per song and not per guest, and what the host queued or took off), what the DJ
+  answered, which tools it called and what they returned, its own short notes, and a summary of
+  the older part when the conversation grows long. Beside it AJ keeps the checker's verdict on
+  each change the DJ proposed to the queue: which change, the verdict, the problems it named and
+  what it cost. The thread is read by AJ's server alone: no host, guest, screen or DJ can read it
+  back, though a host reads the verdicts for their own parties. It exists for the DJ to work
+  from, and is kept no longer than that needs (see How long).
 - **Spoken breaks.** The text of each line the DJ speaks, and its audio.
 - **The cost of the AI.** A line per AI call: which host and party it was for, what kind of work
   it was, the model, the tokens or characters used and what it cost. It holds nothing of what was
@@ -145,6 +157,12 @@ code, give a name for the party, and have no account.
 - **DJ transcripts, for fixing it.** A copy of each time the DJ looked at the room: what it was
   sent — the party's instructions, the recent chat with names, votes and the queue — and what it
   answered. These sit in a temporary folder on the server, never in the database.
+- **In the browser of the device that plays the music.** AJ remembers, in that browser's
+  storage, which party the device last played and from which music service, for 12 hours, and,
+  only inside the open tab and for two minutes, whether music was playing, so that reopening AJ
+  or reloading the page goes straight back to the music; it also remembers which music service
+  last started playing there, until another replaces it. None of it leaves the device, and none of
+  it is a name, an email address or anything a guest typed.
 - **Music searches.** The words typed into a song search, with what the music service answered,
   so the same search does not cost the service's quota twice.
 - **Assistants and screens a host connects.** If a host allows an AI assistant to act as the DJ
@@ -180,8 +198,8 @@ the room likes.
 A host's account, their parties, and what is said and played in them are what the service a host
 signs up for is made of, and a guest's name and messages are what joining a party is — so both
 rest on our contract with you. The guest's device id and taste list, the DJ's log and
-transcripts, music searches and the server logs rest on our legitimate interest in a DJ that
-remembers what the room likes, in finding out why the DJ did something odd, in not running out of
+transcripts, the DJ's thread, music searches and the server logs rest on our legitimate interest
+in a DJ that remembers what the room likes and what it has already done, in finding out why the DJ did something odd, in not running out of
 a music service's quota, and in keeping the service up and safe. You can object to any of those:
 ask, and we stop.
 
@@ -193,7 +211,9 @@ is synthetic.
 
 To pick music and answer the chat, the DJ is sent the party's name and the host's instructions,
 what has been played and voted on, the recent chat with the names of whoever wrote it, and what
-the guests' devices have liked before. To speak, the text of each line is sent to a
+the guests' devices have liked before, together with its own thread of earlier turns in that
+party (see What AJ holds). A lighter model, the checker, is sent a proposed queue change and the
+party's rules to judge it. To speak, the text of each line is sent to a
 text-to-speech model, and a line may name a guest it is talking to. Both models are run for AJ
 through Kaperkunde's own Token Center, which passes the request on to the provider named in
 §5.4 and keeps a record of what it cost. Neither provider may use what AJ sends to train its
@@ -239,6 +259,8 @@ Guests' phones load neither service.
 | A guest's name in a party, and their votes | As long as the host keeps the party or the account, or until the guest asks us to remove them |
 | A guest's device id and taste list, with no account | 90 days after the device was last used in AJ; then it is deleted |
 | A guest's taste list, once they make an account | As long as that account |
+| The DJ's thread and the checker's verdicts | Deleted with the party, and so with the host's account. Otherwise 48 hours after the party ended or the thread was last written, and the verdicts 48 hours after they were made |
+| What the browser of the device that plays the music remembers | The party and service last played: 12 hours. Whether music was playing: 2 minutes, and it goes when the tab closes. The service last used: until another replaces it, or the browser's storage is cleared |
 | Spoken breaks (text and audio) | 24 hours |
 | DJ transcripts | 48 hours, and they are gone sooner whenever the app restarts |
 | Music searches | 7 days |
@@ -252,8 +274,8 @@ Deleted data may remain in backups until those expire or are overwritten.
 - **A host can delete a party** from the parties page in AJ, with its guests, chat, votes,
   queue and history.
 - **A host can delete their account** from the parties page in AJ, confirmed by an emailed link. That deletes the account, its
-  parties and everything in them — guests' names, chat, votes, the queue, the DJ's log and its
-  spoken breaks — and the host's own taste list, at once. A token balance is held by the Token
+  parties and everything in them — guests' names, chat, votes, the queue, the DJ's log, its
+  thread and its spoken breaks — and the host's own taste list, at once. A token balance is held by the Token
   Center rather than by AJ; ask **privacy@kaperkun.de** to have that closed as well.
 - **A guest** can ask **privacy@kaperkun.de**, with the party's code and the name they used, to
   have their name, messages and votes removed from a party, or their device's taste list
@@ -347,7 +369,7 @@ Everyone other than Kaperkunde who touches AJ data, and what each one is for:
 | Subprocessor | Purpose | What it receives | Location / notes |
 |---|---|---|---|
 | **Hetzner Online GmbH** | The server AJ runs on: the application, the database and outbound mail | Everything stored, as the host of any server does | Germany, European Union. The only processor with access to stored data. |
-| **Anthropic, PBC** | The AI model that is the DJ | For each time the DJ looks at the room: the party's name and the host's instructions, what has played and been voted on, the recent chat with the names of whoever wrote it, and the room's taste | United States, through Kaperkunde's Token Center. Under Anthropic's commercial terms, what it receives through its API is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
+| **Anthropic, PBC** | The AI model that is the DJ | For each time the DJ looks at the room: the party's name and the host's instructions, what has played and been voted on, the recent chat with the names of whoever wrote it, the room's taste, and the DJ's own thread of earlier turns in that party | United States, through Kaperkunde's Token Center. Under Anthropic's commercial terms, what it receives through its API is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
 | **OpenAI, L.L.C.** | Text-to-speech: the DJ's synthetic voice | The text of each line the DJ speaks, which may include a guest's name | United States, through Kaperkunde's Token Center. Under OpenAI's API terms, what it receives is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
 | **Stripe** | Taking payment when a host buys AJ tokens | As in §5.1 | As in §5.1 |
 
@@ -394,7 +416,11 @@ Our websites and applications use only first-party cookies that make something y
 **AJ** keeps a host signed in with a session cookie, and recognises a guest's phone with a
 signed cookie and a random id in the browser's storage, which also holds the name the guest last
 used and the music service last chosen on that device. All of them are needed for what you asked
-AJ to do. On the device that plays the music, Apple's MusicKit keeps the host's Apple Music
+AJ to do. On the device that plays the music, AJ also keeps three small entries of its own so
+that reopening or reloading AJ goes straight back to the music: the music service that last played
+there (until another replaces it), which party the device last played and from which service
+(12 hours), and, in the open tab only, whether music was playing (2 minutes); none of them leaves
+the device. Apple's MusicKit keeps the host's Apple Music
 sign-in in the browser's storage, and YouTube's player sets Google's own cookies; those are
 Apple's and Google's, under their own policies, and are set only on a device the host chose to
 play the music from that service (see §2.5).
