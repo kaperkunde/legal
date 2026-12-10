@@ -135,8 +135,8 @@ code, give a name for the party, and have no account.
   room. It is tied to no account, email or name until the guest makes an account themselves.
 - **What happens in a party.** Chat messages with the name of whoever wrote them, votes and
   reactions, the songs asked for, queued and played, and who added each.
-- **Song requests.** When AJ is resting because the host is out of tokens, a guest can search for
-  a song and ask the host for it. AJ keeps the request: which guest asked, in which party, for
+- **Song requests.** While AJ is not taking the chat (the host is out of tokens, or the DJ is off, paused or
+  stopped), a guest can search for a song and ask the host for it. AJ keeps the request: which guest asked, in which party, for
   which song, when, and what became of it (waiting, added or dismissed). It goes to the host, who
   adds the song to the queue or dismisses it; the guest sees what became of their own request.
 - **What the DJ did.** A log of the DJ's actions with the reason it gave, and a record of each

@@ -44,8 +44,8 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 **Effective date:** 10 December 2026
 
-- §2.5 (AJ): new "Song requests" entry: while AJ is resting because the host is out of tokens, a guest
-  can search for a song and ask the host for it; the request (guest, party, song, time, whether it was
+- §2.5 (AJ): new "Song requests" entry: while AJ is not taking the chat (the host is out of tokens, or the DJ is off, paused or
+  stopped), a guest can search for a song and ask the host for it; the request (guest, party, song, time, whether it was
   added or dismissed) goes to the host, who adds or dismisses it
 - §2.5 retention: song requests are deleted 90 days after they were made, by the same purge as chat;
   account deletion also deletes them
