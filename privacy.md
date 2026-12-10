@@ -139,6 +139,14 @@ code, give a name for the party, and have no account.
   stopped), a guest can search for a song and ask the host for it. AJ keeps the request: which guest asked, in which party, for
   which song, when, and what became of it (waiting, added or dismissed). It goes to the host, who
   adds the song to the queue or dismisses it; the guest sees what became of their own request.
+- **Listening along.** A guest can play the party's song on their own phone, in their own music
+  service, in time with the host's deck (the host can switch this off). While they do, AJ keeps one
+  entry for them: the device's random id and the label it gave itself, the music service they
+  listen on, whether it is in sync and, if not, why, how far off it is, and which song it is on.
+  It also keeps who the listener is, the account or the device, so nobody listens in two places
+  at once; nobody can read that back. The host sees each listening guest's name, music service and
+  state, never the device. The entry ends when the guest stops, is removed by the host, the host
+  switches listening off, the party ends, or the guest's account is used to claim the party's deck.
 - **What the DJ did.** A log of the DJ's actions with the reason it gave, and a record of each
   time it looked at the room: when, why (a chat message, a vote, or a queue running low, with
   the guest whose message prompted it), how it went and what it cost.
@@ -261,6 +269,7 @@ Guests' phones load neither service.
 | Daily totals of sign-ups per campaign, which name nobody | Without end |
 | Chat messages | 90 days after each message was sent, then it is deleted, whether or not the party is still there |
 | Song requests | 90 days after each request was made, then it is deleted, whether or not the party is still there |
+| Listening along | Only while the guest listens: it is deleted when they stop, when the host removes them or switches listening off, when the party ends, and in any case an hour after AJ last heard from the device |
 | A guest's name in a party, and their votes | As long as the host keeps the party or the account, or until the guest asks us to remove them |
 | A guest's device id and taste list, with no account | 90 days after the device was last used in AJ; then it is deleted |
 | A guest's taste list, once they make an account | As long as that account |
