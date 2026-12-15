@@ -27,6 +27,35 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 
 ---
 
+## [studyguild-privacy-2026.8] — 2026-12-15
+
+**Effective date:** 15 December 2026
+
+- New optional pronunciation audio ("spoken word"): only when a card's author switches it on for a
+  side of a card and picks a language, that side's text and the author's member id go to
+  Kaperkunde's Token Center, which passes the text alone to OpenAI (United States) to make speech;
+  the MP3 is stored in Study Guild's database with the card and played to members who study it
+- OpenAI receives card text only, never a name or email; the member id goes to the Token Center
+  only, for usage records; Kaperkunde pays, members are not charged; an assistant a member has
+  connected can switch it on for the member's own cards
+- How long: as long as the card; removed when the author switches it off, deleted with the card
+- The Token Center paragraph now says it is also used for this
+- Adds information about data that begins to be handled; nothing a member could rely on is taken
+  away
+
+---
+
+## [studyguild-subprocessors-2026.5] — 2026-12-15
+
+**Effective date:** 15 December 2026
+
+- OpenAI, L.L.C. added, through Kaperkunde's Token Center, for optional pronunciation audio: the
+  text of a card side whose author asked for it; United States, safeguards as in §6 of the
+  Privacy Policy; what it receives is not used to train its models
+- The Token Center is described as Kaperkunde's own service and not a subprocessor
+
+---
+
 ## [studyguild-privacy-2026.7] — 2026-12-07
 
 **Effective date:** 7 December 2026

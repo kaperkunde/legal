@@ -1,6 +1,6 @@
 # Study Guild Privacy Notice
 
-**Effective date:** 7 December 2026  
+**Effective date:** 15 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -138,6 +138,13 @@ yours or anybody else's, and nothing you need to keep private.
   a mail error, an email address. There is no access log of requests, and the logs are not sent
   to any other service.
 
+- **Spoken words.** Only if an author switches "spoken word" on for a side of a card, and picks a
+  language: that setting, and the audio made from the text of that side, a spoken MP3 kept in the
+  database with the card and played to members who study it. To make it, Study Guild sends the
+  side's text and the author's member id to Kaperkunde's Token Center, which records the use under
+  that id. Nothing is made, and nothing sent, for a card whose author did not ask. An assistant
+  you have connected can ask for the same on your own cards.
+
 - **Usage statistics.** Kaperkunde counts how Study Guild's pages are used, signed-in pages
   included. For each page opened we record which page it was, with any name, number or token in
   the address taken out (a deck or a training session is counted as "a deck" or "a session",
@@ -203,6 +210,9 @@ duplicate log and the visit record rest on our legitimate interest in keeping th
 secure and worth using. An assistant you connect rests on your own choice to connect it. Nothing
 here is decided about you by a machine, apart from refusing a card that duplicates another.
 
+**Spoken words.** Pronunciation audio is made only when the author of a card asks for it, for
+that side of that card, and rests on that request. It is optional; no card needs it.
+
 **The waiting list.** The waiting list is there so that we can let people in a few at a time
 while Study Guild is tested; keeping your place on it rests on our legitimate interest in
 doing that, and on your having asked for an account. Until you are let in you can sign in and
@@ -228,6 +238,7 @@ shows which are on, and what time they come at, in your own zone. We send no mar
 | A card you delete yourself | Gone from the guild at once. The row stays hidden, so the guild's history of edits and duplicate decisions still adds up, and is erased with your account |
 | A picture on a card or a banner | As long as any wording of the card, or the guild, points at it |
 | A picture uploaded but never put on a card | One day |
+| The audio of a card's spoken word | As long as the card: removed when the author switches it off, and deleted with the card |
 | Reports you made about cards | As long as the card exists, and erased with your account if that comes first |
 | Your waiting-list entry in the Token Center | Until you delete your account, which deletes the entry with it. An application that is turned down is kept for 12 months and then deleted automatically. |
 | Sign-in sessions | Thirty days from their last use; signing out ends one, a password reset ends all the others |
@@ -253,8 +264,8 @@ brokers or AI training sets.**
 
 **Kaperkunde's Token Center, for the waiting list and invitations.** The list and the invitation
 records described under "What we hold" are kept by the Token Center (tokens.kaperkun.de), a
-service Kaperkunde runs itself. Study Guild uses it for nothing else. It is not a subprocessor:
-nobody outside Kaperkunde sees them.
+service Kaperkunde runs itself. Study Guild uses it for the spoken words described below, and for nothing else.
+It is not a subprocessor: nobody outside Kaperkunde sees them.
 
 **Everyone, for what is public.** What the first section lists as public is public, and the open
 web is the open web: search engines and other crawlers read public pages, as they can any page
@@ -286,6 +297,17 @@ standard contractual clauses and the EU-US Data Privacy Framework (see
 [§6 of the Privacy Policy](../privacy.md#6-international-transfers)). Card text is not used to
 train anybody's model.
 
+**One processor for spoken words.** If you switch "spoken word" on for a side of a card you
+wrote, the text of that side is sent through Kaperkunde's Token Center to OpenAI, L.L.C. in the
+United States, which turns it into speech (its Realtime API, gpt-realtime models). Only the card
+text goes to OpenAI: no name, no email, no account. Your member id goes to the Token Center alone,
+to record the use, and is not passed on. Kaperkunde pays for this; members are not charged. The
+MP3 that comes back is stored with the card, as set out under "How long". It is a transfer outside
+the EEA for data protection purposes, under the safeguards in
+[§6 of the Privacy Policy](../privacy.md#6-international-transfers). Under OpenAI's API terms,
+what it receives is not used to train its models. Card text is guild content that other members
+can see, so write nothing into a card you would not want read, spoken or not.
+
 **Assistants you connect.** An assistant you allow into your account acts as you, within the
 limits you set; see the next section.
 
@@ -309,7 +331,7 @@ assistant's own terms, including its age rules. What it can ask for:
 - to see guilds, cards and your own stacks;
 - to stay connected without asking you to sign in again (it then holds a refresh token);
 - only if you tick it, to act for you: add and improve cards, found guilds, upload pictures,
-  vote, delete your own cards, and start or resume a study session and record your answers,
+  vote, switch spoken words on or off for your own cards, delete your own cards, and start or resume a study session and record your answers,
   which count towards your XP, streak and card ranks exactly as if you had given them.
 
 The connection is a token held by that app, not a copy of your password, and you can take it
