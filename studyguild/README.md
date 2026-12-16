@@ -13,7 +13,7 @@ Legal documentation for **Study Guild**, the shared flashcard community at
 |----------|-------------|
 | [Privacy Notice](privacy.md) | What Study Guild holds, why, how long, who else ever sees it, and exactly what is public |
 | [Terms of Use](terms.md) | The terms: who may be here, when a card becomes the guild's, what is not acceptable, how reports are handled, and that it is offered as it is |
-| [Subprocessor List](subprocessors.md) | Hetzner for the servers, and Voyage AI for the text embeddings behind the duplicate check |
+| [Subprocessor List](subprocessors.md) | Hetzner for the servers, MongoDB (Voyage AI) for the text embeddings behind the duplicate check, and OpenAI for optional pronunciation audio |
 | [Notice-and-Action Policy](../notice-and-action.md) | Shared: how to report content, and what you are told when we act |
 | [Privacy Policy](../privacy.md) | The company-wide policy: rights, transfers, security, and the promises that hold across everything Kaperkunde runs |
 
