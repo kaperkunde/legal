@@ -27,9 +27,9 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 
 ---
 
-## [studyguild-privacy-2026.8] — 2026-12-15
+## [studyguild-privacy-2026.8] — 2026-12-16
 
-**Effective date:** 15 December 2026
+**Effective date:** 16 December 2026
 
 - New optional pronunciation audio ("spoken word"): only when a card's author switches it on for a
   side of a card and picks a language, that side's text and the author's member id go to
@@ -45,9 +45,9 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 
 ---
 
-## [studyguild-subprocessors-2026.5] — 2026-12-15
+## [studyguild-subprocessors-2026.5] — 2026-12-16
 
-**Effective date:** 15 December 2026
+**Effective date:** 16 December 2026
 
 - OpenAI, L.L.C. added, through Kaperkunde's Token Center, for optional pronunciation audio: the
   text of a card side whose author asked for it; United States, safeguards as in §6 of the

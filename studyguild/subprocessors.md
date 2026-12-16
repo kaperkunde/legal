@@ -1,6 +1,6 @@
 # Study Guild Subprocessor List
 
-**Effective date:** 15 December 2026  
+**Effective date:** 16 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
