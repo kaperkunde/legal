@@ -27,6 +27,34 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 
 ---
 
+## [honne-privacy-2026.2] — 2026-12-17
+
+**Effective date:** 17 December 2026
+
+- Adds the usage statistics: page views by kind of page (never the link), a sign-up funnel and a
+  few bare counted events (question made, paused, deleted, new link, answer sent, "Report"
+  clicked), device class, browser and system, and, for askers only, the referring site, an
+  approximate country and a daily-rotating visitor number from a keyed hash of the IP address
+- States that people who answer a question get no visitor number, country or referring site, that
+  no content, link, id, name or email is recorded, and that nothing says which question or
+  answer a record was about
+- Stored in Kaperkunde's own Token Center on Kaperkunde's own server; individual records kept 14
+  months, daily totals that name nobody kept indefinitely; no cookie or browser storage; Do Not
+  Track and Global Privacy Control honoured; legitimate interest
+- Replaces "no analytics" with "no analytics service run by anyone else". Still true and
+  unchanged: no access logs are kept, and the IP address is not stored with an answer
+
+---
+
+## [honne-subprocessors-2026.2] — 2026-12-17
+
+**Effective date:** 17 December 2026
+
+- Says the usage statistics go to Kaperkunde's own Token Center and that this adds no
+  subprocessor
+
+---
+
 ## [honne-privacy-2026.1] — 2026-12-17
 
 **Effective date:** 17 December 2026

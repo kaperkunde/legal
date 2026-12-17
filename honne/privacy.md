@@ -104,7 +104,8 @@ We don't store your IP address with your answer. Our web server doesn't keep acc
 To keep one script from flooding a question, Honne counts requests per link and per address in
 memory only, using a scrambled form of the address (a keyed hash whose key is made when the
 program starts and is never written anywhere). The counts are not written to the database, and
-a restart forgets them.
+a restart forgets them. The usage statistics (below) do not change this: they hold no IP
+address, and for someone answering a question, no number made from one either.
 
 ---
 
@@ -131,8 +132,37 @@ a restart forgets them.
   scheduled jobs, so we can fix things that break. They do not hold answers or the addresses of
   visitors. They are kept for a limited time, stay on the server, and are not sent to any other service.
 
+- **Usage statistics.** Kaperkunde counts, in totals, how Honne is used and reached, so it can see
+  whether the service works and what to improve. It is a count of visits and clicks, not of
+  what anyone says or does with a question. What is recorded:
+  - *Pages.* Which kind of page was opened, never which one: "a question page", "the
+    dashboard", "the sign-up page". The address is replaced by its kind before it is recorded, so
+    no question link, question, answer, account or name is in the statistics.
+  - *A few counted events.* Sign-up steps (the landing page, the sign-up page, an account made,
+    an email verified, a first question made), and the number of times a question is made,
+    paused, deleted or given a new link, an answer is sent, and a "Report" link is clicked.
+    Each is a bare count: nothing about which question, answer or person is attached.
+  - *The visit itself.* The time, whether the device is a desktop, mobile or tablet, and its
+    browser and operating system. For people who ask questions, also the site that sent them, any
+    campaign tag in the link and an approximate country when the connection shows one.
+  - *Not for answerers.* On a question page and when an answer is sent, only the kind of page,
+    the time, and the device, browser and system are recorded. Nobody who answers is given a
+    visitor number, and no country and no sending site is recorded for them.
+  - *A visitor number, for askers only.* On the pages for people who ask questions, a visitor
+    number lets us count a returning visitor once a day. It is made from your IP address with a
+    secret key that only Honne knows, changes every day, and means nothing outside its day. The
+    IP address itself is used only for that and is not recorded or sent anywhere.
+
+  The statistics are sent from Honne's server to Kaperkunde's own Token Center, which runs on
+  Kaperkunde's own server (no new processor: see the [subprocessor list](subprocessors.md)).
+  They are used by Kaperkunde alone and are never sold or given to anyone. Individual records
+  are kept for 14 months; daily totals that name nobody are kept indefinitely. They set no
+  cookie and keep nothing in your browser. If your browser sends Do Not Track or Global Privacy
+  Control, nothing is recorded about your visit. Nothing in a statistics record says which
+  question or answer it was about, or who sent it.
+
 That is the whole list. There is no advertising, no tracking pixel, no profiling of you and no
-analytics, ours or anyone else's, in Honne.
+analytics service run by anyone else in Honne.
 
 ### What an answerer gives us
 
@@ -146,7 +176,8 @@ address is trusted only as far as they typed it: Honne does not check it.
 ### Cookies and what stays in your browser
 
 Honne sets one cookie: the session cookie that keeps you signed in. It is its own, it tracks
-nothing, and no consent is asked for it. In the browser's own storage, Honne keeps your choice
+nothing, and no consent is asked for it. The usage statistics set no cookie and use no browser
+storage. In the browser's own storage, Honne keeps your choice
 of light or dark theme, and, after you unlock it with your password, your private key, locked
 under a key that never leaves that device. Signing out removes it.
 
@@ -160,7 +191,9 @@ Honne's pages load nothing from anybody else: its fonts and scripts come from Ho
 
 Your account and your questions are there because we cannot run the service you asked for
 without them: that is the contract between us. The rate limit, the application logs and the
-reports rest on our legitimate interest in keeping Honne up, secure and free of abuse. Nothing
+reports rest on our legitimate interest in keeping Honne up, secure and free of abuse. The usage
+statistics rest on our legitimate interest in understanding how the service is used, which is why
+no consent is asked for them. Nothing
 here is decided about you by a machine. Honne sends two kinds of email: account mail (verifying
 your address, resetting your password) and, unless you turn it off, a note for each new answer.
 We send no marketing mail.
@@ -180,6 +213,8 @@ We send no marketing mail.
 | The request counts for the rate limit | In memory only, until the program restarts or the window passes |
 | Reports you send, and our decisions | As the [notice-and-action policy](../notice-and-action.md) sets out |
 | Application logs | A limited time, with no fixed period stated here |
+| Usage statistics: individual records | Fourteen months |
+| Usage statistics: daily totals, which name nobody | Kept indefinitely |
 
 Everything else goes when the account does.
 
