@@ -17,6 +17,7 @@ This repository is the source of truth for terms, privacy notices, and related p
 | [Hosting documentation](hosting/README.md) | Terms of Service, Acceptable Use Policy, and Subprocessor List for [plek.je](https://plek.je) managed Ghost hosting |
 | [Lore Spawner documentation](lorespawner/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for the Lore Spawner collaborative storytelling app |
 | [Study Guild documentation](studyguild/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for the Study Guild shared flashcard community |
+| [Honne documentation](honne/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for [Honne](https://honne.kaperkun.de), where you ask people one honest question and read their answers |
 | [pcp.gg documentation](pcpgg/README.md) | Terms of Use, Privacy Notice, and Subprocessor List for [pcp.gg](https://pcp.gg), the bridge that gives an owner's own PCP a public name |
 | [PCP documentation](pcp/README.md) | Terms of Use and Privacy Notice for PCP, the self-hosted MCP gateway Kaperkunde publishes as open source |
 | [AJ documentation](aj/README.md) | Terms of Use for AJ, the AI DJ for parties; its privacy notice and subprocessors are §2.5 and §5.4 of the Privacy Policy |
@@ -72,6 +73,16 @@ Full section index: [lorespawner/README.md](lorespawner/README.md)
 | Subprocessor List | [studyguild/subprocessors.md](studyguild/subprocessors.md) |
 
 Full section index: [studyguild/README.md](studyguild/README.md)
+
+### Honne documents
+
+| Document | Path |
+|----------|------|
+| Privacy Notice | [honne/privacy.md](honne/privacy.md) |
+| Terms of Use | [honne/terms.md](honne/terms.md) |
+| Subprocessor List | [honne/subprocessors.md](honne/subprocessors.md) |
+
+Full section index: [honne/README.md](honne/README.md)
 
 ### pcp.gg documents
 
