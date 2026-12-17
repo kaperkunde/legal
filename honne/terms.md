@@ -98,9 +98,9 @@ it themselves, whatever the report decides.
 ## 5. Anonymity has limits
 
 Honne does not save an IP address with an answer, and the person asking cannot tell who answered
-unless the answerer chose to say. 
+unless the answerer chose to say.
 
-**It does not hold against a lawful legal order.** A court or an authority entitled to ask can
+**Anonymity does not hold against a lawful legal order.** A court or an authority entitled to ask can
 order us to hand over what we hold, and we do not take the position that anonymity is a reason to
 refuse. We can only hand over what we hold, and we don't hold IP addresses. We disclose data only on a formal legal demand, and not otherwise, not to a person who
 simply asks, and not for a price. What we hold is set out in the

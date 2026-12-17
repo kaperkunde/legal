@@ -12,7 +12,7 @@ say, operated by Kaperkunde, at [honne.kaperkun.de](https://honne.kaperkun.de).
 | Document | Description |
 |----------|-------------|
 | [Privacy Notice](privacy.md) | What is public, what is encrypted, where that promise stops, what Honne holds and for how long |
-| [Terms of Use](terms.md) | The terms: who may be here, who controls an answer, what is not acceptable, how reports are handled, |
+| [Terms of Use](terms.md) | The terms: who may be here, who controls an answer, what is not acceptable, how reports are handled, and the limits of anonymity |
 | [Subprocessor List](subprocessors.md) | Hetzner for the server and backups; no mail provider, because Kaperkunde runs its own mail server |
 | [Notice-and-Action Policy](../notice-and-action.md) | Shared: how to report content, and what you are told when we act |
 | [Privacy Policy](../privacy.md) | The company-wide policy: rights, transfers, security, and the promises that hold across everything Kaperkunde runs |
