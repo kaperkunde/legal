@@ -31,6 +31,17 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.23] — 2026-12-17
+
+**Effective date:** 17 December 2026
+
+- §3 (website analytics) no longer says Honne's pages are not measured: it now points to Honne's
+  notice for the narrower measurement there (page kind only, a few counted events, no visitor
+  number for people who answer); §8.1 no longer says the statistics do not cover Honne
+- Adds information about a product; nothing a user could rely on is taken away
+
+---
+
 ## [notice-and-action-2026.1] — 2026-11-23
 
 **Effective date:** 23 November 2026

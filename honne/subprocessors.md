@@ -29,8 +29,11 @@ about a new answer) are sent by Kaperkunde's own mail server, not by a mail prov
 is no mail subprocessor. The message then travels on to the mailbox of the person it is sent to,
 which is theirs and not ours.
 
-**No analytics, no content delivery network, no outside fonts or scripts.** Nothing a Honne
-page loads comes from anybody but Honne.
+**No outside analytics, no content delivery network, no outside fonts or scripts.** Nothing a
+Honne page loads comes from anybody but Honne. Honne's usage statistics (page views by kind of
+page and a few counted events, described in the [Privacy Notice](privacy.md#what-we-hold)) are
+sent from Honne's server to Kaperkunde's own Token Center, on Kaperkunde's own server. That is
+not a subprocessor: nobody else receives them.
 
 **Not subprocessors.** Whoever hosts the mailbox an emailed answer ends up in (the asker's own
 email provider) is chosen by the asker, not by us. A person who opens a Honne link has their own
