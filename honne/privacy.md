@@ -85,25 +85,19 @@ notifications on.
    seven days. Anyone who gets that email, because it was forwarded or the mailbox was read, can
    use the link. It opens a limited sign-in: it can show that an answer exists, pause a question
    and delete an answer, but it cannot read one, because only your password does that.
-4. **Who can tell who answered.** Honne does not save an IP address with an answer, and the
-   asker cannot learn who wrote it unless the answerer says. The time of each answer is kept, to
-   the second, because a report needs it. If access logging is enabled on our web server (see
-   "Your IP address" below), its log of IP address, time and page, set beside that time, could
-   let us tie an address to an answer. So anonymity holds toward the person asking. It does not
-   hold against us, or against a lawful order that reaches us.
-5. **Passwords.** We never see your password, so we cannot check that it is strong or that you
+4. **Passwords.** We never see your password, so we cannot check that it is strong or that you
    have not used it elsewhere. If you forget it, we cannot recover it, and the answers you
    already hold cannot be read again; the sign-up form says so, and asks you to tick it.
-6. **A reset by email.** Whoever controls your mailbox can reset your password and take over
+5. **A reset by email.** Whoever controls your mailbox can reset your password and take over
    the account, though not read the answers sent before, which stay locked.
-7. **What the pattern shows.** Even encrypted, the number of answers, the time of each, and
+6. **What the pattern shows.** Even encrypted, the number of answers, the time of each, and
    their length (in steps of 512 bytes) are visible to us.
 
 ---
 
 ## Your IP address
 
-<!-- ACCESS_LOG: variant A (current server state, 2026-12-17). Variant B, if Kevin enables Traefik access logs: "We don't store your IP address with your answer. Our web server keeps standard access logs (IP address, time, page) for <N days> for security and abuse prevention, then deletes them." -->
+<!-- ACCESS_LOG -->
 We don't store your IP address with your answer. Our web server doesn't keep access logs.
 <!-- /ACCESS_LOG -->
 
@@ -131,7 +125,7 @@ a restart forgets them.
   hash, and the sessions made from them.
 - **Sessions.** Each sign-in session is kept so you stay signed in.
 - **Reports.** A report is an email you send to abuse@kaperkun.de from your own mail app, and
-  you can change it before sending. We keep the report and our decision as the
+  you can change it before sending. To stop abuse of a question yourself, delete the question: nobody can then send anything further through its link (pausing it or making a new link are softer options). We keep the report and our decision as the
   [notice-and-action policy](../notice-and-action.md) sets out.
 - **Application logs.** What the app writes while it runs, such as errors and the outcome of
   scheduled jobs, so we can fix things that break. They do not hold answers or the addresses of

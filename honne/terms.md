@@ -45,8 +45,9 @@ does not cover.
 
 **The asker controls their link.** An asker can:
 
-- pause a question, or close it;
-- make a new link, which stops the old one working;
+- delete the question, which is the most effective way to stop abuse: once it is deleted, nobody
+  can send anything further through that link;
+- pause a question, or make a new link (which stops the old one working), as softer options;
 - delete any answer;
 - require a name on the answers to a question;
 - set a word filter, which blurs answers that contain words they choose. It runs in the asker's
@@ -84,6 +85,10 @@ call for it. Each time, the person whose question, image or account it was is to
 we did, the reason and the rule behind it, as the notice-and-action policy sets out. If you think
 we got it wrong, say so in reply, and a person looks again.
 
+**If an asker is being abused through a question, the most effective way to stop it is to delete
+the question.** Once it is deleted, nobody can send anything further through that link. Pausing
+the question, or making a new link, are softer options, and the asker can delete any answer.
+
 What we cannot do is read an answer, so a report about an answer reaches us without its words.
 The report can quote it, if the person sending it chooses to paste it in. The asker can delete
 it themselves, whatever the report decides.
@@ -93,11 +98,11 @@ it themselves, whatever the report decides.
 ## 5. Anonymity has limits
 
 Honne does not save an IP address with an answer, and the person asking cannot tell who answered
-unless the answerer chose to say. That is a protection from the asker, not from the law.
+unless the answerer chose to say. 
 
 **It does not hold against a lawful legal order.** A court or an authority entitled to ask can
 order us to hand over what we hold, and we do not take the position that anonymity is a reason to
-refuse. We disclose data only on a formal legal demand, and not otherwise, not to a person who
+refuse. We can only hand over what we hold, and we don't hold IP addresses. We disclose data only on a formal legal demand, and not otherwise, not to a person who
 simply asks, and not for a price. What we hold is set out in the
 [privacy notice](privacy.md#what-we-hold), and what it does not protect is in
 [the limits of what we promise](privacy.md#the-limits-of-what-we-promise).

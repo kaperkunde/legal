@@ -40,6 +40,7 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 - Says what is held and for how long, the one session cookie, no analytics, the in-memory rate
   limit, and export and deletion
 - Access logs: states that the web server keeps none, in one marked block
+- Says deleting a question is the most effective way to stop abuse
 
 ---
 
