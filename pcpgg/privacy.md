@@ -1,6 +1,6 @@
 # pcp.gg Privacy Notice
 
-**Effective date:** 7 December 2026  
+**Effective date:** 17 December 2026  
 **Controller:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -49,8 +49,11 @@ assistants use to reach your PCP either: you make those in PCP, and an app such 
 signs in for one on your PCP, inside the encrypted connection.
 
 While a connection passes, the relay does see where it came from, when, and roughly how much
-moved, because it has to carry it. It does not write any of that down, and nor does the proxy in
-front of it, which hands an encrypted connection for your name to the relay without opening it.
+moved, because it has to carry it. It does not write down where from or when, and nor does the
+proxy in front of it, which hands an encrypted connection for your name to the relay without
+opening it. The one thing the relay does add up is how many bytes passed each way for your name
+each day, so abuse of the relay can be stopped: no addresses, no single connections, nothing of
+what passed, and nothing finer than a day.
 
 The one exception is the pcp.gg app in Claude and ChatGPT, which you choose per assistant once
 it is available; see [The pcp.gg app](#the-pcpgg-app) below. The site's
@@ -90,8 +93,10 @@ the promise ends.
 - **Apps you allow, once the pcp.gg app is available.** Which app you allowed, for which PCP,
   when, when it was last used, and whether you disconnected it. Never the PCP token you give it.
 - **The relay's own log.** One line each time a PCP connects or disconnects, naming the
-  connection by an internal number and the time. No addresses, no names asked for, no byte
-  counts.
+  connection by an internal number and the time. No addresses and no names asked for.
+- **Daily byte totals per name.** For each name, how many bytes passed through the relay in each
+  direction on each day (UTC), added up as they pass. Never a total for a single connection or an
+  hour, never an address, and nothing of what passed.
 - **The web server's request log.** pcp.gg shares its server, and the proxy in front of it, with
   other Kaperkunde services, and that proxy keeps an ordinary log of the web requests it
   answers: the internet address, the time, the address asked for, the answer and the browser.
@@ -114,7 +119,7 @@ the promise ends.
   Control, nothing is recorded about your visit. An invite or referral code is removed from the
   statistics when the account that owns it is deleted. This covers pcp.gg's pages only: the
   encrypted connections to your name that carry what your assistant and your PCP say to each
-  other are never measured, and pcp.gg learns nothing about them.
+  other are not part of these statistics, and pcp.gg learns nothing of what they carry.
 
 That is the whole list. pcp.gg's own code keeps no log of requests or connections beyond the
 statistics above. There is no advertising, no tracking pixel and no profiling of you anywhere in
@@ -142,9 +147,10 @@ straight from GitHub, which then sees your request, as it would for any download
 Your account, your name and the hash of your key are there because pcp.gg cannot do what you
 asked it to without them — that is the contract between us. Whether your PCP is connected is how
 the relay knows where to send a connection for your name, and how your dashboard tells you. The
-waitlist is there because you asked to be told when there is room. The relay's log, the session
+waitlist is there because you asked to be told when there is room. The relay's log, the daily byte totals, the session
 records and the rate limits rest on our legitimate interest in keeping the service up, secure
-and worth using.
+and worth using. The daily byte totals are there to spot and stop abuse of the relay, so that
+one name cannot use up what is meant for everyone.
 
 We email you about your account: that you are on the waitlist, your invite (which is the mail
 telling you that you are let in), and password resets. We do not mail you if an application is
@@ -169,6 +175,7 @@ Mail goes out from a mail server Kaperkunde runs itself. We send no marketing ma
 | The record of which invite code let an account in, in the Token Center | Until you delete your account, which deletes it |
 | Daily totals of sign-ups per campaign, which name nobody | Without end |
 | An app you allowed | Until the account goes; disconnecting stops it at once, and only the record that you once allowed it remains |
+| Daily byte totals per name | 90 days |
 | The relay's log of connects and disconnects | Until the server's logs are rotated |
 | The web server's request log | Until the server's logs are rotated |
 | Rate-limit counts | A minute, or an hour for app registrations, and never written down |
