@@ -13,6 +13,7 @@ Product-specific documents have changelogs of their own:
 [hosting/CHANGELOG.md](hosting/CHANGELOG.md) (`hosting-tos-`, `hosting-aup-`, `hosting-subprocessors-`)
 [lorespawner/CHANGELOG.md](lorespawner/CHANGELOG.md) (`lorespawner-privacy-`, `lorespawner-terms-`, `lorespawner-subprocessors-`)
 [studyguild/CHANGELOG.md](studyguild/CHANGELOG.md) (`studyguild-privacy-`, `studyguild-terms-`, `studyguild-subprocessors-`)
+[honne/CHANGELOG.md](honne/CHANGELOG.md) (`honne-privacy-`, `honne-terms-`, `honne-subprocessors-`)
 [pcpgg/CHANGELOG.md](pcpgg/CHANGELOG.md) (`pcpgg-privacy-`, `pcpgg-terms-`, `pcpgg-subprocessors-`)
 [pcp/CHANGELOG.md](pcp/CHANGELOG.md) (`pcp-privacy-`, `pcp-terms-`)
 and [aj/CHANGELOG.md](aj/CHANGELOG.md) (`aj-terms-`).
@@ -37,6 +38,16 @@ When publishing a new version, commit the change, create the tag, push both, and
 - New shared document: the single point of contact for authorities and members (DSA Arts. 11
   and 12), what a report should contain (Art. 16), and what a member is told when we remove or
   restrict something (Art. 17), for every product that publishes members' content
+
+---
+
+## [privacy-2026.22] — 2026-12-17
+
+**Effective date:** 17 December 2026
+
+- Scope: named Honne in the introduction and in §1; §2.4: added the Honne row pointing at [honne/privacy.md](honne/privacy.md); §5: linked the [Honne subprocessor list](honne/subprocessors.md) and described Honne's one processor in §5.1
+- §3: the moderation of submissions is stated not to cover Honne answers, which are encrypted and cannot be moderated; the analytics statement and §8.1 say Honne's pages are not measured and that it sets one session cookie
+- Adds information about a product; nothing a user could rely on is taken away
 
 ---
 

@@ -1,0 +1,243 @@
+# Honne Privacy Notice
+
+**Effective date:** 17 December 2026  
+**Controller:** Kaperkunde  
+**KVK number:** 42061326  
+**VAT number:** NL005465494B06  
+**Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
+**Website:** [https://honne.kaperkun.de](https://honne.kaperkun.de)  
+**Support:** support@kaperkun.de  
+**Abuse reports:** abuse@kaperkun.de  
+**Privacy/GDPR requests:** privacy@kaperkun.de  
+**Legal notices:** legal@kaperkun.de  
+
+Honne lets you ask people one question and hear their honest answers, with names left off if
+they like. This notice says plainly what we keep, what is public, what is encrypted, and where
+the promise of privacy stops.
+
+It sits on top of the [Kaperkunde Privacy Policy](../privacy.md), which is the company-wide
+document and covers your rights, how to complain, international transfers, security, and the
+promises that hold across everything Kaperkunde runs. This notice adds what is particular to
+Honne. It never takes away anything the company policy gives you.
+
+---
+
+## Who you are dealing with
+
+Honne is built and run by [Kaperkunde](https://kaperkunde.com), the independent software
+business of Kevin Lohman, registered in the Netherlands (KVK 42061326), at Prof. E.M.
+Meijerslaan 1, Amstelveen. Kaperkunde is the data controller for everything described here
+under the General Data Protection Regulation.
+
+Anything on this page, and any request about your data, goes to **privacy@kaperkun.de**. A
+person reads it. Support goes to **support@kaperkun.de**, and a question page that should not be
+there to **abuse@kaperkun.de** (see the [notice-and-action policy](../notice-and-action.md)).
+
+---
+
+## What is public, and what is not
+
+**Public: not encrypted, visible to anyone who has the link, and to whoever runs the
+database.** That is Kaperkunde, or you, if you run Honne yourself.
+
+- The text of your question, and the note shown above the answer box.
+- The share image: the one we generate from your question, or the one you upload. An uploaded
+  image is re-encoded, which drops the camera, date and place stored in the file.
+- Your display name, if you set one. It is shown as "Kevin asks"; without one, the page says
+  "Someone asks".
+
+So write into a question only what you are content for anyone with the link to read.
+
+**Encrypted, so that we cannot read it:**
+
+- The answers people send you.
+- The name and email address an answerer chose to add to an answer. They are inside the
+  encrypted answer.
+- Your word filter: the list of words you ask Honne to blur. It is stored encrypted to you.
+
+Your answers are locked in the answerer's browser with your public key, and only your password
+can open them, in your browser. We hold the locked copy and cannot open it. We do not moderate
+answers, and we cannot: the [terms](terms.md#2-who-controls-an-answer) say what you can
+do about them yourself.
+
+**Private, but not encrypted:** your email address, when an answer arrived (to the second), how
+long it is (in steps of 512 bytes), whether you have opened it, and whether you have email
+notifications on.
+
+---
+
+## The limits of what we promise
+
+"Encrypted" can be a bigger word than the facts. These are the places it stops, in plain words.
+
+1. **The emailed copy.** If you leave email notifications on, each answer is also sent to you
+   by email. For that to work, the answer passes through our server and our mail server in
+   readable form while it is delivered, and a copy stays in your mailbox. We cannot read the
+   answers we store, and we can read an answer that is being emailed. If you turn notifications
+   off, the answer never leaves the answerer's browser in readable form, and your answers can
+   be read only by opening Honne with your password.
+2. **We serve the code.** Your browser gets Honne's code, and your public key, from our server.
+   An operator who turned dishonest, or whose server was taken over, could serve altered code
+   or a different key. Encryption protects answers from a leaked database, a stolen backup and a
+   demand for what we have stored. It does not protect against the people who run Honne choosing
+   to cheat. The code is open source (MIT licence) and you can run your own copy.
+3. **Sign-in by link.** The email about a new answer carries a link that signs you in for
+   seven days. Anyone who gets that email, because it was forwarded or the mailbox was read, can
+   use the link. It opens a limited sign-in: it can show that an answer exists, pause a question
+   and delete an answer, but it cannot read one, because only your password does that.
+4. **Passwords.** We never see your password, so we cannot check that it is strong or that you
+   have not used it elsewhere. If you forget it, we cannot recover it, and the answers you
+   already hold cannot be read again; the sign-up form says so, and asks you to tick it.
+5. **A reset by email.** Whoever controls your mailbox can reset your password and take over
+   the account, though not read the answers sent before, which stay locked.
+6. **What the pattern shows.** Even encrypted, the number of answers, the time of each, and
+   their length (in steps of 512 bytes) are visible to us.
+
+---
+
+## Your IP address
+
+<!-- ACCESS_LOG -->
+We don't store your IP address with your answer. Our web server doesn't keep access logs.
+<!-- /ACCESS_LOG -->
+
+To keep one script from flooding a question, Honne counts requests per link and per address in
+memory only, using a scrambled form of the address (a keyed hash whose key is made when the
+program starts and is never written anywhere). The counts are not written to the database, and
+a restart forgets them.
+
+---
+
+## What we hold
+
+- **Your account.** The email address you signed up with, whether it is verified, your display
+  name if you set one, a passkey if you add one, and a sign-in secret derived from your
+  password in your browser, which we hash again, so nobody at Kaperkunde can read your password.
+  We also keep your public key, and your private key in a form that only your password can open.
+  That you confirmed you are 16 or over, and when. No date of birth.
+- **Your settings.** Whether email notifications are on, and your word filter (encrypted).
+- **Your questions.** The text, the note, the link, whether it is live or paused, whether it
+  asks for a name, the colour of the share image, and an uploaded image if you added one.
+- **Answers.** Each answer as an encrypted block, with the time it arrived, which question it
+  belongs to, and whether you have opened it. No IP address, no browser details, no name or email
+  in the clear.
+- **Sign-in links.** The links emailed to you with a new answer, stored only as a one-way
+  hash, and the sessions made from them.
+- **Sessions.** Each sign-in session is kept so you stay signed in.
+- **Reports.** A report is an email you send to abuse@kaperkun.de from your own mail app, and
+  you can change it before sending. To stop abuse of a question yourself, delete the question: nobody can then send anything further through its link (pausing it or making a new link are softer options). We keep the report and our decision as the
+  [notice-and-action policy](../notice-and-action.md) sets out.
+- **Application logs.** What the app writes while it runs, such as errors and the outcome of
+  scheduled jobs, so we can fix things that break. They do not hold answers or the addresses of
+  visitors. They are kept for a limited time, stay on the server, and are not sent to any other service.
+
+That is the whole list. There is no advertising, no tracking pixel, no profiling of you and no
+analytics, ours or anyone else's, in Honne.
+
+### What an answerer gives us
+
+Somebody who answers a question needs no account. What they type, and the name and email address
+they add if they choose to, is locked in their browser before it is sent, and then stored as in
+"Answers" above. If the asker has notifications on, the same text, name and email are also put
+in the email to the asker, as the limits section says, and then dropped from our server's memory
+once the message is sent; they are not written to the database. An answerer who gives an email
+address is trusted only as far as they typed it: Honne does not check it.
+
+### Cookies and what stays in your browser
+
+Honne sets one cookie: the session cookie that keeps you signed in. It is its own, it tracks
+nothing, and no consent is asked for it. In the browser's own storage, Honne keeps your choice
+of light or dark theme, and, after you unlock it with your password, your private key, locked
+under a key that never leaves that device. Signing out removes it.
+
+### Fonts and requests to others
+
+Honne's pages load nothing from anybody else: its fonts and scripts come from Honne itself.
+
+---
+
+## Why we hold it
+
+Your account and your questions are there because we cannot run the service you asked for
+without them: that is the contract between us. The rate limit, the application logs and the
+reports rest on our legitimate interest in keeping Honne up, secure and free of abuse. Nothing
+here is decided about you by a machine. Honne sends two kinds of email: account mail (verifying
+your address, resetting your password) and, unless you turn it off, a note for each new answer.
+We send no marketing mail.
+
+---
+
+## How long
+
+| What | How long |
+|---|---|
+| Your account, questions and settings | Until you delete the account |
+| Answers | Until you delete them, or delete the question or the account |
+| An uploaded share image | As long as the question |
+| Sign-in links emailed with an answer | Seven days |
+| An account whose email address was never verified | Seven days, then deleted |
+| Sessions | One hundred and eighty days from last use; signing out ends one, and a password reset ends all of them |
+| The request counts for the rate limit | In memory only, until the program restarts or the window passes |
+| Reports you send, and our decisions | As the [notice-and-action policy](../notice-and-action.md) sets out |
+| Application logs | A limited time, with no fixed period stated here |
+
+Everything else goes when the account does.
+
+Deleted data can remain for a time in the backups of the database. Answers in them are still
+locked.
+
+---
+
+## Who else ever sees it
+
+**We do not sell your data, share it, rent it, give it away, or hand it to advertisers, data
+brokers or AI training sets.**
+
+**One processor.** Honne runs on a server rented from [Hetzner](https://www.hetzner.com), in
+Germany. The database, the app and the mail server that sends Honne's email are Kaperkunde's own
+software on that server, and the database is backed up, with a copy kept by Hetzner. No outside
+analytics service, no content delivery network, no mail provider. The full list is the
+[Honne subprocessor list](subprocessors.md).
+
+**The email path.** An emailed answer goes from our server through our own mail server, and then
+on to the mailbox of the person it is for, which belongs to them and their email provider.
+
+**Everyone with the link, for what is public.** What the first section lists as public is
+public. A link preview shown by a messaging app or social network shows the question and its
+image, as they are public.
+
+**When the law demands it.** We disclose data only on a formal legal demand, from a court or an
+authority entitled to ask, and we will tell you unless we are forbidden to. What we can give is
+what we hold, which is the list above, with the answers still locked.
+
+---
+
+## Taking it with you, or taking it down
+
+In **Account** you can **download your data** as one file (your account and questions, and the
+answers decrypted in your browser, which needs you to be signed in with your password) and
+**delete your account**, both at once and by yourself. If you cannot use Honne to do it, email
+**privacy@kaperkun.de** and we will do either for you; you hear back within 30 days, and
+normally a great deal sooner than that. You can also delete single answers, pause a question,
+or give it a new link at any time. This is how Kaperkunde's company-wide export promise is kept
+here: see [§4.1 of the Privacy Policy](../privacy.md#41-what-we-do-instead).
+
+Deleting your account removes it at once, with your keys, questions, share images, answers,
+sessions and sign-in links.
+
+---
+
+## Your rights, and who to complain to
+
+These are the same across everything Kaperkunde runs and are set out in
+[§9](../privacy.md#9-your-rights) and [§10](../privacy.md#10-supervisory-authority) of the
+Privacy Policy: access, correction, deletion, restriction, objection and portability, and the
+right to complain to the Dutch Data Protection Authority (Autoriteit Persoonsgegevens). You must
+be 16 or over to use Honne ([§11](../privacy.md#11-children)).
+
+---
+
+## Changes to this notice
+
+If this notice changes in a way that matters to you, the effective date at the top shows the
+current version, and every version is kept in the public repository it is published from.
