@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 10 December 2026  
+**Effective date:** 17 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -10,7 +10,7 @@
 **Privacy/GDPR requests:** privacy@kaperkun.de  
 **Legal notices:** legal@kaperkun.de  
 
-This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name, or **AJ Radio** (ajrad.io), the AI DJ for parties.
+This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **Honne** anonymous answers to a question you ask, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name, or **AJ Radio** (ajrad.io), the AI DJ for parties.
 
 This Policy is the company-wide one and applies to everything Kaperkunde runs. Each product also publishes a short notice of its own covering what that product holds, who it relies on, and how long it keeps things; where the two speak to the same question, the product notice is the more specific answer.
 
@@ -39,6 +39,7 @@ This Policy applies if you:
 - sign up for or use **[plek.je](https://plek.je)**
 - sign up for or use **Lore Spawner**, or receive an invitation to join someone there
 - sign up for or use **Study Guild**, add cards to one of its guilds, or open a member's invitation to a guild there
+- sign up for or use **Honne**, or send an answer to a question asked there
 - join the waitlist for, sign up for, or use **[pcp.gg](https://pcp.gg)**
 - join the waitlist for, sign up for, or host a party on **AJ**, or join a party there as a guest
 
@@ -87,6 +88,7 @@ Some of what a product holds only makes sense in that product — the devices yo
 | **[plek.je](https://plek.je)** managed hosting | [hosting/README.md](hosting/README.md) |
 | **Lore Spawner** | [lorespawner/privacy.md](lorespawner/privacy.md) |
 | **Study Guild** | [studyguild/privacy.md](studyguild/privacy.md) |
+| **Honne** | [honne/privacy.md](honne/privacy.md) |
 | **[pcp.gg](https://pcp.gg)** | [pcpgg/privacy.md](pcpgg/privacy.md) |
 | **AJ** | §2.5 below, and the [AJ Terms of Use](aj/terms.md) |
 
@@ -306,7 +308,7 @@ Deleted data may remain in backups until those expire or are overwritten.
 | Data | Purpose | Legal basis (typical) |
 |---|---|---|
 | Account and contact details | Create and manage accounts, communicate with you | Contract; legitimate interests |
-| Comments and user submissions | Display content, moderate abuse, respond where needed | Legitimate interests; consent where required |
+| Comments and user submissions | Display content, moderate abuse, respond where needed (for Honne: questions and images only; answers are encrypted and cannot be moderated) | Legitimate interests; consent where required |
 | Newsletter and membership data | Send requested content and manage subscriptions | Contract; consent |
 | Billing and payment data | Invoicing, payment processing, tax and accounting | Contract; legal obligation |
 | Support messages | Respond to requests and resolve issues | Contract; legitimate interests |
@@ -315,7 +317,7 @@ Deleted data may remain in backups until those expire or are overwritten.
 | Service-related email | Account notices, billing, security alerts, important service changes | Contract; legitimate interests |
 | Optional marketing email | Product news or offers, if you have not opted out | Consent or legitimate interests, where permitted |
 
-Website analytics covers Kaperkunde's own websites. Each visit is recorded by the site's own server and kept in the Token Center, Kaperkunde's own service, running on our own server. The IP address and the browser's user agent are read on the site's server to work out the country, the device class and the daily visitor number, and are not sent to the Token Center or stored. We set no cookie for this and keep nothing in the browser: no identifier in cookies, local storage or session storage. The pages measured include signed-in pages, where the address is recorded as its pattern only (a universe, a deck, a party) with any name, number or token taken out. A person's name, email address or account number is never part of a statistics record. We honour Do Not Track and Global Privacy Control: if your browser sends either, nothing is recorded about your visit. Each product's notice says where its pages are measured.
+Website analytics covers Kaperkunde's own websites. Each visit is recorded by the site's own server and kept in the Token Center, Kaperkunde's own service, running on our own server. The IP address and the browser's user agent are read on the site's server to work out the country, the device class and the daily visitor number, and are not sent to the Token Center or stored. We set no cookie for this and keep nothing in the browser: no identifier in cookies, local storage or session storage. The pages measured include signed-in pages, where the address is recorded as its pattern only (a universe, a deck, a party) with any name, number or token taken out. A person's name, email address or account number is never part of a statistics record. We honour Do Not Track and Global Privacy Control: if your browser sends either, nothing is recorded about your visit. Each product's notice says where its pages are measured; Honne's pages are not measured at all.
 
 An invite or referral code is kept with the visits it brought, so we can tell which invitations work. When the account that owns a code is deleted, the code is removed from the statistics: the visits stay in the daily totals, credited to no one.
 
@@ -347,7 +349,7 @@ For **[plek.je](https://plek.je)**, we also do not use hosted customer content f
 
 We use carefully selected subprocessors bound by appropriate contractual obligations.
 
-Each product publishes its own list as well, since what a product depends on is particular to it: [plek.je](hosting/subprocessors.md), [Lore Spawner](lorespawner/subprocessors.md), [Study Guild](studyguild/subprocessors.md) and [pcp.gg](pcpgg/subprocessors.md). AJ's are in §5.4.
+Each product publishes its own list as well, since what a product depends on is particular to it: [plek.je](hosting/subprocessors.md), [Lore Spawner](lorespawner/subprocessors.md), [Study Guild](studyguild/subprocessors.md), [Honne](honne/subprocessors.md) and [pcp.gg](pcpgg/subprocessors.md). AJ's are in §5.4.
 
 ### 5.1 When Kaperkunde is controller
 
@@ -357,6 +359,8 @@ These subprocessors help us operate Kaperkunde websites and hosting accounts:
 |---|---|---|
 | **Stripe** | Payment processing for hosting subscriptions and other Kaperkunde services | May process data outside the EEA; appropriate safeguards such as Standard Contractual Clauses are used where required |
 | **Porkbun** | DNS management for the `plek.je` platform domain — customer-chosen subdomain names are transmitted when provisioning hosting accounts | US-based; subdomain names linked to a customer's account may constitute personal data under GDPR |
+
+**Honne** relies on one processor, Hetzner Online GmbH, for its server and backups (Germany, European Union, as in §5.4 and the [Study Guild list](studyguild/subprocessors.md)). Mail is sent by Kaperkunde's own mail server, so there is no mail provider. See the [Honne subprocessor list](honne/subprocessors.md).
 
 We may update this list from time to time. Material changes will be communicated with reasonable notice where practical.
 
@@ -425,7 +429,7 @@ No online service can guarantee absolute security. You remain responsible for se
 
 ### 8.1 Kaperkunde websites and applications
 
-Our websites and applications use only first-party cookies that make something you asked for work — for example, keeping you signed in to your account, or remembering an invitation link you opened until you have signed up. Each product's notice names its cookies. Our usage statistics (§3) set no cookie and we use no advertising or tracking cookies, so no cookie consent banner is needed anywhere on our own properties. If that ever changes, we will describe the cookies in a notice on those sites and ask for consent where required before any non-essential cookie is placed.
+Our websites and applications use only first-party cookies that make something you asked for work — for example, keeping you signed in to your account, or remembering an invitation link you opened until you have signed up. Each product's notice names its cookies (Honne sets one, the session cookie that keeps you signed in). Our usage statistics (§3, which do not cover Honne) set no cookie and we use no advertising or tracking cookies, so no cookie consent banner is needed anywhere on our own properties. If that ever changes, we will describe the cookies in a notice on those sites and ask for consent where required before any non-essential cookie is placed.
 
 **AJ** keeps a host signed in with a session cookie, and recognises a guest's phone with a
 signed cookie and a random id in the browser's storage, which also holds the name the guest last

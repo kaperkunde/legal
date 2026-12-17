@@ -11,7 +11,8 @@
 **Legal notices:** legal@kaperkun.de  
 
 Honne lets you ask people one honest question and read what they say, with names left off if
-they like. These are the terms you accept by creating an account, and they are short because a
+they like. It is free, and it is open source under the MIT licence, so anyone can read its code
+and run their own copy. These are the terms you accept by creating an account, and they are short because a
 fair deal does not need many words. Most of them are about one thing: you can ask and answer
 freely, and there are limits on what we can see, and on what we can do about what is said.
 
@@ -105,7 +106,7 @@ simply asks, and not for a price. What we hold is set out in the
 
 ## 6. It is offered as it is
 
-Honne is provided as it is, to be used at your own risk. It may have bugs, may be down when you
+Honne is free, and it is provided as it is, to be used at your own risk. It may have bugs, may be down when you
 want it, and may lose data. We do not promise to keep your data, to back it up or to restore it,
 and there is no warranty of any kind and no promise of availability. To the extent the law
 allows, Kaperkunde is not liable for what you lose by relying on it; nothing here limits

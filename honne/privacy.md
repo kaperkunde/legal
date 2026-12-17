@@ -80,7 +80,7 @@ notifications on.
    An operator who turned dishonest, or whose server was taken over, could serve altered code
    or a different key. Encryption protects answers from a leaked database, a stolen backup and a
    demand for what we have stored. It does not protect against the people who run Honne choosing
-   to cheat. The code is open source and you can run your own copy.
+   to cheat. The code is open source (MIT licence) and you can run your own copy.
 3. **Sign-in by link.** The email about a new answer carries a link that signs you in for
    seven days. Anyone who gets that email, because it was forwarded or the mailbox was read, can
    use the link. It opens a limited sign-in: it can show that an answer exists, pause a question
@@ -135,7 +135,7 @@ a restart forgets them.
   [notice-and-action policy](../notice-and-action.md) sets out.
 - **Application logs.** What the app writes while it runs, such as errors and the outcome of
   scheduled jobs, so we can fix things that break. They do not hold answers or the addresses of
-  visitors. They stay on the server and are not sent to any other service.
+  visitors. They are kept for a limited time, stay on the server, and are not sent to any other service.
 
 That is the whole list. There is no advertising, no tracking pixel, no profiling of you and no
 analytics, ours or anyone else's, in Honne.
@@ -185,7 +185,7 @@ We send no marketing mail.
 | Sessions | One hundred and eighty days from last use; signing out ends one, and a password reset ends all of them |
 | The request counts for the rate limit | In memory only, until the program restarts or the window passes |
 | Reports you send, and our decisions | As the [notice-and-action policy](../notice-and-action.md) sets out |
-| Application logs | Limited by size; they stay on the server, with no fixed period |
+| Application logs | A limited time, with no fixed period stated here |
 
 Everything else goes when the account does.
 

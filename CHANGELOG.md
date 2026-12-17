@@ -41,6 +41,16 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.22] — 2026-12-17
+
+**Effective date:** 17 December 2026
+
+- Scope: named Honne in the introduction and in §1; §2.4: added the Honne row pointing at [honne/privacy.md](honne/privacy.md); §5: linked the [Honne subprocessor list](honne/subprocessors.md) and described Honne's one processor in §5.1
+- §3: the moderation of submissions is stated not to cover Honne answers, which are encrypted and cannot be moderated; the analytics statement and §8.1 say Honne's pages are not measured and that it sets one session cookie
+- Adds information about a product; nothing a user could rely on is taken away
+
+---
+
 ## [privacy-2026.21] — 2026-12-10
 
 **Effective date:** 10 December 2026

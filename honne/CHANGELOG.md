@@ -48,6 +48,7 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 **Effective date:** 17 December 2026
 
 - Initial Honne Terms of Use
+- States that Honne is free and open source (MIT licence)
 - Sixteen or over, confirmed at sign-up; what is not acceptable; Kaperkunde can remove questions
   and images and close accounts, giving the reason by email
 - Answers cannot be read by Kaperkunde, so Kaperkunde cannot moderate them; the asker controls the link (pause, new
