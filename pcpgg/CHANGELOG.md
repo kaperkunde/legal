@@ -27,6 +27,22 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
+## [pcpgg-privacy-2026.6] — 2026-12-17
+
+**Effective date:** 17 December 2026
+
+- The relay now adds up, per name, how many bytes passed each way each day (UTC), so abuse of
+  the relay can be spotted and stopped; this replaces the statement that the relay writes no byte
+  counts down
+- Never an address, a single connection, anything of what passed, or anything finer than a day;
+  daily totals are kept 90 days; legitimate interest
+- The statistics paragraph no longer says the relay's connections are "never measured"; it says
+  they are not part of the website statistics
+- Adds information about data that begins to be collected; the content of connections stays
+  unreadable to pcp.gg
+
+---
+
 ## [pcpgg-privacy-2026.5] — 2026-12-07
 
 **Effective date:** 7 December 2026
