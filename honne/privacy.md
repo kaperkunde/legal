@@ -63,7 +63,7 @@ do about them yourself.
 
 **Private, but not encrypted:** your email address, when an answer arrived (to the second), how
 long it is (in steps of 512 bytes), whether you have opened it, whether you have email
-notifications on, whether an answer allows replies, how many replies it has, which side wrote each one and when (to the second), their length (in steps of 512 bytes), whether you have opened a reply sent to you, and whether a thread was closed and by which side.
+notifications on, whether an answer allows replies, how many replies it has, which side wrote each one and when (to the second), their length (in steps of 512 bytes), whether and when you have opened a reply sent to you, and whether and when a thread was closed, and by which side.
 
 ---
 
@@ -77,14 +77,14 @@ notifications on, whether an answer allows replies, how many replies it has, whi
    answers we store, and we can read an answer that is being emailed. If you turn notifications
    off, the answer never leaves the answerer's browser in readable form, and your answers can
    be read only by opening Honne with your password.
-2. **Emailed replies.** If an answerer left an email address and allowed replies, each reply the asker writes is also emailed to that address. For that one message the address and the reply are sent from the asker's browser to our server, pass through our server and our mail server in readable form, and are then dropped; a copy stays in the answerer's mailbox. An emailed reply is not end-to-end encrypted. When an answerer writes back and the asker has notifications on, that message is emailed to the asker in the same way. With no email address and notifications off, a reply never leaves the browser in readable form.
+2. **Emailed replies.** If an answerer left an email address and allowed replies, each reply the asker writes is also emailed to that address. For that one message the address and the reply are sent from the asker's browser to our server, pass through our server and Kaperkunde's own mail server in readable form for delivery, and are not stored by Honne; a copy stays in the answerer's mailbox. An emailed reply is not end-to-end encrypted. When an answerer writes back and the asker has notifications on, that message is emailed to the asker in the same way. With no email address and notifications off, a reply never leaves the browser in readable form.
 3. **The reply link.** An answerer who allows replies gets a private link, shown once. Whoever holds it can read the thread and write as the answerer. We do not have the link and cannot send it again or restore it. A thread also shows the asker that its messages come from the same person, and when they came back to write.
 4. **We serve the code.** Your browser gets Honne's code, and your public key, from our server.
    An operator who turned dishonest, or whose server was taken over, could serve altered code
    or a different key. Encryption protects answers from a leaked database, a stolen backup and a
    demand for what we have stored. It does not protect against the people who run Honne choosing
    to cheat. The code is open source (MIT licence) and you can run your own copy.
-5. **Sign-in by link.** The email about a new answer carries a link that signs you in for
+5. **Sign-in by link.** The email about a new answer or a reply carries a link that signs you in for
    seven days. Anyone who gets that email, because it was forwarded or the mailbox was read, can
    use the link. It opens a limited sign-in: it can show that an answer exists, pause a question,
    delete an answer and close replies on an answer, but it cannot read one or write a reply, because only your password does that.
@@ -125,8 +125,8 @@ address, and for someone answering a question, no number made from one either.
 - **Answers.** Each answer as an encrypted block, with the time it arrived, which question it
   belongs to, and whether you have opened it. No IP address, no browser details, no name or email
   in the clear.
-- **Replies.** For an answer that allows replies: a one-way hash that lets the answerer's link find the thread, the answerer's own copy of their answer (encrypted), and each reply as an encrypted block with which side wrote it, the time it arrived and, for replies sent to you, whether you have opened it. No IP address, no browser details, no name or email, and not the link itself.
-- **Sign-in links.** The links emailed to you with a new answer, stored only as a one-way
+- **Replies.** For an answer that allows replies: a one-way hash that lets the answerer's link find the thread, the answerer's own copy of their answer (encrypted), and each reply as an encrypted block with which side wrote it, the time it arrived and, for replies sent to you, whether and when you have opened it. We also keep a one-way tag that lets us check an emailed reply goes to the address the answerer typed; the address cannot be read from it. No IP address, no browser details, no name or email, and not the link itself.
+- **Sign-in links.** The links emailed to you with a new answer or a reply, stored only as a one-way
   hash, and the sessions made from them.
 - **Sessions.** Each sign-in session is kept so you stay signed in.
 - **Reports.** A report is an email you send to abuse@kaperkun.de from your own mail app, and
@@ -178,7 +178,7 @@ once the message is sent; they are not written to the database. An answerer who 
 
 **Leaving an email address means you are not anonymous.** The asker sees it and can write to you directly. We cannot read it where it is stored, inside your encrypted answer, but it passes through our server and mail server in readable form whenever an email is sent that carries it or goes to it.
 
-If you tick "Allow replies", your browser makes a private reply link and shows it to you once. To stay anonymous, leave no email address and use the link to check back for replies. Nothing is kept in your browser, so if you lose the link the thread cannot be recovered. You can end a thread from the link at any time; after that nothing more can be posted to it or emailed to you from it.
+If you tick "Allow replies", your browser makes a private reply link and shows it to you once. To stay anonymous, leave no email address and use the link to check back for replies. Honne keeps nothing in your browser, but once you open the link your browser's history holds it, and may sync it to your other devices. On a shared or work device, open it in a private window. If you lose the link the thread cannot be recovered. You can end a thread from the link at any time; after that nothing more can be posted to it or emailed to you from it.
 
 ### Cookies and what stays in your browser
 
@@ -215,7 +215,7 @@ We send no marketing mail.
 | Answers | Until you delete them, or delete the question or the account |
 | Replies | As long as the answer they belong to |
 | An uploaded share image | As long as the question |
-| Sign-in links emailed with an answer | Seven days |
+| Sign-in links emailed with an answer or a reply | Seven days |
 | An account whose email address was never verified | Seven days, then deleted |
 | Sessions | One hundred and eighty days from last use; signing out ends one, and a password reset ends all of them |
 | The request counts for the rate limit | In memory only, until the program restarts or the window passes |

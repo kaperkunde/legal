@@ -102,7 +102,7 @@ A report about a reply works the same way as one about an answer: we cannot read
 ## 5. Anonymity has limits
 
 Honne does not save an IP address with an answer, and the person asking cannot tell who answered
-unless the answerer chose to say.
+unless the answerer chose to say. In a reply thread the asker can see that several messages come from the same person, and when (the [privacy notice](privacy.md#the-limits-of-what-we-promise) says so).
 
 **Anonymity does not hold against a lawful legal order.** A court or an authority entitled to ask can
 order us to hand over what we hold, and we do not take the position that anonymity is a reason to

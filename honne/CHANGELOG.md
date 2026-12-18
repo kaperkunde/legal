@@ -38,8 +38,10 @@ picks the new version up as a dependency update, so nothing else needs bumping.
   arrived and, for replies to the asker, whether they opened it. No IP address, no browser details,
   no name or email, and not the link
 - States that emailed replies are not end-to-end encrypted: an address and a reply pass through
-  Honne's server and mail server in readable form for that one send, and a copy stays in the
-  mailbox
+  Honne's server and Kaperkunde's own mail server in readable form for delivery and are not
+  stored by Honne, and a copy stays in the mailbox. States that a one-way tag keeps an emailed
+  reply to the address the answerer typed, and that an opened reply link stays in the browser's
+  history
 - States that leaving an email address means an answerer is not anonymous, and that mail sent to
   an address may reach someone else
 - Describes the reply link: shown once, a bearer link, cannot be restored; a thread shows the asker
