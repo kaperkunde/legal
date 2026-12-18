@@ -27,6 +27,46 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 
 ---
 
+## [honne-privacy-2026.3] — 2026-12-18
+
+**Effective date:** 18 December 2026
+
+- Adds reply threads: an answerer can allow replies, get a private reply link, and write back;
+  the asker can reply under the answer
+- Says what is held for a thread: a one-way hash that lets the link find it, the answerer's own
+  copy of their answer, and each reply as an encrypted block with which side wrote it, when it
+  arrived and, for replies to the asker, whether they opened it. No IP address, no browser details,
+  no name or email, and not the link
+- States that emailed replies are not end-to-end encrypted: an address and a reply pass through
+  Honne's server and mail server in readable form for that one send, and a copy stays in the
+  mailbox
+- States that leaving an email address means an answerer is not anonymous, and that mail sent to
+  an address may reach someone else
+- Describes the reply link: shown once, a bearer link, cannot be restored; a thread shows the asker
+  that its messages come from one writer and when they came back; an answerer can end a thread
+- A limited sign-in by link can now also close replies on an answer, but cannot write a reply
+- Adds counted events: a reply link is made, a reply or a follow-up is sent. The page a reply link
+  opens is counted like the question page, with no visitor number
+- Still true and unchanged: no access logs are kept, and the IP address is not stored with an
+  answer or a reply
+
+---
+
+## [honne-terms-2026.2] — 2026-12-18
+
+**Effective date:** 18 December 2026
+
+- Covers reply threads: writing in one needs no account and the rules in section 3 apply to
+  replies as they do to answers
+- Says a thread is locked so that only the asker and the holder of the answerer's private reply
+  link can read it
+- Adds the asker's control to close replies on an answer (deleting the answer removes the thread),
+  states that a new link does not close existing threads, and that an answerer can end a thread
+  from their reply link
+- Extends the rate-limit sentence, the harassment rule and the reporting section to replies
+
+---
+
 ## [honne-privacy-2026.2] — 2026-12-17
 
 **Effective date:** 17 December 2026
