@@ -34,7 +34,7 @@ The Agreement consists of the Terms of Service, Plan Details, [Privacy Policy](.
 9. [Enforcement](tos.md#9-enforcement)
 10. [Notice-and-action](tos.md#10-notice-and-action)
 11. [Domains and DNS](tos.md#11-domains-and-dns)
-12. [Email and Mailgun](tos.md#12-email-and-mailgun)
+12. [Email](tos.md#12-email)
 13. [Memberships, payments, and Stripe](tos.md#13-memberships-payments-and-stripe)
 14. [Site analytics and visit data](tos.md#14-site-analytics-and-visit-data)
 15. [Custom code, themes, plugins, and integrations](tos.md#15-custom-code-themes-plugins-and-integrations)

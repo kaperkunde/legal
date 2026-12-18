@@ -27,6 +27,25 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [hosting-tos-2026.6] — 2026-12-18
+
+**Effective date:** 18 December 2026
+
+- §3 Services covered: "Mailgun setup assistance" is now "Email setup assistance"
+- §12 Email (was "Email and Mailgun"): managed email goes through plek.je's own mail server, run on plek.je's hosting infrastructure, with Mailgun used only for sites that have not moved yet; "BYO Mailgun" is now "BYO email provider"
+- No new acceptance needed: the commit carries `Acceptance: unchanged`, so plek.je keeps recording acceptance against hosting-tos-2026.5
+
+---
+
+## [hosting-subprocessors-2026.5] — 2026-12-18
+
+**Effective date:** 18 December 2026
+
+- Hetzner Cloud: also hosts plek.je's own mail server for the managed email option, in the EU (Germany) for sites in either region
+- Mailgun (Sinch): only for managed-email sites that have not yet moved to plek.je's own mail server; removed once every site has moved
+
+---
+
 ## [hosting-tos-2026.5] — 2026-12-01
 
 **Effective date:** 1 December 2026
