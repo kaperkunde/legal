@@ -3,7 +3,7 @@
 Legal documentation for **Honne**, where you ask people one honest question and read what they
 say, operated by Kaperkunde, at [honne.kaperkun.de](https://honne.kaperkun.de).
 
-**Effective date: 17 December 2026** · [Repository overview](../README.md)
+**Effective date: 18 December 2026** · [Repository overview](../README.md)
 
 ---
 

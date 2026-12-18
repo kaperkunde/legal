@@ -1,6 +1,6 @@
 # Honne Terms of Use
 
-**Effective date:** 17 December 2026  
+**Effective date:** 18 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -28,8 +28,8 @@ an account is under 16, we close it and tell you why. One account per person; th
 yours, and so is whatever is done with it, so do not hand your password to anybody else. Keep
 your email address current, since it is how we reach you.
 
-Answering a question needs no account. The rules in [§3](#3-what-is-not-acceptable) apply to
-whoever writes an answer all the same.
+Answering a question, and writing in a reply thread, needs no account. The rules in [§3](#3-what-is-not-acceptable) apply to
+whoever writes an answer or a reply all the same.
 
 ---
 
@@ -41,7 +41,7 @@ cannot read it. That is also why we cannot remove or filter an answer for you: w
 what it says. One thing to know: if the asker has email notifications on, an answer passes
 through our server and mail server readable, on its way to them. The
 [privacy notice](privacy.md#the-limits-of-what-we-promise) says so, and what else the promise
-does not cover.
+does not cover. The same holds for replies: if an answerer allowed them, the thread under that answer is locked so that only the asker and the holder of the answerer's private reply link can read it.
 
 **The asker controls their link.** An asker can:
 
@@ -49,12 +49,14 @@ does not cover.
   can send anything further through that link;
 - pause a question, or make a new link (which stops the old one working), as softer options;
 - delete any answer;
+- close replies on an answer, which stops anything further being written in that thread; deleting the answer removes the thread;
 - require a name on the answers to a question;
 - set a word filter, which blurs answers that contain words they choose. It runs in the asker's
   browser, after the answer is unlocked.
 
-Honne also limits how many answers one person can send to a link in a short time, and how long an
-answer can be.
+Making a new link does not close reply threads on answers already received. An answerer can end a thread from their reply link.
+
+Honne also limits how many answers and replies one person can send in a short time, and how long they can be.
 
 **A question is public.** The question, its note, its share image and the asker's display name
 can be seen by anyone with the link. Ask only what you are content to publish.
@@ -66,7 +68,7 @@ can be seen by anyone with the link. Ask only what you are content to publish.
 - Anything illegal, and anything sexual involving children, real or fictional.
 - Threats, or anything meant to make somebody fear for themselves or others.
 - Harassment: using Honne to hound, shame or expose a person, in a question, a note, an image, a
-  display name or an answer.
+  display name, an answer or a reply.
 - Attacking the service: breaking into other people's accounts, probing for holes you have not
   been invited to probe, or flooding a link or the site with traffic.
 
@@ -93,12 +95,14 @@ What we cannot do is read an answer, so a report about an answer reaches us with
 The report can quote it, if the person sending it chooses to paste it in. The asker can delete
 it themselves, whatever the report decides.
 
+A report about a reply works the same way as one about an answer: we cannot read it, so paste it if you want us to see it. An answerer who gets replies they do not want can end the thread from their reply link, and report the asker to abuse@kaperkun.de.
+
 ---
 
 ## 5. Anonymity has limits
 
 Honne does not save an IP address with an answer, and the person asking cannot tell who answered
-unless the answerer chose to say.
+unless the answerer chose to say. In a reply thread the asker can see that several messages come from the same person, and when (the [privacy notice](privacy.md#the-limits-of-what-we-promise) says so).
 
 **Anonymity does not hold against a lawful legal order.** A court or an authority entitled to ask can
 order us to hand over what we hold, and we do not take the position that anonymity is a reason to

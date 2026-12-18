@@ -1,6 +1,6 @@
 # Honne Privacy Notice
 
-**Effective date:** 17 December 2026  
+**Effective date:** 18 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -53,6 +53,7 @@ So write into a question only what you are content for anyone with the link to r
 - The answers people send you.
 - The name and email address an answerer chose to add to an answer. They are inside the
   encrypted answer.
+- Replies. If an answerer allowed replies, the messages you and they write under that answer, and the answerer's own copy of what they first wrote. They are locked with a key that exists only in the answerer's private reply link and, sealed, inside their answer to you.
 - Your word filter: the list of words you ask Honne to blur. It is stored encrypted to you.
 
 Your answers are locked in the answerer's browser with your public key, and only your password
@@ -61,8 +62,8 @@ answers, and we cannot: the [terms](terms.md#2-who-controls-an-answer) say what 
 do about them yourself.
 
 **Private, but not encrypted:** your email address, when an answer arrived (to the second), how
-long it is (in steps of 512 bytes), whether you have opened it, and whether you have email
-notifications on.
+long it is (in steps of 512 bytes), whether you have opened it, whether you have email
+notifications on, whether an answer allows replies, how many replies it has, which side wrote each one and when (to the second), their length (in steps of 512 bytes), whether and when you have opened a reply sent to you, and whether and when a thread was closed, and by which side.
 
 ---
 
@@ -76,21 +77,23 @@ notifications on.
    answers we store, and we can read an answer that is being emailed. If you turn notifications
    off, the answer never leaves the answerer's browser in readable form, and your answers can
    be read only by opening Honne with your password.
-2. **We serve the code.** Your browser gets Honne's code, and your public key, from our server.
+2. **Emailed replies.** If an answerer left an email address and allowed replies, each reply the asker writes is also emailed to that address. For that one message the address and the reply are sent from the asker's browser to our server, pass through our server and Kaperkunde's own mail server in readable form for delivery, and are not stored by Honne; a copy stays in the answerer's mailbox. An emailed reply is not end-to-end encrypted. When an answerer writes back and the asker has notifications on, that message is emailed to the asker in the same way. With no email address and notifications off, a reply never leaves the browser in readable form.
+3. **The reply link.** An answerer who allows replies gets a private link, shown once. Whoever holds it can read the thread and write as the answerer. We do not have the link and cannot send it again or restore it. A thread also shows the asker that its messages come from the same person, and when they came back to write.
+4. **We serve the code.** Your browser gets Honne's code, and your public key, from our server.
    An operator who turned dishonest, or whose server was taken over, could serve altered code
    or a different key. Encryption protects answers from a leaked database, a stolen backup and a
    demand for what we have stored. It does not protect against the people who run Honne choosing
    to cheat. The code is open source (MIT licence) and you can run your own copy.
-3. **Sign-in by link.** The email about a new answer carries a link that signs you in for
+5. **Sign-in by link.** The email about a new answer or a reply carries a link that signs you in for
    seven days. Anyone who gets that email, because it was forwarded or the mailbox was read, can
-   use the link. It opens a limited sign-in: it can show that an answer exists, pause a question
-   and delete an answer, but it cannot read one, because only your password does that.
-4. **Passwords.** We never see your password, so we cannot check that it is strong or that you
+   use the link. It opens a limited sign-in: it can show that an answer exists, pause a question,
+   delete an answer and close replies on an answer, but it cannot read one or write a reply, because only your password does that.
+6. **Passwords.** We never see your password, so we cannot check that it is strong or that you
    have not used it elsewhere. If you forget it, we cannot recover it, and the answers you
    already hold cannot be read again; the sign-up form says so, and asks you to tick it.
-5. **A reset by email.** Whoever controls your mailbox can reset your password and take over
+7. **A reset by email.** Whoever controls your mailbox can reset your password and take over
    the account, though not read the answers sent before, which stay locked.
-6. **What the pattern shows.** Even encrypted, the number of answers, the time of each, and
+8. **What the pattern shows.** Even encrypted, the number of answers, the time of each, and
    their length (in steps of 512 bytes) are visible to us.
 
 ---
@@ -122,7 +125,8 @@ address, and for someone answering a question, no number made from one either.
 - **Answers.** Each answer as an encrypted block, with the time it arrived, which question it
   belongs to, and whether you have opened it. No IP address, no browser details, no name or email
   in the clear.
-- **Sign-in links.** The links emailed to you with a new answer, stored only as a one-way
+- **Replies.** For an answer that allows replies: a one-way hash that lets the answerer's link find the thread, the answerer's own copy of their answer (encrypted), and each reply as an encrypted block with which side wrote it, the time it arrived and, for replies sent to you, whether and when you have opened it. We also keep a one-way tag that lets us check an emailed reply goes to the address the answerer typed; the address cannot be read from it. No IP address, no browser details, no name or email, and not the link itself.
+- **Sign-in links.** The links emailed to you with a new answer or a reply, stored only as a one-way
   hash, and the sessions made from them.
 - **Sessions.** Each sign-in session is kept so you stay signed in.
 - **Reports.** A report is an email you send to abuse@kaperkun.de from your own mail app, and
@@ -140,12 +144,12 @@ address, and for someone answering a question, no number made from one either.
     no question link, question, answer, account or name is in the statistics.
   - *A few counted events.* Sign-up steps (the landing page, the sign-up page, an account made,
     an email verified, a first question made), and the number of times a question is made,
-    paused, deleted or given a new link, an answer is sent, and a "Report" link is clicked.
+    paused, deleted or given a new link, an answer is sent, a reply link is made, a reply or a follow-up is sent, and a "Report" link is clicked.
     Each is a bare count: nothing about which question, answer or person is attached.
   - *The visit itself.* The time, whether the device is a desktop, mobile or tablet, and its
     browser and operating system. For people who ask questions, also the site that sent them, any
     campaign tag in the link and an approximate country when the connection shows one.
-  - *Not for answerers.* On a question page and when an answer is sent, only the kind of page,
+  - *Not for answerers.* On a question page, on the page a reply link opens, and when an answer or a follow-up is sent, only the kind of page,
     the time, and the device, browser and system are recorded. Nobody who answers is given a
     visitor number, and no country and no sending site is recorded for them.
   - *A visitor number, for askers only.* On the pages for people who ask questions, a visitor
@@ -170,8 +174,11 @@ Somebody who answers a question needs no account. What they type, and the name a
 they add if they choose to, is locked in their browser before it is sent, and then stored as in
 "Answers" above. If the asker has notifications on, the same text, name and email are also put
 in the email to the asker, as the limits section says, and then dropped from our server's memory
-once the message is sent; they are not written to the database. An answerer who gives an email
-address is trusted only as far as they typed it: Honne does not check it.
+once the message is sent; they are not written to the database. An answerer who gives an email address is trusted only as far as they typed it: Honne does not check it, and mail sent to it may reach someone else.
+
+**Leaving an email address means you are not anonymous.** The asker sees it and can write to you directly. We cannot read it where it is stored, inside your encrypted answer, but it passes through our server and mail server in readable form whenever an email is sent that carries it or goes to it.
+
+If you tick "Allow replies", your browser makes a private reply link and shows it to you once. To stay anonymous, leave no email address and use the link to check back for replies. Honne keeps nothing in your browser, but once you open the link your browser's history holds it, and may sync it to your other devices. On a shared or work device, open it in a private window. If you lose the link the thread cannot be recovered. You can end a thread from the link at any time; after that nothing more can be posted to it or emailed to you from it.
 
 ### Cookies and what stays in your browser
 
@@ -194,8 +201,8 @@ without them: that is the contract between us. The rate limit, the application l
 reports rest on our legitimate interest in keeping Honne up, secure and free of abuse. The usage
 statistics rest on our legitimate interest in understanding how the service is used, which is why
 no consent is asked for them. Nothing
-here is decided about you by a machine. Honne sends two kinds of email: account mail (verifying
-your address, resetting your password) and, unless you turn it off, a note for each new answer.
+here is decided about you by a machine. Honne sends three kinds of email: account mail (verifying
+your address, resetting your password), unless you turn it off, a note for each new answer and each reply written back to you, and, to an answerer who left an email address and allowed replies, the replies the asker writes.
 We send no marketing mail.
 
 ---
@@ -206,8 +213,9 @@ We send no marketing mail.
 |---|---|
 | Your account, questions and settings | Until you delete the account |
 | Answers | Until you delete them, or delete the question or the account |
+| Replies | As long as the answer they belong to |
 | An uploaded share image | As long as the question |
-| Sign-in links emailed with an answer | Seven days |
+| Sign-in links emailed with an answer or a reply | Seven days |
 | An account whose email address was never verified | Seven days, then deleted |
 | Sessions | One hundred and eighty days from last use; signing out ends one, and a password reset ends all of them |
 | The request counts for the rate limit | In memory only, until the program restarts or the window passes |
@@ -250,7 +258,7 @@ what we hold, which is the list above, with the answers still locked.
 ## Taking it with you, or taking it down
 
 In **Account** you can **download your data** as one file (your account and questions, and the
-answers decrypted in your browser, which needs you to be signed in with your password) and
+answers and replies decrypted in your browser, which needs you to be signed in with your password) and
 **delete your account**, both at once and by yourself. If you cannot use Honne to do it, email
 **privacy@kaperkun.de** and we will do either for you; you hear back within 30 days, and
 normally a great deal sooner than that. You can also delete single answers, pause a question,
@@ -258,7 +266,7 @@ or give it a new link at any time. This is how Kaperkunde's company-wide export 
 here: see [§4.1 of the Privacy Policy](../privacy.md#41-what-we-do-instead).
 
 Deleting your account removes it at once, with your keys, questions, share images, answers,
-sessions and sign-in links.
+replies, sessions and sign-in links.
 
 ---
 
