@@ -1,6 +1,6 @@
 # plek.je Terms of Service
 
-**Effective date:** 1 December 2026  
+**Effective date:** 18 December 2026  
 **Provider:** Kaperkunde, operating as **[plek.je](https://plek.je)**  
 **Website:** [https://plek.je](https://plek.je)  
 **KVK number:** 42061326  
@@ -61,7 +61,7 @@ plek.je may provide:
 - Ghost hosting
 - A choice of dedicated hosting region — European Union or United States — selected by you for each hosted site
 - Domain and DNS assistance
-- Mailgun setup assistance
+- Email setup assistance
 - Backup and restore assistance
 - Maintenance and software updates
 - HTTPS/SSL for custom domains where supported
@@ -178,13 +178,13 @@ plek.je may assist with domain and DNS setup. Domain loss, expiration, registrar
 
 ---
 
-## 12. Email and Mailgun
+## 12. Email
 
-Ghost supports newsletters through email providers such as Mailgun. Two options are available:
+Ghost sends your site's sign-in links, member emails, and newsletters by email. Three options are available:
 
-**Managed email (Easy 10k):** plek.je provisions a dedicated sending domain on its Mailgun account on your behalf. A usage allowance applies; see the current plan details on the pricing page. When you use this option, Mailgun processes outbound email data as a subprocessor of plek.je — see the [Subprocessor List](subprocessors.md). plek.je may adjust the allowance, suspend the managed email service, or require you to switch to a BYO configuration with reasonable notice, except where immediate action is required to prevent abuse or harm to the Service.
+**Managed email (Easy 10k):** plek.je sends your site's email through its own mail server, which plek.je operates on its hosting infrastructure, and sets up the sending records for your site's domain on your behalf. No third-party email provider processes this email; the infrastructure it runs on is listed in the [Subprocessor List](subprocessors.md). Until every site has moved to plek.je's own mail server, some managed email may still be delivered through Mailgun, as listed there. A usage allowance applies; see the current plan details on the pricing page. plek.je may adjust the allowance, suspend the managed email service, or require you to switch to a BYO configuration with reasonable notice, except where immediate action is required to prevent abuse or harm to the Service.
 
-**BYO Mailgun:** You set up, maintain, and contract directly with Mailgun or another email provider. In this case, the provider is a direct relationship between you and that third party, not a plek.je subprocessor.
+**BYO email provider:** You set up, maintain, and contract directly with Mailgun or another email provider. In this case, the provider is a direct relationship between you and that third party, not a plek.je subprocessor.
 
 **Your own mail server:** If you connect your own mail server, mail your site sends through it is sent by you, under your provider’s terms. Plek.je is not responsible for its delivery, limits or reputation.
 

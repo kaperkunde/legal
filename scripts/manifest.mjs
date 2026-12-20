@@ -9,8 +9,12 @@
 //
 // The last commit that changed a document is what an app records acceptance
 // against (plek.je does it for hosting/tos.md), so a correction to one
-// document never makes anybody accept another again. It needs the whole
-// history: run it in a full clone, never a shallow one.
+// document never makes anybody accept another again. A commit carrying the
+// trailer `Acceptance: unchanged` is passed over: an editorial change, or one
+// that needs no new consent, keeps the commit (and date) acceptance was
+// recorded against, so nobody has to accept the document again. Its blob is
+// still the one that ships. It needs the whole history: run it in a full
+// clone, never a shallow one.
 //
 // Plain Node, nothing to install.
 
@@ -62,6 +66,28 @@ function tagPattern(path) {
   const prefix = path.replace(/\.md$/, "").replaceAll("/", "-")
   const escaped = prefix.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
   return new RegExp(`^${escaped}-(\\d+)\\.(\\d+)$`)
+}
+
+const NO_NEW_ACCEPTANCE = "unchanged"
+
+/**
+ * The last commit that changed `path` and asked for acceptance: the newest one
+ * without the trailer `Acceptance: unchanged`.
+ */
+function acceptanceCommit(path) {
+  const log = git(
+    "log",
+    "--format=%H%x00%cI%x00%(trailers:key=Acceptance,valueonly,separator=%x2C)%x1e",
+    "--",
+    path,
+  )
+  for (const entry of log.split("\x1e")) {
+    const [commit, date, trailer = ""] = entry.trim().split("\0")
+    if (!commit) continue
+    const values = trailer.split(",").map((value) => value.trim().toLowerCase())
+    if (!values.includes(NO_NEW_ACCEPTANCE)) return { commit, date }
+  }
+  return { commit: "", date: "" }
 }
 
 function documents() {
@@ -146,8 +172,8 @@ function generate() {
       fail(`${path} differs from HEAD. Commit it first: the manifest names commits.`)
     }
 
-    const [commit, date] = git("log", "-1", "--format=%H%x00%cI", "--", path).split("\0")
-    if (!commit) fail(`no commit changes ${path}`)
+    const { commit, date } = acceptanceCommit(path)
+    if (!commit) fail(`no commit changes ${path} without \`Acceptance: ${NO_NEW_ACCEPTANCE}\``)
 
     const tag = latestTag(path, allTags)
 
