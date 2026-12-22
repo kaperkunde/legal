@@ -151,6 +151,17 @@ code, give a name for the party, and have no account.
   at once; nobody can read that back. The host sees each listening guest's name, music service and
   state, never the device. The entry ends when the guest stops, is removed by the host, the host
   switches listening off, the party ends, or the guest's account is used to claim the party's deck.
+- **Problem reports.** "Report a problem" sends what you write to
+  [Kaido](https://support.kaperkun.de), Kaperkunde's own support system. With it go an id for you
+  (your account's, your guest id in the party or your device's; with none of those, a scrambled form
+  of your internet address), the page you were on with any party code taken out, the party's id
+  and AJ's version. Your email address goes along if your account has a confirmed one, or if you
+  type one in while signed out. The DJ can report a problem of its own the same way, in its own
+  words, with the party's id and the model it runs on: AJ blanks guests' names, guests' messages
+  quoted whole and email addresses first, and the DJ is told to leave guests out of it. AJ keeps no
+  copy of what a person reports; the DJ's own report stays in its thread, below. What Kaido does
+  with a report, and for how long it is kept, is in the
+  [Kaido Privacy Notice](kaido/privacy.md).
 - **What the DJ did.** A log of the DJ's actions with the reason it gave, and a record of each
   time it looked at the room: when, why (a chat message, a vote, or a queue running low, with
   the guest whose message prompted it), how it went and what it cost.
@@ -188,7 +199,7 @@ code, give a name for the party, and have no account.
   Kaperkunde services. The proxy keeps an ordinary log of the requests it answers: the internet
   address, the time, the address asked for, the answer and the browser. Beyond a host's sign-in
   sessions, AJ's own code keeps no record of internet addresses; it counts requests per address
-  in memory, for a minute, to stop floods.
+  in memory, for a minute (for problem reports, an hour), to stop floods.
 
 - **Usage statistics.** Kaperkunde counts how AJ's pages are used, signed-in and party pages
   included. For each page opened we record which page it was, with any party code, name, number
@@ -214,8 +225,8 @@ the room likes.
 A host's account, their parties, and what is said and played in them are what the service a host
 signs up for is made of, and a guest's name and messages are what joining a party is — so both
 rest on our contract with you. The guest's device id and taste list, the DJ's log and
-transcripts, the DJ's thread, music searches and the server logs rest on our legitimate interest
-in a DJ that remembers what the room likes and what it has already done, in finding out why the DJ did something odd, in not running out of
+transcripts, the DJ's thread, problem reports, music searches and the server logs rest on our legitimate interest
+in a DJ that remembers what the room likes and what it has already done, in finding out why the DJ did something odd, in fixing what goes wrong, in not running out of
 a music service's quota, and in keeping the service up and safe. You can object to any of those:
 ask, and we stop.
 
@@ -280,6 +291,7 @@ Guests' phones load neither service.
 | The DJ's thread and the checker's verdicts | Deleted with the party, and so with the host's account. Otherwise 48 hours after the party ended or the thread was last written, and the verdicts 48 hours after they were made |
 | What the browser of the device that plays the music remembers | The party and service last played: 12 hours. Whether music was playing: 2 minutes, and it goes when the tab closes. The service last used: until another replaces it, or the browser's storage is cleared |
 | Spoken breaks (text and audio) | 24 hours |
+| Problem reports | A person's: not kept by AJ. The DJ's: with its thread. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md) says |
 | DJ transcripts | 48 hours, and they are gone sooner whenever the app restarts |
 | Music searches | 7 days |
 | Sign-in by QR code | Minutes: the code expires |
