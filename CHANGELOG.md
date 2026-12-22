@@ -32,6 +32,15 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.26] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- §2.5 (AJ): adds problem reports, sent by a person or by the DJ to Kaido, Kaperkunde's own
+  support system: what goes with them, why, and where a copy is kept
+
+---
+
 ## [privacy-2026.25] — 2026-12-22
 
 **Effective date:** 22 December 2026
