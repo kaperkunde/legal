@@ -16,7 +16,8 @@ Product-specific documents have changelogs of their own:
 [honne/CHANGELOG.md](honne/CHANGELOG.md) (`honne-privacy-`, `honne-terms-`, `honne-subprocessors-`)
 [pcpgg/CHANGELOG.md](pcpgg/CHANGELOG.md) (`pcpgg-privacy-`, `pcpgg-terms-`, `pcpgg-subprocessors-`)
 [pcp/CHANGELOG.md](pcp/CHANGELOG.md) (`pcp-privacy-`, `pcp-terms-`)
-and [aj/CHANGELOG.md](aj/CHANGELOG.md) (`aj-terms-`).
+[aj/CHANGELOG.md](aj/CHANGELOG.md) (`aj-terms-`)
+and [kaido/CHANGELOG.md](kaido/CHANGELOG.md) (`kaido-privacy-`, `kaido-terms-`, `kaido-subprocessors-`).
 
 ### View a tagged version
 
@@ -28,6 +29,15 @@ git show privacy-2026.2:privacy.md
 On GitHub: `https://github.com/kaperkunde/legal/releases/tag/<tag-name>`
 
 When publishing a new version, commit the change, create the tag, push both, and add an entry below.
+
+---
+
+## [privacy-2026.24] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- Adds Kaido, Kaperkunde's support portal at support.kaperkun.de, to the intro, §1, §2.4 and §5,
+  pointing at [its own notice](kaido/privacy.md) and [subprocessor list](kaido/subprocessors.md)
 
 ---
 

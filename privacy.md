@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 17 December 2026  
+**Effective date:** 22 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -10,7 +10,7 @@
 **Privacy/GDPR requests:** privacy@kaperkun.de  
 **Legal notices:** legal@kaperkun.de  
 
-This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **Honne** anonymous answers to a question you ask, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name, or **AJ Radio** (ajrad.io), the AI DJ for parties.
+This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **Honne** anonymous answers to a question you ask, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name, or **AJ Radio** (ajrad.io), the AI DJ for parties, or **Kaido** (support.kaperkun.de), where you report problems with our apps.
 
 This Policy is the company-wide one and applies to everything Kaperkunde runs. Each product also publishes a short notice of its own covering what that product holds, who it relies on, and how long it keeps things; where the two speak to the same question, the product notice is the more specific answer.
 
@@ -42,6 +42,7 @@ This Policy applies if you:
 - sign up for or use **Honne**, or send an answer to a question asked there
 - join the waitlist for, sign up for, or use **[pcp.gg](https://pcp.gg)**
 - join the waitlist for, sign up for, or host a party on **AJ**, or join a party there as a guest
+- report a problem or make a request through **Kaido**, or follow an issue there
 
 ---
 
@@ -90,6 +91,7 @@ Some of what a product holds only makes sense in that product — the devices yo
 | **Study Guild** | [studyguild/privacy.md](studyguild/privacy.md) |
 | **Honne** | [honne/privacy.md](honne/privacy.md) |
 | **[pcp.gg](https://pcp.gg)** | [pcpgg/privacy.md](pcpgg/privacy.md) |
+| **Kaido** (support.kaperkun.de) | [kaido/privacy.md](kaido/privacy.md) |
 | **AJ** | §2.5 below, and the [AJ Terms of Use](aj/terms.md) |
 
 Those notices add detail. They never take away a right this Policy gives you.
@@ -349,7 +351,7 @@ For **[plek.je](https://plek.je)**, we also do not use hosted customer content f
 
 We use carefully selected subprocessors bound by appropriate contractual obligations.
 
-Each product publishes its own list as well, since what a product depends on is particular to it: [plek.je](hosting/subprocessors.md), [Lore Spawner](lorespawner/subprocessors.md), [Study Guild](studyguild/subprocessors.md), [Honne](honne/subprocessors.md) and [pcp.gg](pcpgg/subprocessors.md). AJ's are in §5.4.
+Each product publishes its own list as well, since what a product depends on is particular to it: [plek.je](hosting/subprocessors.md), [Lore Spawner](lorespawner/subprocessors.md), [Study Guild](studyguild/subprocessors.md), [Honne](honne/subprocessors.md), [pcp.gg](pcpgg/subprocessors.md) and [Kaido](kaido/subprocessors.md). AJ's are in §5.4.
 
 ### 5.1 When Kaperkunde is controller
 

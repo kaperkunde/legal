@@ -19,6 +19,7 @@ This repository is the source of truth for terms, privacy notices, and related p
 | [Study Guild documentation](studyguild/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for the Study Guild shared flashcard community |
 | [Honne documentation](honne/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for [Honne](https://honne.kaperkun.de), where you ask people one honest question and read their answers |
 | [pcp.gg documentation](pcpgg/README.md) | Terms of Use, Privacy Notice, and Subprocessor List for [pcp.gg](https://pcp.gg), the bridge that gives an owner's own PCP a public name |
+| [Kaido documentation](kaido/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for Kaperkunde's own Kaido install at [support.kaperkun.de](https://support.kaperkun.de) |
 | [PCP documentation](pcp/README.md) | Terms of Use and Privacy Notice for PCP, the self-hosted MCP gateway Kaperkunde publishes as open source |
 | [AJ documentation](aj/README.md) | Terms of Use for AJ, the AI DJ for parties; its privacy notice and subprocessors are §2.5 and §5.4 of the Privacy Policy |
 
@@ -103,6 +104,16 @@ Full section index: [pcpgg/README.md](pcpgg/README.md)
 | Subprocessors | [privacy.md §5.4](privacy.md#54-aj) |
 
 Full section index: [aj/README.md](aj/README.md)
+
+### Kaido documents
+
+| Document | Path |
+|----------|------|
+| Privacy Notice | [kaido/privacy.md](kaido/privacy.md) |
+| Terms of Use | [kaido/terms.md](kaido/terms.md) |
+| Subprocessor List | [kaido/subprocessors.md](kaido/subprocessors.md) |
+
+Full section index: [kaido/README.md](kaido/README.md)
 
 ### PCP documents
 
