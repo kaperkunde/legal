@@ -19,7 +19,7 @@ Kaido's own. Somebody else's Kaido has its own providers.
 
 | Subprocessor | Purpose | What it receives | Location / notes |
 |---|---|---|---|
-| **Hetzner Online GmbH** | The server Kaido runs on: the application, the database, outbound mail and backups | Everything stored, as the host of any server does | Germany, with off-site backups in Finland. Both in the European Union. |
+| **Hetzner Online GmbH** | The server Kaido runs on: the application, the database, outbound mail and backups | Everything stored, as the host of any server does | European Union. |
 | **Voyage AI** (MongoDB, Inc.) | Text embeddings, used to group reports that say the same thing | The text of reports and replies | United States, through Kaperkunde's Token Center. A transfer outside the EEA under the safeguards in [§6 of the Privacy Policy](../privacy.md#6-international-transfers). Not used for training. |
 | **Anthropic, PBC** | The AI issue reviewer (a Claude model) and the coding agent (Claude Code) | Report and reply text, how each arrived and how trusted it is, the issue and our rules for the app | United States. The reviewer is reached through Kaperkunde's Token Center; the coding agent runs on Kaperkunde's own Claude account. A transfer outside the EEA under the safeguards in [§6 of the Privacy Policy](../privacy.md#6-international-transfers). Not used for training. |
 | **GitHub, Inc.** | The repositories of the apps: copies of issues, and fixes | Issue titles and summaries, code changes and their descriptions, which may describe or quote a report | United States. A transfer outside the EEA under the safeguards in [§6 of the Privacy Policy](../privacy.md#6-international-transfers). |
