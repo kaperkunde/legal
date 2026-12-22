@@ -32,6 +32,17 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.25] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- §5 (Honne) and §5.4 (AJ): Hetzner's location is stated as the European Union instead of Germany;
+  since 15 December 2026 the off-site copies of the backups are kept by Hetzner in Finland,
+  so Germany alone was no longer right
+- No change to what is collected, who receives it or how long it is kept
+
+---
+
 ## [privacy-2026.24] — 2026-12-22
 
 **Effective date:** 22 December 2026

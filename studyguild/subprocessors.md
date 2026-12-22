@@ -1,6 +1,6 @@
 # Study Guild Subprocessor List
 
-**Effective date:** 16 December 2026  
+**Effective date:** 22 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -24,7 +24,7 @@ each question once, and, only when a card's author asks for it, a spoken voice f
 
 | Subprocessor | Purpose | What it receives | Location / notes |
 |---|---|---|---|
-| **Hetzner Online GmbH** | The servers Study Guild runs on: the application, the database, card pictures, outbound mail, and automatic server snapshots (seven daily, kept about seven days) | Everything stored, as the host of any server does | Falkenstein, Germany (European Union). The only processor with access to stored data. |
+| **Hetzner Online GmbH** | The servers Study Guild runs on: the application, the database, card pictures, outbound mail, and automatic server snapshots (seven daily, kept about seven days) | Everything stored, as the host of any server does | European Union. The only processor with access to stored data. |
 | **MongoDB, Inc.** (Voyage AI embeddings) | Text embeddings — the list of numbers that stands for a text's meaning — which the duplicate check, the "a guild like this exists" check, the edit-drift check and card search compare | The text of a card being added or edited (question and answer, formatting removed, whether or not the card is then saved), the name of a guild being founded, and the search queries an assistant runs. Never a member's name, email or account, and never a picture. | Processed in the European Union, on MongoDB's EU endpoint. MongoDB, Inc. is a US company, so this is a transfer outside the EEA under its [Data Processing Agreement](https://www.mongodb.com/legal/data-processing-agreement), which includes standard contractual clauses and the EU-US Data Privacy Framework (see [§6 of the Privacy Policy](../privacy.md#6-international-transfers)). Card text is not used for training. |
 | **OpenAI, L.L.C.** (speech synthesis, through Kaperkunde's Token Center) | Optional pronunciation audio: turning the text of one side of a card into spoken words, only when the card's author switched "spoken word" on for that side and chose a language | The text of that card side. Never a member's name, email or account. Kaperkunde pays for it; members are not charged. | United States, through Kaperkunde's Token Center (see below). A transfer outside the EEA under the safeguards in [§6 of the Privacy Policy](../privacy.md#6-international-transfers). Under OpenAI's API terms, what it receives is not used to train its models. |
 

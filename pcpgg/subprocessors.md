@@ -1,6 +1,6 @@
 # pcp.gg Subprocessor List
 
-**Effective date:** 6 October 2026  
+**Effective date:** 22 December 2026  
 **Provider:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -23,7 +23,7 @@ owner's name.
 
 | Subprocessor | Purpose | What it receives | Location / notes |
 |---|---|---|---|
-| **Hetzner Online GmbH** | The server pcp.gg runs on: the site, the database, the relay and outbound mail | Everything stored, as the host of any server does, and the encrypted connections the relay carries | Germany (Falkenstein), European Union. The only processor with access to stored data. |
+| **Hetzner Online GmbH** | The server pcp.gg runs on: the site, the database, the relay and outbound mail | Everything stored, as the host of any server does, and the encrypted connections the relay carries | European Union. The only processor with access to stored data. |
 
 Hetzner hosts the relay, so the encrypted connections to owners' names cross its network as they
 cross every network between an assistant and a PCP. It has no more way to open them than pcp.gg

@@ -362,7 +362,7 @@ These subprocessors help us operate Kaperkunde websites and hosting accounts:
 | **Stripe** | Payment processing for hosting subscriptions and other Kaperkunde services | May process data outside the EEA; appropriate safeguards such as Standard Contractual Clauses are used where required |
 | **Porkbun** | DNS management for the `plek.je` platform domain — customer-chosen subdomain names are transmitted when provisioning hosting accounts | US-based; subdomain names linked to a customer's account may constitute personal data under GDPR |
 
-**Honne** relies on one processor, Hetzner Online GmbH, for its server and backups (Germany, European Union, as in §5.4 and the [Study Guild list](studyguild/subprocessors.md)). Mail is sent by Kaperkunde's own mail server, so there is no mail provider. See the [Honne subprocessor list](honne/subprocessors.md).
+**Honne** relies on one processor, Hetzner Online GmbH, for its server and backups (in the European Union, as in §5.4 and the [Study Guild list](studyguild/subprocessors.md)). Mail is sent by Kaperkunde's own mail server, so there is no mail provider. See the [Honne subprocessor list](honne/subprocessors.md).
 
 We may update this list from time to time. Material changes will be communicated with reasonable notice where practical.
 
@@ -388,7 +388,7 @@ Everyone other than Kaperkunde who touches AJ data, and what each one is for:
 
 | Subprocessor | Purpose | What it receives | Location / notes |
 |---|---|---|---|
-| **Hetzner Online GmbH** | The server AJ runs on: the application, the database and outbound mail | Everything stored, as the host of any server does | Germany, European Union. The only processor with access to stored data. |
+| **Hetzner Online GmbH** | The server AJ runs on: the application, the database and outbound mail | Everything stored, as the host of any server does | European Union. The only processor with access to stored data. |
 | **Anthropic, PBC** | The AI model that is the DJ | For each time the DJ looks at the room: the party's name and the host's instructions, what has played and been voted on, the recent chat with the names of whoever wrote it, the room's taste, and the DJ's own thread of earlier turns in that party | United States, through Kaperkunde's Token Center. Under Anthropic's commercial terms, what it receives through its API is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
 | **OpenAI, L.L.C.** | Text-to-speech: the DJ's synthetic voice | The text of each line the DJ speaks, which may include a guest's name | United States, through Kaperkunde's Token Center. Under OpenAI's API terms, what it receives is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
 | **Stripe** | Taking payment when a host buys AJ tokens | As in §5.1 | As in §5.1 |

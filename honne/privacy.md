@@ -1,6 +1,6 @@
 # Honne Privacy Notice
 
-**Effective date:** 18 December 2026  
+**Effective date:** 22 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -236,8 +236,8 @@ locked.
 **We do not sell your data, share it, rent it, give it away, or hand it to advertisers, data
 brokers or AI training sets.**
 
-**One processor.** Honne runs on a server rented from [Hetzner](https://www.hetzner.com), in
-Germany. The database, the app and the mail server that sends Honne's email are Kaperkunde's own
+**One processor.** Honne runs on a server rented from [Hetzner](https://www.hetzner.com), in the
+European Union. The database, the app and the mail server that sends Honne's email are Kaperkunde's own
 software on that server, and the database is backed up, with a copy kept by Hetzner. No outside
 analytics service, no content delivery network, no mail provider. The full list is the
 [Honne subprocessor list](subprocessors.md).
