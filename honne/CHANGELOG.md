@@ -27,6 +27,25 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 
 ---
 
+## [honne-privacy-2026.4] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- The server Honne runs on is stated to be in the European Union instead of Germany, as
+  Hetzner now keeps Kaperkunde's off-site backups in Finland
+- No change to what is collected, who receives it or how long it is kept
+
+---
+
+## [honne-subprocessors-2026.3] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- Hetzner Online GmbH: location stated as the European Union instead of Germany, as Hetzner
+  now keeps Kaperkunde's off-site backups in Finland
+
+---
+
 ## [honne-privacy-2026.3] — 2026-12-18
 
 **Effective date:** 18 December 2026

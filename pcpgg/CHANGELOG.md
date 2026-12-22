@@ -27,6 +27,25 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
+## [pcpgg-privacy-2026.7] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- The server pcp.gg runs on is stated to be in the European Union instead of Germany, as
+  Hetzner now keeps Kaperkunde's off-site backups in Finland
+- No change to what is collected, who receives it or how long it is kept
+
+---
+
+## [pcpgg-subprocessors-2026.2] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- Hetzner Online GmbH: location stated as the European Union instead of Falkenstein, Germany,
+  as Hetzner now keeps Kaperkunde's off-site backups in Finland
+
+---
+
 ## [pcpgg-privacy-2026.6] — 2026-12-17
 
 **Effective date:** 17 December 2026

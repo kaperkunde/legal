@@ -1,6 +1,6 @@
 # Study Guild Privacy Notice
 
-**Effective date:** 16 December 2026  
+**Effective date:** 22 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -273,14 +273,14 @@ on the internet. That is publication, not sharing on our part. Your email, your 
 detail and your private settings never leave the database.
 
 **One processor for the servers.** Study Guild runs on servers rented from
-[Hetzner](https://www.hetzner.com), in Falkenstein, Germany. Everything else the service is made
+[Hetzner](https://www.hetzner.com), in the European Union. Everything else the service is made
 of (the database, the pictures, the mail server that sends your sign-in links and notifications)
 is Kaperkunde's own software running on those servers. No outside analytics service, no content
 delivery network, no mail provider.
 
 **Backups.** Hetzner takes automatic snapshots of the server, which include the database and
 therefore your data: seven daily snapshots, each kept for about seven days, stored by Hetzner in
-Germany. They exist for Kaperkunde's own recovery of the servers; they are not a promise to
+the European Union. They exist for Kaperkunde's own recovery of the servers; they are not a promise to
 restore anything for you.
 
 **One processor for the duplicate check.** A guild asks each question once, and telling "What

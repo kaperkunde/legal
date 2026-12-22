@@ -1,6 +1,6 @@
 # pcp.gg Privacy Notice
 
-**Effective date:** 17 December 2026  
+**Effective date:** 22 December 2026  
 **Controller:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -191,7 +191,7 @@ expire or are overwritten.
 brokers or AI training sets.**
 
 **One processor for the servers.** pcp.gg runs on a server rented from
-[Hetzner](https://www.hetzner.com), in Germany. Everything the service is made of — the site,
+[Hetzner](https://www.hetzner.com), in the European Union. Everything the service is made of — the site,
 the database, the relay, the proxy in front of them and the mail server that sends your invite
 and reset links — is software Kaperkunde runs itself on that server. No outside analytics service, no content delivery network, no
 mail provider, and nothing in front of the relay that could open a connection to your name.

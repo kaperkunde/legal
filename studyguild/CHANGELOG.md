@@ -27,6 +27,26 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 
 ---
 
+## [studyguild-privacy-2026.9] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- The servers and the backups are stated to be in the European Union instead of Falkenstein,
+  Germany: since 15 December 2026 the off-site copies of the backups are kept by Hetzner in
+  Finland
+- No change to what is collected, who receives it or how long it is kept
+
+---
+
+## [studyguild-subprocessors-2026.6] — 2026-12-22
+
+**Effective date:** 22 December 2026
+
+- Hetzner Online GmbH: location stated as the European Union instead of Falkenstein, Germany,
+  as Hetzner now keeps Kaperkunde's off-site backups in Finland
+
+---
+
 ## [studyguild-privacy-2026.8] — 2026-12-16
 
 **Effective date:** 16 December 2026

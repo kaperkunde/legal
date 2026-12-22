@@ -1,6 +1,6 @@
 # Honne Subprocessor List
 
-**Effective date:** 17 December 2026  
+**Effective date:** 22 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -22,7 +22,7 @@ server) is Kaperkunde's own software, running on servers Kaperkunde rents.
 
 | Subprocessor | Purpose | What it receives | Location / notes |
 |---|---|---|---|
-| **Hetzner Online GmbH** | The server Honne runs on: the application, the database and the mail server, and the backups of the database | Everything stored, as the host of any server does. Answers are stored encrypted, so Hetzner holds them only in that form; the emailed copy of an answer (see the [Privacy Notice](privacy.md#the-limits-of-what-we-promise)) is readable on the mail server while it is delivered | Germany (European Union), as for Kaperkunde's other products. |
+| **Hetzner Online GmbH** | The server Honne runs on: the application, the database and the mail server, and the backups of the database | Everything stored, as the host of any server does. Answers are stored encrypted, so Hetzner holds them only in that form; the emailed copy of an answer (see the [Privacy Notice](privacy.md#the-limits-of-what-we-promise)) is readable on the mail server while it is delivered | European Union, as for Kaperkunde's other products. |
 
 **Mail.** Honne's emails (the verification and password-reset messages, and the notification
 about a new answer) are sent by Kaperkunde's own mail server, not by a mail provider, so there
