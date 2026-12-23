@@ -32,6 +32,17 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.27] — 2026-12-23
+
+**Effective date:** 23 December 2026
+
+- §2.5 (AJ): music searches, with what YouTube answered, are kept for 30 days instead of seven;
+  YouTube allows AJ few searches a day
+- §2.5 (AJ): adds the daily count of YouTube searches and lookups per host account: why, and that
+  it is kept for a week and goes with the account
+
+---
+
 ## [privacy-2026.26] — 2026-12-22
 
 **Effective date:** 22 December 2026
