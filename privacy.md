@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 22 December 2026  
+**Effective date:** 23 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -191,7 +191,10 @@ code, give a name for the party, and have no account.
   last started playing there, until another replaces it. None of it leaves the device, and none of
   it is a name, an email address or anything a guest typed.
 - **Music searches.** The words typed into a song search, with what the music service answered,
-  so the same search does not cost the service's quota twice.
+  so the same search does not cost the service's quota twice. AJ also counts how many searches and
+  other lookups it makes on YouTube each day for each host's account, and what they were for, so
+  that one account cannot use up what Google allows all of AJ in a day. A guest's search counts
+  for the host, without saying which guest.
 - **Assistants and screens a host connects.** If a host allows an AI assistant to act as the DJ
   over OAuth, the record of what they allowed and its access tokens; if a host signs a TV in by
   QR code, the short-lived code that did it.
@@ -225,7 +228,7 @@ the room likes.
 A host's account, their parties, and what is said and played in them are what the service a host
 signs up for is made of, and a guest's name and messages are what joining a party is — so both
 rest on our contract with you. The guest's device id and taste list, the DJ's log and
-transcripts, the DJ's thread, problem reports, music searches and the server logs rest on our legitimate interest
+transcripts, the DJ's thread, problem reports, music searches and their counts, and the server logs rest on our legitimate interest
 in a DJ that remembers what the room likes and what it has already done, in finding out why the DJ did something odd, in fixing what goes wrong, in not running out of
 a music service's quota, and in keeping the service up and safe. You can object to any of those:
 ask, and we stop.
@@ -263,7 +266,7 @@ own key, sending only the words searched for; it never signs in to a Google acco
 reads anything from one, so there is no access to take back. When the device playing the music
 uses YouTube, it loads YouTube's player straight from Google, which sets its own cookies on that
 device under Google's policy and may show advertisements. What YouTube answered a search with is
-kept for seven days.
+kept for 30 days.
 
 **Apple Music** plays through MusicKit on the device playing the music, signed in to the host's
 own Apple Music subscription. That sign-in is between the host's browser and Apple: AJ never sees
@@ -293,7 +296,8 @@ Guests' phones load neither service.
 | Spoken breaks (text and audio) | 24 hours |
 | Problem reports | A person's: not kept by AJ. The DJ's: with its thread. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md) says |
 | DJ transcripts | 48 hours, and they are gone sooner whenever the app restarts |
-| Music searches | 7 days |
+| Music searches | 30 days |
+| The daily counts of YouTube searches | A week after the day counted, or until the host's account is deleted if that is sooner |
 | Sign-in by QR code | Minutes: the code expires |
 | Server logs | Until the server's logs are rotated |
 
