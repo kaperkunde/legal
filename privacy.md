@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 23 December 2026  
+**Effective date:** 27 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -138,7 +138,11 @@ code, give a name for the party, and have no account.
   which songs, artists and genres it liked or disliked across parties, so the DJ can play to the
   room. It is tied to no account, email or name until the guest makes an account themselves.
 - **What happens in a party.** Chat messages with the name of whoever wrote them, votes and
-  reactions, the songs asked for, queued and played, and who added each.
+  reactions, the songs asked for, queued and played, and who added each. New chat messages also
+  appear in large type on the host's screen and on any screen opened with the party's join code,
+  such as a TV, for everyone in the room to read; such a screen can read only the last two minutes
+  of chat. The host can switch this off for each kind of screen, and can delete a message, which
+  takes it off every screen.
 - **Song requests.** While AJ is not taking the chat (the host is out of tokens, or the DJ is off, paused or
   stopped), a guest can search for a song and ask the host for it. AJ keeps the request: which guest asked, in which party, for
   which song, when, and what became of it (waiting, added or dismissed). It goes to the host, who
@@ -176,7 +180,8 @@ code, give a name for the party, and have no account.
   what it cost. The thread is read by AJ's server alone: no host, guest, screen or DJ can read it
   back, though a host reads the verdicts for their own parties. It exists for the DJ to work
   from, and is kept no longer than that needs (see How long).
-- **Spoken breaks.** The text of each line the DJ speaks, and its audio.
+- **What the DJ says between songs.** The line appears in the party's chat as the DJ's own message,
+  and is kept as one. If it is spoken, its text and audio are also kept for playing it.
 - **The cost of the AI.** A line per AI call: which host and party it was for, what kind of work
   it was, the model, the tokens or characters used and what it cost. It holds nothing of what was
   said. The host's token balance as the Token Center last reported it, and the host's choice of
@@ -239,6 +244,9 @@ AJ's DJ is an AI model, and AJ tells everyone so: the guest's join screen, the h
 the [terms](aj/terms.md#1-you-are-talking-to-an-ai) say that the DJ is an AI and that its voice
 is synthetic.
 
+If a host presses "Suggest rules" for a new party, the party's name is sent to an AI model, which
+answers with rules the host can change; AJ keeps only what that call cost.
+
 To pick music and answer the chat, the DJ is sent the party's name and the host's instructions,
 what has been played and voted on, the recent chat with the names of whoever wrote it, and what
 the guests' devices have liked before, together with its own thread of earlier turns in that
@@ -293,7 +301,7 @@ Guests' phones load neither service.
 | A guest's taste list, once they make an account | As long as that account |
 | The DJ's thread and the checker's verdicts | Deleted with the party, and so with the host's account. Otherwise 48 hours after the party ended or the thread was last written, and the verdicts 48 hours after they were made |
 | What the browser of the device that plays the music remembers | The party and service last played: 12 hours. Whether music was playing: 2 minutes, and it goes when the tab closes. The service last used: until another replaces it, or the browser's storage is cleared |
-| Spoken breaks (text and audio) | 24 hours |
+| The DJ's lines between songs | In the chat, as long as any chat message. The audio, and the text kept with it: 24 hours |
 | Problem reports | A person's: not kept by AJ. The DJ's: with its thread. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md) says |
 | DJ transcripts | 48 hours, and they are gone sooner whenever the app restarts |
 | Music searches | 30 days |
