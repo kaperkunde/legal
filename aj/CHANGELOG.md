@@ -26,22 +26,18 @@ publishes, so a published change reaches the site when AJ's dependency on it mov
 
 ---
 
-## [aj-terms-2026.4] — 2026-12-27
-
-**Effective date:** 27 December 2026
-
-- §4: the DJ can search the web with Brave Search and read a page that search found
-
----
-
 ## [aj-terms-2026.3] — 2026-12-27
 
 **Effective date:** 27 December 2026
 
 - §4: Deezer and Genius are no longer used; Wikipedia, Wikidata and Brave Search are added, with
   the credit for Wikipedia's text; song tempo is no longer looked up
+- §4: the DJ can search the web with Brave Search and read a page that search found
 - §4: says the DJ may quote one short line of a song's lyrics to comment on it, which is what it
   is told
+- §5: what AJ found on the web is for use in the party, and may not be collected, stored, resold,
+  used to train or test AI models, or used for surveillance or anything unlawful; getting round
+  AJ's limits now includes those on searches
 
 ---
 

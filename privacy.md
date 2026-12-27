@@ -174,8 +174,9 @@ code, give a name for the party, and have no account.
   whole room again each time. It holds what the DJ was told each time something happened (the
   party's rules and instructions, the queue, the chat lines with the names of whoever wrote them,
   votes counted per song and not per guest, and what the host queued or took off), what the DJ
-  answered, which tools it called and what they returned, its own short notes, and a summary of
-  the older part when the conversation grows long. Beside it AJ keeps the checker's verdict on
+  answered, which tools it called and what they returned (except what a web search or a web page
+  returned, see below), its own short notes, and a summary of the older part when the conversation
+  grows long. Beside it AJ keeps the checker's verdict on
   each change the DJ proposed to the queue: which change, the verdict, the problems it named and
   what it cost. The thread is read by AJ's server alone: no host, guest, screen or DJ can read it
   back, though a host reads the verdicts for their own parties. It exists for the DJ to work
@@ -264,15 +265,19 @@ To help it choose, the DJ looks songs and artists up in public music databases a
 and Wikidata, and AJ asks the music databases for songs like the ones a party played or liked, to
 suggest to the host (see §5.4). AJ's own server sends these look-ups: a song's title, artist,
 length or recording code (ISRC), or an artist's name. When someone asks for "the one that goes…",
-the words they remember go to Brave Search, a web search service, to find which song it is. AJ
-sends no account, device id or internet address of yours with any of this. The DJ passes the
-words on, so a name typed among them can go along.
+the words they remember go to Brave Search, a web search service, to find which song it is.
 
 The DJ can also search the web, with a search it writes, and read a page that search found, for
 instance to find the song from a film scene or a story about an artist. The search goes to Brave
-Search and can hold a few words somebody wrote in the chat. The DJ is told never to put anybody's
-name in it; it is an AI and can get that wrong. The website whose page is read gets a request for
-that page from AJ's server.
+Search and can hold a few words somebody wrote in the chat. The website whose page is read gets a
+request for that page from AJ's server. What a search or a page returned is used only during the
+DJ's turn that asked for it and is not stored in AJ's database, though the DJ's own replies may
+paraphrase it.
+
+AJ sends no account, party, device id or internet address of yours with these look-ups and searches.
+It refuses to send Brave Search words or a search that hold an email address or a long number.
+The DJ is told never to put a name from the chat in them; it is an AI, so that is an instruction
+and not a guarantee.
 
 #### Music services
 
@@ -440,15 +445,15 @@ list and the invite codes described in §2.5, and Kaperkunde's other apps use it
   words typed into a search. See §2.5.
 - **MusicBrainz and ListenBrainz** (the MetaBrainz Foundation) and **LRCLIB**, public music
   databases, and **Wikipedia and Wikidata** (the Wikimedia Foundation), where AJ looks songs and
-  artists up. They receive a song's title, artist, length or recording code, or an artist's name,
-  or their own reference for one, from AJ's own server, with no account, device id or internet
-  address of yours.
+  artists up. They receive a song's title, artist, length or recording code (ISRC), an artist's
+  name, or their own or each other's reference number for one, from AJ's own server, with no
+  account, party, device id or internet address of yours.
 - **Brave Search** (Brave Software, Inc., United States), a web search service. It receives the
-  words someone remembers from a song, as the DJ passes them on, to find which song it is, and
-  the searches the DJ writes. AJ's server sends them, with no account, device id or internet
-  address of yours. See §2.5.
+  words someone remembers from a song and the searches the DJ writes, from AJ's own server, with
+  no account, party, device id or internet address of yours. Brave says it keeps records of queries for at
+  most 90 days, for billing and troubleshooting. See §2.5.
 - **Websites the DJ reads a page of** after a search. Each gets a request for that page from
-  AJ's server, with no account, device id or internet address of yours.
+  AJ's server, with no account, party, device id or internet address of yours.
 - **An AI assistant a host connects** to act as the DJ. That is the host's relationship with
   whoever makes it, as in §5.3.
 
