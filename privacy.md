@@ -271,8 +271,8 @@ The DJ can also search the web, with a search it writes, and read a page that se
 instance to find the song from a film scene or a story about an artist. The search goes to Brave
 Search and can hold a few words somebody wrote in the chat. The website whose page is read gets a
 request for that page from AJ's server. What a search or a page returned is used only during the
-DJ's turn that asked for it and is not stored in AJ's database, though the DJ's own replies may
-paraphrase it.
+DJ's turn that asked for it and is not stored in AJ's database, though what the DJ writes, such as
+its replies and notes, may paraphrase it.
 
 AJ sends no account, party, device id or internet address of yours with these look-ups and searches.
 It refuses to send Brave Search words or a search that hold an email address or a long number.
