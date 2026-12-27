@@ -26,6 +26,17 @@ publishes, so a published change reaches the site when AJ's dependency on it mov
 
 ---
 
+## [aj-terms-2026.3] — 2026-12-27
+
+**Effective date:** 27 December 2026
+
+- §4: Deezer and Genius are no longer used; Wikipedia, Wikidata and Brave Search are added, with
+  the credit for Wikipedia's text; song tempo is no longer looked up
+- §4: says the DJ may quote one short line of a song's lyrics to comment on it, which is what it
+  is told
+
+---
+
 ## [aj-terms-2026.2] — 2026-11-24
 
 Tagged on the merge commit of PR #9 (bb03155), together with the other tags of that PR; the package

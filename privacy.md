@@ -260,9 +260,13 @@ models, and Kaperkunde trains nothing on it either.
 The DJ decides what to play and what to say. It makes no decision about anybody with legal or
 similarly significant effect: the worst it can do is play a song you do not like.
 
-To help it choose, the DJ looks songs up in public music databases (see §5.4). What it sends
-them is a song's title and artist, or a few words a guest quoted when asking for "the one that
-goes…" — never a name or an account.
+To help it choose, the DJ looks songs and artists up in public music databases and in Wikipedia
+and Wikidata, and AJ asks the music databases for songs like the ones a party played or liked, to
+suggest to the host (see §5.4). AJ's own server sends these look-ups: a song's title, artist,
+length or recording code (ISRC), or an artist's name. When someone asks for "the one that goes…",
+the words they remember go to Brave Search, a web search service, to find which song it is. AJ
+sends no account, device id or internet address of yours with any of this. The DJ passes the
+words on, so a name typed among them can go along.
 
 #### Music services
 
@@ -428,10 +432,14 @@ list and the invite codes described in §2.5, and Kaperkunde's other apps use it
 - **Apple** (Apple Music) and **Google** (YouTube), whose players run on the device playing the
   music, under their own terms and privacy policies, and whose catalogues AJ searches with the
   words typed into a search. See §2.5.
-- **MusicBrainz and ListenBrainz** (the MetaBrainz Foundation), **Deezer**, **LRCLIB** and
-  **Genius**, public music databases the DJ looks songs up in. They receive a song's title and
-  artist, or a few words a guest quoted, through a gateway Kaperkunde runs on its own hardware —
-  never a name, an account or an internet address of yours.
+- **MusicBrainz and ListenBrainz** (the MetaBrainz Foundation) and **LRCLIB**, public music
+  databases, and **Wikipedia and Wikidata** (the Wikimedia Foundation), where AJ looks songs and
+  artists up. They receive a song's title, artist, length or recording code, or an artist's name,
+  or their own reference for one, from AJ's own server, with no account, device id or internet
+  address of yours.
+- **Brave Search** (Brave Software, Inc., United States), a web search service. It receives the
+  words someone remembers from a song, as the DJ passes them on, to find which song it is. AJ's
+  server sends them, with no account, device id or internet address of yours. See §2.5.
 - **An AI assistant a host connects** to act as the DJ. That is the host's relationship with
   whoever makes it, as in §5.3.
 

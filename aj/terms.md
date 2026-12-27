@@ -1,6 +1,6 @@
 # AJ Terms of Use
 
-**Effective date:** 24 November 2026  
+**Effective date:** 27 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -89,11 +89,14 @@ get in. Doing that needs a licence from the music rights organisations (in the N
 Buma/Stemra and Sena) and the music service's permission, and that is the host's responsibility,
 not Kaperkunde's. During the alpha AJ is meant for private parties only.
 
-To help the DJ choose, AJ looks songs up in public music databases — MusicBrainz, ListenBrainz,
-Deezer, LRCLIB and Genius — for facts such as tempo, year and similar artists, and sometimes
-for a song's lyrics, so the DJ can tell what a song is about. Lyrics are read by the DJ only:
-AJ does not show them, and the DJ is told never to repeat them. Song facts from MusicBrainz and
-ListenBrainz are made available by the MetaBrainz Foundation.
+To help the DJ choose, AJ looks songs and artists up in the public music databases MusicBrainz,
+ListenBrainz and LRCLIB, and in Wikipedia and Wikidata, for facts and stories such as a song's
+year and similar artists, and sometimes for its lyrics, so the DJ can tell what it is about. To
+find a song from words somebody remembers, AJ searches the web for them with Brave Search.
+Lyrics are for the DJ: AJ does not show them, and the DJ is told to quote no more than one short
+line, to comment on a song. Song facts from MusicBrainz and ListenBrainz are made available by
+the MetaBrainz Foundation. Text from Wikipedia is by its contributors, under the
+[CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Song titles, artists and artwork shown in AJ belong to their owners and are shown to identify
 what is playing.

@@ -32,6 +32,16 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.29] — 2026-12-27
+
+**Effective date:** 27 December 2026
+
+- §2.5 and §5.4 (AJ): music look-ups go from AJ's own server, no longer through a gateway
+  Kaperkunde runs on its own hardware. Deezer and Genius are no longer used; Wikipedia, Wikidata
+  and Brave Search (finding a song from words someone remembers) are added
+
+---
+
 ## [privacy-2026.28] — 2026-12-27
 
 **Effective date:** 27 December 2026
