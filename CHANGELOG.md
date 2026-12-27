@@ -32,6 +32,17 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.28] — 2026-12-27
+
+**Effective date:** 27 December 2026
+
+- §2.5 (AJ): new chat messages also show in large type on the host's screen and on screens opened
+  with the join code, and a host can delete a message; what the DJ says between songs is now a chat
+  message, kept as long as the rest of the chat; "Suggest rules" sends a new party's name to an AI
+  model
+
+---
+
 ## [privacy-2026.27] — 2026-12-23
 
 **Effective date:** 23 December 2026
