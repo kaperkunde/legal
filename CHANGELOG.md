@@ -32,6 +32,15 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.30] — 2026-12-27
+
+**Effective date:** 27 December 2026
+
+- §2.5 and §5.4 (AJ): the DJ can search the web with Brave Search, with a search it writes, and
+  read a page that search found
+
+---
+
 ## [privacy-2026.29] — 2026-12-27
 
 **Effective date:** 27 December 2026

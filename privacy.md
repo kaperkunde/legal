@@ -268,6 +268,12 @@ the words they remember go to Brave Search, a web search service, to find which 
 sends no account, device id or internet address of yours with any of this. The DJ passes the
 words on, so a name typed among them can go along.
 
+The DJ can also search the web, with a search it writes, and read a page that search found, for
+instance to find the song from a film scene or a story about an artist. The search goes to Brave
+Search and can hold a few words somebody wrote in the chat. The DJ is told never to put anybody's
+name in it; it is an AI and can get that wrong. The website whose page is read gets a request for
+that page from AJ's server.
+
 #### Music services
 
 AJ uses the **YouTube API Services** to find music videos, and YouTube's embedded player to play
@@ -438,8 +444,11 @@ list and the invite codes described in §2.5, and Kaperkunde's other apps use it
   or their own reference for one, from AJ's own server, with no account, device id or internet
   address of yours.
 - **Brave Search** (Brave Software, Inc., United States), a web search service. It receives the
-  words someone remembers from a song, as the DJ passes them on, to find which song it is. AJ's
-  server sends them, with no account, device id or internet address of yours. See §2.5.
+  words someone remembers from a song, as the DJ passes them on, to find which song it is, and
+  the searches the DJ writes. AJ's server sends them, with no account, device id or internet
+  address of yours. See §2.5.
+- **Websites the DJ reads a page of** after a search. Each gets a request for that page from
+  AJ's server, with no account, device id or internet address of yours.
 - **An AI assistant a host connects** to act as the DJ. That is the host's relationship with
   whoever makes it, as in §5.3.
 

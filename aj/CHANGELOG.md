@@ -26,6 +26,14 @@ publishes, so a published change reaches the site when AJ's dependency on it mov
 
 ---
 
+## [aj-terms-2026.4] — 2026-12-27
+
+**Effective date:** 27 December 2026
+
+- §4: the DJ can search the web with Brave Search and read a page that search found
+
+---
+
 ## [aj-terms-2026.3] — 2026-12-27
 
 **Effective date:** 27 December 2026
