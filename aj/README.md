@@ -2,7 +2,7 @@
 
 Legal documentation for **AJ**, the AI DJ for parties operated by Kaperkunde.
 
-**Effective date: 24 November 2026** · [Repository overview](../README.md)
+**Effective date: 28 December 2026** · [Repository overview](../README.md)
 
 ---
 

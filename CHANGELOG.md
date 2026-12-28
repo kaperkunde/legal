@@ -32,6 +32,20 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.29] — 2026-12-28
+
+**Effective date:** 28 December 2026
+
+- §2.5 and §5.4 (AJ): music look-ups go from AJ's own server, no longer through a gateway
+  Kaperkunde runs on its own hardware. Deezer and Genius are no longer used; Wikipedia, Wikidata
+  and Brave Search are added
+- §2.5 and §5.4 (AJ): the DJ can search the web and read a page it found; says what is not sent
+  or kept, and how long Brave keeps records of queries
+- §2.5 and §8.1 (AJ): adds `aj.terms-seen`, the version of the changed terms a host has pressed
+  "Got it" on, kept in their browser
+
+---
+
 ## [privacy-2026.28] — 2026-12-27
 
 **Effective date:** 27 December 2026

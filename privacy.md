@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 27 December 2026  
+**Effective date:** 28 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -174,8 +174,9 @@ code, give a name for the party, and have no account.
   whole room again each time. It holds what the DJ was told each time something happened (the
   party's rules and instructions, the queue, the chat lines with the names of whoever wrote them,
   votes counted per song and not per guest, and what the host queued or took off), what the DJ
-  answered, which tools it called and what they returned, its own short notes, and a summary of
-  the older part when the conversation grows long. Beside it AJ keeps the checker's verdict on
+  answered, which tools it called and what they returned (except what a web search or a web page
+  returned, see below), its own short notes, and a summary of the older part when the conversation
+  grows long. Beside it AJ keeps the checker's verdict on
   each change the DJ proposed to the queue: which change, the verdict, the problems it named and
   what it cost. The thread is read by AJ's server alone: no host, guest, screen or DJ can read it
   back, though a host reads the verdicts for their own parties. It exists for the DJ to work
@@ -195,6 +196,10 @@ code, give a name for the party, and have no account.
   or reloading the page goes straight back to the music; it also remembers which music service
   last started playing there, until another replaces it. None of it leaves the device, and none of
   it is a name, an email address or anything a guest typed.
+- **In a host's browser, after the terms change.** When a host presses "Got it" on the notice that
+  the terms changed, AJ keeps one entry in that browser's storage, `aj.terms-seen`, holding only
+  the version of the terms (for example aj-terms-2026.3). It is never sent to AJ, and stays until a
+  later version replaces it or the browser's storage is cleared.
 - **Music searches.** The words typed into a song search, with what the music service answered,
   so the same search does not cost the service's quota twice. AJ also counts how many searches and
   other lookups it makes on YouTube each day for each host's account, and what they were for, so
@@ -260,9 +265,23 @@ models, and Kaperkunde trains nothing on it either.
 The DJ decides what to play and what to say. It makes no decision about anybody with legal or
 similarly significant effect: the worst it can do is play a song you do not like.
 
-To help it choose, the DJ looks songs up in public music databases (see §5.4). What it sends
-them is a song's title and artist, or a few words a guest quoted when asking for "the one that
-goes…" — never a name or an account.
+To help it choose, the DJ looks songs and artists up in public music databases and in Wikipedia
+and Wikidata, and AJ asks the music databases for songs like the ones a party played or liked, to
+suggest to the host (see §5.4). AJ's own server sends these look-ups: a song's title, artist,
+length or recording code (ISRC), or an artist's name. When someone asks for "the one that goes…",
+the words they remember go to Brave Search, a web search service, to find which song it is.
+
+The DJ can also search the web, with a search it writes, and read a page that search found, for
+instance to find the song from a film scene or a story about an artist. The search goes to Brave
+Search and can hold a few words somebody wrote in the chat. The website whose page is read gets a
+request for that page from AJ's server. What a search or a page returned is used only during the
+DJ's turn that asked for it and is not stored in AJ's database, though what the DJ writes, such as
+its replies and notes, may paraphrase it.
+
+AJ sends no account, party, device id or internet address of yours with these look-ups and searches.
+It refuses to send Brave Search words or a search that hold an email address or a long number.
+The DJ is told never to put a name from the chat in them; it is an AI, so that is an instruction
+and not a guarantee.
 
 #### Music services
 
@@ -301,6 +320,7 @@ Guests' phones load neither service.
 | A guest's taste list, once they make an account | As long as that account |
 | The DJ's thread and the checker's verdicts | Deleted with the party, and so with the host's account. Otherwise 48 hours after the party ended or the thread was last written, and the verdicts 48 hours after they were made |
 | What the browser of the device that plays the music remembers | The party and service last played: 12 hours. Whether music was playing: 2 minutes, and it goes when the tab closes. The service last used: until another replaces it, or the browser's storage is cleared |
+| The version of the terms a host has read about, in that browser | Until a later version replaces it, or the browser's storage is cleared |
 | The DJ's lines between songs | In the chat, as long as any chat message. The audio, and the text kept with it: 24 hours |
 | Problem reports | A person's: not kept by AJ. The DJ's: with its thread. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md) says |
 | DJ transcripts | 48 hours, and they are gone sooner whenever the app restarts |
@@ -428,10 +448,17 @@ list and the invite codes described in §2.5, and Kaperkunde's other apps use it
 - **Apple** (Apple Music) and **Google** (YouTube), whose players run on the device playing the
   music, under their own terms and privacy policies, and whose catalogues AJ searches with the
   words typed into a search. See §2.5.
-- **MusicBrainz and ListenBrainz** (the MetaBrainz Foundation), **Deezer**, **LRCLIB** and
-  **Genius**, public music databases the DJ looks songs up in. They receive a song's title and
-  artist, or a few words a guest quoted, through a gateway Kaperkunde runs on its own hardware —
-  never a name, an account or an internet address of yours.
+- **MusicBrainz and ListenBrainz** (the MetaBrainz Foundation) and **LRCLIB**, public music
+  databases, and **Wikipedia and Wikidata** (the Wikimedia Foundation), where AJ looks songs and
+  artists up. They receive a song's title, artist, length or recording code (ISRC), an artist's
+  name, or their own or each other's reference number for one, from AJ's own server, with no
+  account, party, device id or internet address of yours.
+- **Brave Search** (Brave Software, Inc., United States), a web search service. It receives the
+  words someone remembers from a song and the searches the DJ writes, from AJ's own server, with
+  no account, party, device id or internet address of yours. Brave says it keeps records of queries for at
+  most 90 days, for billing and troubleshooting. See §2.5.
+- **Websites the DJ reads a page of** after a search. Each gets a request for that page from
+  AJ's server, with no account, party, device id or internet address of yours.
 - **An AI assistant a host connects** to act as the DJ. That is the host's relationship with
   whoever makes it, as in §5.3.
 
@@ -464,7 +491,10 @@ AJ to do. On the device that plays the music, AJ also keeps three small entries 
 that reopening or reloading AJ goes straight back to the music: the music service that last played
 there (until another replaces it), which party the device last played and from which service
 (12 hours), and, in the open tab only, whether music was playing (2 minutes); none of them leaves
-the device. Apple's MusicKit keeps the host's Apple Music
+the device. When a host presses "Got it" on the notice that the terms changed, AJ also keeps
+`aj.terms-seen` in that browser's storage, holding only the version of the terms (for example
+aj-terms-2026.3); it is never sent to AJ, and stays until a later version replaces it or the
+browser's storage is cleared. Apple's MusicKit keeps the host's Apple Music
 sign-in in the browser's storage, and YouTube's player sets Google's own cookies; those are
 Apple's and Google's, under their own policies, and are set only on a device the host chose to
 play the music from that service (see §2.5).

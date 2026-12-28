@@ -1,6 +1,6 @@
 # AJ Terms of Use
 
-**Effective date:** 24 November 2026  
+**Effective date:** 28 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -89,11 +89,16 @@ get in. Doing that needs a licence from the music rights organisations (in the N
 Buma/Stemra and Sena) and the music service's permission, and that is the host's responsibility,
 not Kaperkunde's. During the alpha AJ is meant for private parties only.
 
-To help the DJ choose, AJ looks songs up in public music databases — MusicBrainz, ListenBrainz,
-Deezer, LRCLIB and Genius — for facts such as tempo, year and similar artists, and sometimes
-for a song's lyrics, so the DJ can tell what a song is about. Lyrics are read by the DJ only:
-AJ does not show them, and the DJ is told never to repeat them. Song facts from MusicBrainz and
-ListenBrainz are made available by the MetaBrainz Foundation.
+To help the DJ choose, AJ looks songs and artists up in the public music databases MusicBrainz,
+ListenBrainz and LRCLIB, and in Wikipedia and Wikidata, for facts and stories such as a song's
+year and similar artists, and sometimes for its lyrics, so the DJ can tell what it is about. To
+find a song from words somebody remembers, AJ searches the web for them with Brave Search. The
+DJ can also search the web with Brave Search for other things about music, with a search it
+writes, and read a page that search found. Lyrics are for the DJ: AJ does not show them, and the
+DJ is told to quote no more than one short line, to comment on a song. Song facts from
+MusicBrainz and ListenBrainz are made available by the MetaBrainz Foundation. Text from
+Wikipedia is by its contributors, under the
+[CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Song titles, artists and artwork shown in AJ belong to their owners and are shown to identify
 what is playing.
@@ -115,8 +120,10 @@ anything you ask the DJ to say out loud:
   chat or the DJ.
 - Attacking the service: getting into parties or accounts that are not yours, probing for holes
   you have not been invited to probe, scraping, flooding the chat or the votes, or getting round
-  the limits on what the DJ may spend.
+  AJ's limits, such as those on searches and on what the DJ may spend.
 - Using AJ to play music to the public without the licences §4 describes.
+- Taking what AJ found on the web out of the party it was found for. Do not collect, store or
+  resell it, use it to train or test AI models, or use it for surveillance or anything unlawful.
 
 A host can remove a guest who does any of this. Kaperkunde can remove content, end a party, or
 suspend or close an account that breaks these terms or the law, and no further than they call
