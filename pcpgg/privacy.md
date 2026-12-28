@@ -1,6 +1,6 @@
 # pcp.gg Privacy Notice
 
-**Effective date:** 22 December 2026  
+**Effective date:** 28 December 2026  
 **Controller:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -104,22 +104,14 @@ the promise ends.
   requests to your name, which pcp.gg answers with a redirect to HTTPS. It does not cover the
   encrypted connections to your name that carry what your assistant and your PCP say to each
   other: those are handed to the relay unopened, as above.
-
 - **Usage statistics of pcp.gg's own pages.** Kaperkunde counts how pcp.gg's website is used,
-  signed-in pages included. For each page opened we record which page it was, with any name,
-  number or token in the address taken out, the site that sent you, any campaign tag and invite
-  or referral code the link carried, whether the device is a desktop, mobile or tablet, its
-  browser and operating system, the approximate country, and a visitor number made from a hashed
-  IP address that changes every day. The IP address itself is not kept, and your name, email
-  address and account are never part of a statistics record. They are kept in Kaperkunde's own
-  Token Center, on Kaperkunde's own server, and used by Kaperkunde alone; they are never sold or
-  given to anyone. Individual records are kept for 14 months; daily totals that name nobody are
-  kept indefinitely. We rely on our legitimate interest in understanding how the website is
-  used, which is why we ask for no consent. If your browser sends Do Not Track or Global Privacy
-  Control, nothing is recorded about your visit. An invite or referral code is removed from the
-  statistics when the account that owns it is deleted. This covers pcp.gg's pages only: the
-  encrypted connections to your name that carry what your assistant and your PCP say to each
-  other are not part of these statistics, and pcp.gg learns nothing of what they carry.
+  signed-in pages included. Your name, email address and account are never part of a record. Your
+  IP address is not kept, only a visitor number made from a hash of it that changes every day.
+  Individual records are kept for 14 months, and daily totals that name nobody indefinitely. We
+  rely on our legitimate interest in understanding how the website is used. Nothing is recorded if
+  your browser sends Do Not Track or Global Privacy Control. What a record holds is in [§3 of the
+  Privacy Policy](../privacy.md#3-what-we-collect-and-why). This covers pcp.gg's pages only:
+  nothing about the encrypted connections to your name, or what they carry, is part of it.
 
 That is the whole list. pcp.gg's own code keeps no log of requests or connections beyond the
 statistics above. There is no advertising, no tracking pixel and no profiling of you anywhere in

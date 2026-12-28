@@ -1,6 +1,6 @@
 # Honne Privacy Notice
 
-**Effective date:** 22 December 2026  
+**Effective date:** 28 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -142,10 +142,9 @@ address, and for someone answering a question, no number made from one either.
   - *Pages.* Which kind of page was opened, never which one: "a question page", "the
     dashboard", "the sign-up page". The address is replaced by its kind before it is recorded, so
     no question link, question, answer, account or name is in the statistics.
-  - *A few counted events.* Sign-up steps (the landing page, the sign-up page, an account made,
-    an email verified, a first question made), and the number of times a question is made,
-    paused, deleted or given a new link, an answer is sent, a reply link is made, a reply or a follow-up is sent, and a "Report" link is clicked.
-    Each is a bare count: nothing about which question, answer or person is attached.
+  - *A few counted events.* Steps such as signing up, making or closing a question, sending an
+    answer or a reply, and clicking "Report". Each is a bare count: nothing about which question,
+    answer or person is attached.
   - *The visit itself.* The time, whether the device is a desktop, mobile or tablet, and its
     browser and operating system. For people who ask questions, also the site that sent them, any
     campaign tag in the link and an approximate country when the connection shows one.
