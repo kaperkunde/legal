@@ -224,8 +224,8 @@ any page on the internet. That is publication, not sharing on our part.
   or edited, saved or not, the name of a guild being founded, and searches an assistant runs for
   you. It receives nothing about you and never a picture. The text is processed in the European
   Union, but MongoDB is a US company, so it is a transfer outside the EEA under its data
-  processing agreement, with standard contractual clauses and the EU-US Data Privacy Framework. Card text is not
-  used to train anybody's model.
+  processing agreement, with standard contractual clauses and the EU-US Data Privacy Framework.
+  Card text is not used to train anybody's model.
 - **OpenAI, L.L.C.**, for spoken words. If you switch "spoken word" on for a side of a card you
   wrote, the text of that side is sent through Kaperkunde's Token Center to OpenAI, L.L.C. in the
   United States, which turns it into speech (its Realtime API, gpt-realtime models). Only the card
@@ -237,8 +237,7 @@ any page on the internet. That is publication, not sharing on our part.
   receives is not used to train its models. Card text is guild content that other members can see,
   so write nothing into a card you would not want read, spoken or not.
 
-If this list ever has to change,
-it and this page will say so, and who they are, before it does.
+If this list ever has to change, it and this page will say so, and who they are, before it does.
 
 **Assistants you connect** act as you, within the limits you set; see the next section.
 
