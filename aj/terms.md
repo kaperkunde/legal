@@ -89,11 +89,15 @@ get in. Doing that needs a licence from the music rights organisations (in the N
 Buma/Stemra and Sena) and the music service's permission, and that is the host's responsibility,
 not Kaperkunde's. During the alpha AJ is meant for private parties only.
 
-To help the DJ choose music and talk about it, AJ looks songs and artists up in public sources and
-on the web; [§5.4 of the Privacy Policy](../privacy.md#54-aj) names them. It may read a song's
-lyrics to know what the song is about, but AJ does not show them, and the DJ is told to quote no
-more than one short line, to comment on a song. Song facts from MusicBrainz and ListenBrainz are
-made available by the MetaBrainz Foundation. Text from Wikipedia is by its contributors, under the
+To help the DJ choose, AJ looks songs and artists up in the public music databases MusicBrainz,
+ListenBrainz and LRCLIB, and in Wikipedia and Wikidata, for facts and stories such as a song's
+year and similar artists, and sometimes for its lyrics, so the DJ can tell what it is about. To
+find a song from words somebody remembers, AJ searches the web for them with Brave Search. The
+DJ can also search the web with Brave Search for other things about music, with a search it
+writes, and read a page that search found. Lyrics are for the DJ: AJ does not show them, and the
+DJ is told to quote no more than one short line, to comment on a song. Song facts from
+MusicBrainz and ListenBrainz are made available by the MetaBrainz Foundation. Text from
+Wikipedia is by its contributors, under the
 [CC BY-SA 4.0 licence](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Song titles, artists and artwork shown in AJ belong to their owners and are shown to identify

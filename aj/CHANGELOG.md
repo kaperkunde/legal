@@ -26,16 +26,6 @@ publishes, so a published change reaches the site when AJ's dependency on it mov
 
 ---
 
-## [aj-terms-2026.4] — 2026-12-28
-
-**Effective date:** 28 December 2026
-
-- §4: the public sources the DJ uses are named in §5.4 of the Privacy Policy instead of here too;
-  what is said about lyrics and the credits are unchanged
-- No right or obligation changes, so nobody needs to accept the terms again
-
----
-
 ## [aj-terms-2026.3] — 2026-12-28
 
 **Effective date:** 28 December 2026
