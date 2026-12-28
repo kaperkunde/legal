@@ -89,9 +89,9 @@ yours or anybody else's, and nothing you need to keep private.
   suspended.
 - **Feedback about Study Guild.** What you send us through the feedback page, or through an
   assistant you connected, goes to [Kaido](https://support.kaperkun.de), Kaperkunde's own support
-  system, with your email address, your member id, and whether it came from the website or an
-  assistant. Study Guild keeps no copy. What happens to it there is in the
-  [Kaido Privacy Notice](../kaido/privacy.md).
+  system, with your email address and whether it is verified, your member id, which Study Guild site
+  it came from, and whether you sent it on the website or through an assistant. Study Guild keeps no
+  copy. What happens to it there is in the [Kaido Privacy Notice](../kaido/privacy.md).
 - **The waiting list.** While Study Guild is being tested, a new account waits to be let in. The
   list holds your email address and whether it is verified, your public name, when you signed up,
   and the decision with its date. Kaperkunde's administrator is emailed about each new sign-up.

@@ -135,9 +135,9 @@ code, give a name for the party, and have no account.
   party. The host sees the guest's name, music service and state, never the device.
 - **The DJ's working record.** What the DJ was told each time it looked at the room, including the
   chat with the names of whoever wrote it, what it answered and did, its reasons and notes, the
-  checks made on its choices, and the audio of what it says. It exists so the DJ remembers what it
-  did, and so we can find out why it did something odd. A host can read the checks for their own
-  parties; nobody can read the DJ's running conversation back in AJ.
+  checks made on its choices, and the text and audio of what it says. It exists so the DJ
+  remembers what it did, and so we can find out why it did something odd. A host can read the
+  checks for their own parties; nobody can read the DJ's running conversation back in AJ.
 - **The cost of the AI.** For each AI call, the host and party it was for, the kind of work, the
   model, the amount used and what it cost, with the host's token balance. Nothing of what was said.
 - **Problem reports.** What you write when you report a problem goes to
@@ -239,8 +239,12 @@ Guests' phones load neither service.
 | A guest's name in a party, and their votes | As long as the host keeps the party or the account, or until the guest asks us to remove them |
 | A guest's device id and taste list, with no account | 90 days after the device was last used in AJ; then it is deleted |
 | A guest's taste list, once they make an account | As long as that account |
-| The DJ's working record | Its running conversation and the checks: deleted with the party, and otherwise 48 hours after the party ended or they were last written. Copies kept for fixing it: 48 hours at most. The audio of its spoken lines: 24 hours; the lines themselves stay in the chat as any chat message. The log of what it did: deleted with the party |
-| Problem reports | A person's: not kept by AJ. The DJ's: with its working record. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md#how-long) says |
+| The DJ's running conversation | Deleted with the party, and so with the host's account. Otherwise 48 hours after the party ended or the conversation was last written |
+| The checks made on the DJ's choices | 48 hours after each was made, or until the party is deleted if that is sooner |
+| Temporary copies of what the DJ was sent and answered, for fixing it | 48 hours at most, and gone sooner whenever the app restarts |
+| What the DJ says between songs | In the chat, as long as any chat message. The audio, and the text kept with it: 24 hours |
+| The log of what the DJ did | Deleted with the party |
+| Problem reports | A person's: not kept by AJ. The DJ's: with its running conversation. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md#how-long) says |
 | Music searches | 30 days |
 | The daily counts of YouTube searches | A week after the day counted, or until the host's account is deleted if that is sooner |
 | Sign-in by QR code | Minutes: the code expires |

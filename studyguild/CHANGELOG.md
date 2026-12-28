@@ -37,7 +37,8 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 - "An assistant you connect" describes two levels of access, reading and acting for you; the consent
   page lists the exact permissions. It no longer says that you tick a box for the second
 - Newly stated, though not new in the product: feedback you send about Study Guild goes to Kaido,
-  Kaperkunde's own support system, with your email address and member id
+  Kaperkunde's own support system, with your email address and whether it is verified, your
+  member id, the site it came from and whether you sent it yourself or through an assistant
 
 ---
 
