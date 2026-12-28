@@ -224,13 +224,20 @@ any page on the internet. That is publication, not sharing on our part.
   or edited, saved or not, the name of a guild being founded, and searches an assistant runs for
   you. It receives nothing about you and never a picture. The text is processed in the European
   Union, but MongoDB is a US company, so it is a transfer outside the EEA under its data
-  processing agreement, with standard contractual clauses and the EU-US Data Privacy Framework.
-- **OpenAI, L.L.C.**, in the United States, turns the text of a card side into speech, only when
-  the card's author asks for it. It receives that text through the Token Center, and no name, email
-  address or member id. It is a transfer outside the EEA under the safeguards in
-  [§6 of the Privacy Policy](../privacy.md#6-international-transfers).
+  processing agreement, with standard contractual clauses and the EU-US Data Privacy Framework. Card text is not
+  used to train anybody's model.
+- **OpenAI, L.L.C.**, for spoken words. If you switch "spoken word" on for a side of a card you
+  wrote, the text of that side is sent through Kaperkunde's Token Center to OpenAI, L.L.C. in the
+  United States, which turns it into speech (its Realtime API, gpt-realtime models). Only the card
+  text goes to OpenAI: no name, no email, no account. Your member id goes to the Token Center
+  alone, to record the use, and is not passed on. Kaperkunde pays for this; members are not
+  charged. The MP3 that comes back is stored with the card, as set out under "How long". It is a
+  transfer outside the EEA for data protection purposes, under the safeguards in [§6 of the
+  Privacy Policy](../privacy.md#6-international-transfers). Under OpenAI's API terms, what it
+  receives is not used to train its models. Card text is guild content that other members can see,
+  so write nothing into a card you would not want read, spoken or not.
 
-Neither MongoDB nor OpenAI uses what it receives to train models. If this list ever has to change,
+If this list ever has to change,
 it and this page will say so, and who they are, before it does.
 
 **Assistants you connect** act as you, within the limits you set; see the next section.

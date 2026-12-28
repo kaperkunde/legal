@@ -37,7 +37,7 @@ When publishing a new version, commit the change, create the tag, push both, and
 **Effective date:** 28 December 2026
 
 - §2.5, §5.4 and §8.1 (AJ): shorter, by kind of data and purpose instead of feature by feature;
-  each outside source is named once, in §5.4
+  §2.5 refers to §5.4 for the outside sources
 - §3: what website analytics records is listed once, for all products, whose notices now refer to it
 - §5.1 and §8.1: Honne's processor and cookie are named in Honne's own documents only
 - No change to what is collected, why, who receives it or how long it is kept
