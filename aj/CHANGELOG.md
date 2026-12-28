@@ -26,9 +26,9 @@ publishes, so a published change reaches the site when AJ's dependency on it mov
 
 ---
 
-## [aj-terms-2026.3] — 2026-12-27
+## [aj-terms-2026.3] — 2026-12-28
 
-**Effective date:** 27 December 2026
+**Effective date:** 28 December 2026
 
 - §4: Deezer and Genius are no longer used; Wikipedia, Wikidata and Brave Search are added, with
   the credit for Wikipedia's text; song tempo is no longer looked up

@@ -1,6 +1,6 @@
 # AJ Terms of Use
 
-**Effective date:** 27 December 2026  
+**Effective date:** 28 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
