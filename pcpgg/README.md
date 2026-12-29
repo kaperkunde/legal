@@ -1,9 +1,9 @@
 # pcp.gg — Legal
 
-Legal documentation for **pcp.gg**, the bridge that gives the PCP on an owner's own computer a
-public name at [pcp.gg](https://pcp.gg). pcp.gg is a trade name of Kaperkunde.
+Legal documentation for **[pcp.gg](https://pcp.gg)**: the free bridge that gives the PCP on an
+owner's own computer a public name, and the paid hosted PCP. pcp.gg is a trade name of Kaperkunde.
 
-**Effective date: 6 October 2026** · [Repository overview](../README.md)
+**Effective date: 29 December 2026** · [Repository overview](../README.md)
 
 ---
 
@@ -11,18 +11,18 @@ public name at [pcp.gg](https://pcp.gg). pcp.gg is a trade name of Kaperkunde.
 
 | Document | Description |
 |----------|-------------|
-| [Terms of Use](terms.md) | The terms: what pcp.gg is, your account and your name, what is not acceptable, how reports are handled, the pcp.gg app, and that it is offered as it is |
+| [Terms of Use](terms.md) | The terms: what pcp.gg is, your account and your name, what is not acceptable, how reports are handled, the pcp.gg app, hosted PCP with its price and refunds, the data processing terms, and that it is offered as it is |
 | [Privacy Notice](privacy.md) | What pcp.gg holds, why, how long, who else ever sees it — and that what passes through is not ours to read |
-| [Subprocessor List](subprocessors.md) | Hetzner for the server, and nobody else |
+| [Subprocessor List](subprocessors.md) | Hetzner for the servers, Stripe for payments |
 | [Privacy Policy](../privacy.md) | The company-wide policy: rights, transfers, security, and the promises that hold across everything Kaperkunde runs |
 
-pcp.gg is free and invite-only during the alpha. There is **no acceptance gate**: these
-documents are published rather than clicked through, and creating an account is what accepts
-them; the sign-up form says so and links to them.
+Forwarding is free and invite-only during the alpha; hosted PCP is paid and open to anyone.
+These documents are published rather than clicked through: creating an account accepts them, and
+the sign-up form says so and links to them. Buying hosted PCP accepts them again at checkout.
 
 ### Why pcp.gg has terms at all
 
-pcp.gg only carries connections it cannot read, so it needs few rules, but not none. It hands out
+Forwarding only carries connections pcp.gg cannot read, so it needs few rules, but not none. It hands out
 names under `pcp.gg` and carries traffic for them, which makes it an intermediary service under
 the EU Digital Services Act: the restrictions it puts on use (reserved names, taking a name back,
 cutting a tunnel) have to be stated in its terms, and it has to name a point of contact. Dutch law
@@ -43,15 +43,19 @@ separate, optional service.
 5. [What is not acceptable](terms.md#5-what-is-not-acceptable)
 6. [Reports, and what we do about them](terms.md#6-reports-and-what-we-do-about-them)
 7. [The pcp.gg app in Claude and ChatGPT](terms.md#7-the-pcpgg-app-in-claude-and-chatgpt)
+   [Hosted PCP](terms.md#hosted-pcp)
 8. [It is offered as it is](terms.md#8-it-is-offered-as-it-is)
 9. [Ending it](terms.md#9-ending-it)
 10. [Changes](terms.md#10-changes)
 11. [Getting in touch](terms.md#11-getting-in-touch)
 
+[Appendix A: Data Processing Terms](terms.md#appendix-a-data-processing-terms)
+
 ## Privacy Notice — table of contents
 
 1. [Who you are dealing with](privacy.md#who-you-are-dealing-with)
 2. [What passes through is not ours to read](privacy.md#what-passes-through-is-not-ours-to-read)
+   [Hosted PCP](privacy.md#hosted-pcp)
 3. [What we hold](privacy.md#what-we-hold)
 4. [Why we hold it](privacy.md#why-we-hold-it)
 5. [How long](privacy.md#how-long)

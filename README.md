@@ -18,7 +18,7 @@ This repository is the source of truth for terms, privacy notices, and related p
 | [Lore Spawner documentation](lorespawner/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for the Lore Spawner collaborative storytelling app |
 | [Study Guild documentation](studyguild/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for the Study Guild shared flashcard community |
 | [Honne documentation](honne/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for [Honne](https://honne.kaperkun.de), where you ask people one honest question and read their answers |
-| [pcp.gg documentation](pcpgg/README.md) | Terms of Use, Privacy Notice, and Subprocessor List for [pcp.gg](https://pcp.gg), the bridge that gives an owner's own PCP a public name |
+| [pcp.gg documentation](pcpgg/README.md) | Terms of Use, Privacy Notice, and Subprocessor List for [pcp.gg](https://pcp.gg), the bridge that gives an owner's own PCP a public name, and hosted PCP |
 | [Kaido documentation](kaido/README.md) | Privacy Notice, Terms of Use, and Subprocessor List for Kaperkunde's own Kaido install at [support.kaperkun.de](https://support.kaperkun.de) |
 | [PCP documentation](pcp/README.md) | Terms of Use and Privacy Notice for PCP, the self-hosted MCP gateway Kaperkunde publishes as open source |
 | [AJ documentation](aj/README.md) | Terms of Use for AJ, the AI DJ for parties; its privacy notice and subprocessors are §2.5 and §5.4 of the Privacy Policy |
@@ -140,9 +140,10 @@ A product whose privacy notice would only repeat the company-wide one, such as A
 holds and who it relies on as a section of the [Privacy Policy](privacy.md) instead, and its
 folder holds its terms alone.
 
-Software Kaperkunde publishes as open source but does not run, such as PCP, has a folder too. There
+Software Kaperkunde publishes as open source for others to run, such as PCP, has a folder too. There
 the documents say who is responsible when somebody else runs it, and have no subprocessor list,
-because Kaperkunde processes nothing.
+because Kaperkunde processes nothing for it. Where Kaperkunde hosts it itself, as hosted PCP on
+pcp.gg, that product's documents apply.
 
 These principles hold across every Kaperkunde product, and are stated once in the Privacy Policy
 rather than repeated in each folder:

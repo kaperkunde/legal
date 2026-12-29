@@ -1,6 +1,6 @@
 # PCP Privacy Notice
 
-**Effective date:** 6 October 2026  
+**Effective date:** 29 December 2026  
 **Publisher:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -11,7 +11,7 @@
 **Legal notices:** legal@kaperkun.de  
 
 PCP is open-source software you run yourself, so this notice is different from the others in
-this repository. It says plainly that Kaperkunde holds nothing about you through PCP, what an
+this repository. It says plainly that Kaperkunde holds nothing about you through a PCP you run, what an
 instance of PCP keeps on the machine it runs on, and who is answerable for that.
 
 It sits on top of the [Kaperkunde Privacy Policy](../privacy.md) only where you deal with
@@ -24,7 +24,9 @@ Kaperkunde the controller of an instance somebody else runs.
 
 PCP is written and published by [Kaperkunde](https://kaperkunde.com), the independent software
 business of Kevin Lohman, registered in the Netherlands (KVK 42061326), at Prof. E.M.
-Meijerslaan 1, Amstelveen. Kaperkunde does not run PCP for anybody.
+Meijerslaan 1, Amstelveen. This notice is about a PCP somebody else runs. The hosted PCP that
+Kaperkunde sells on [pcp.gg](https://pcp.gg) is covered by the
+[pcp.gg Privacy Notice](../pcpgg/privacy.md#hosted-pcp) instead.
 
 The person or organisation that runs an instance is its operator. For everything an instance
 keeps, the operator decides why and how, and is the controller under the General Data
@@ -37,7 +39,7 @@ Anything about Kaperkunde's own handling of your data, and any request about it,
 
 ## What Kaperkunde holds: nothing
 
-PCP does not connect to Kaperkunde. It has no account, no telemetry, no crash report and no
+A PCP you run does not connect to Kaperkunde. It has no account, no telemetry, no crash report and no
 analytics. Nothing an instance does is sent to Kaperkunde.
 
 **The update check asks GitHub, not Kaperkunde.** Once a day, and when the operator presses

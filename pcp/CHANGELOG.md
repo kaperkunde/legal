@@ -26,6 +26,21 @@ below. PCP does not pin this repository as a submodule: its footer links to this
 
 ---
 
+## [pcp-terms-2026.2] — 2026-12-29
+
+**Effective date:** 29 December 2026
+
+- These terms are about running PCP yourself; the hosted PCP on pcp.gg is covered by pcp.gg's
+  documents
+
+## [pcp-privacy-2026.4] — 2026-12-29
+
+**Effective date:** 29 December 2026
+
+- The same scope for the notice: a PCP you run; hosted PCP is in pcp.gg's notice
+
+---
+
 ## [pcp-privacy-2026.3] — 2026-10-06
 
 **Effective date:** 6 October 2026
