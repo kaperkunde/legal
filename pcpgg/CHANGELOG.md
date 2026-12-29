@@ -45,7 +45,7 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 **Effective date:** 29 December 2026
 
 - Adds hosted PCP: Kaperkunde as processor of what is in it, what it can see and keep, encrypted
-  backups, Stripe payments, the card fingerprint for one free month per card, and erasure
+  backups and how long they are kept, Stripe payments, the card fingerprint for one free month per card, and erasure
 
 ## [pcpgg-subprocessors-2026.3] — 2026-12-29
 

@@ -79,20 +79,22 @@ what you connected) is encrypted at rest with keys only your password, recovery 
 tokens open, so a disk or a backup alone does not give it up. Some things are not encrypted: the
 vault's name, the certificate's key, PCP's settings including its pcp.gg connection key, the
 timing and outcome of the calls in the request log, and how much is stored. While your PCP runs,
-whoever runs the server could in principle read what it handles, by changing the software. We do
+whoever runs the server, and we have full administrator access to it, could in principle read
+what it handles, by changing the software. We do
 not do that, we do not look inside a hosted PCP except when you ask us to for support or the law
 requires it, and nothing reads the traffic. If you do not want to rest on that, run PCP yourself
 and use forwarding.
 
 **What we keep about running it:** which server it is on and its region, whether it is running
-and connected, how much disk and memory it uses, how many bytes it sends out, and when it was
+and connected, how much disk and memory it uses, how many bytes it sends out each day, and when it was
 made, stopped, erased or updated. Not what it sends, or where to.
 
 **What it reaches.** The servers, mail, calendars and other services you connect are reached from
 our server, so they see its address. They are your own relationships.
 
-**Backups.** We take encrypted backups of each hosted PCP, kept with Hetzner in the European
-Union, to restore it if something breaks. They expire on a rolling schedule.
+**Backups.** Every 6 hours we back up each hosted PCP, encrypted, to Hetzner's storage in the
+European Union, to restore it if something breaks. We keep 7 daily and 4 weekly backups. When we
+restore one, a copy of what it replaces is kept for 7 days.
 
 **Billing.** Stripe takes your payment; your card number goes to Stripe, never to us. We keep
 your Stripe customer and subscription references, the plan, its status, what was charged and
@@ -103,7 +105,7 @@ we offer the free month, even after the account is gone. You can object.
 
 **Erasure.** A cancelled or unpaid hosted PCP is erased as
 [the terms](terms.md#after-cancelling-or-not-paying) say: 30 days after you cancel or after it stops
-for non-payment, with backups following as they expire.
+for non-payment, and its backups are deleted within a day of that.
 
 ---
 
@@ -216,7 +218,8 @@ Mail goes out from a mail server Kaperkunde runs itself. We send no marketing ma
 | An app you allowed | Until the account goes; disconnecting stops it at once, and only the record that you once allowed it remains |
 | Daily byte totals per name | 90 days |
 | A hosted PCP's data | Until it is erased: 30 days after cancelling or after it stops for non-payment, or when you ask |
-| Backups of a hosted PCP | Until they expire on a rolling schedule |
+| Backups of a hosted PCP | 7 daily and 4 weekly; deleted within a day once the PCP is erased |
+| The copy set aside when a backup is restored | 7 days |
 | Subscription, invoices and refunds | 7 years, as Dutch tax law requires |
 | A card's fingerprint | As long as we offer the free month |
 | The relay's log of connects and disconnects | Until the server's logs are rotated |

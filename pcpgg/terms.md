@@ -230,12 +230,13 @@ that, if you withdraw, the days already used are not refunded.
 - **If a payment fails** we tell you and try again for a while. If it stays unpaid, the hosted
   PCP stops.
 - **Erasure.** Its data is erased 30 days after you cancel, or after it stops for non-payment. We
-  warn you by email 7 days before. Copies in backups go when the backups expire. You can ask us
-  to erase it earlier. After erasure it cannot be brought back.
+  warn you by email 7 days before. Its backups are deleted within a day of the erasure. You can
+  ask us to erase it earlier. After erasure it cannot be brought back.
 
 ### Availability and backups
 
-We try to keep your hosted PCP running, and keep backups of it, but hosted PCP is alpha
+We try to keep your hosted PCP running, and back it up every 6 hours, keeping 7 daily and 4
+weekly backups, but hosted PCP is alpha
 software: there is no uptime promise, and a backup is no guarantee that nothing is ever lost.
 Export what you would be sorry to lose.
 
@@ -361,8 +362,8 @@ PCP, with what it knows.
 
 ### A10. Deletion or return
 
-At the end you can export your data as the terms above say, and it is then erased on the schedule
-there.
+At the end you can export your data as the terms above say, and it is then erased, backups
+included, on the schedule there.
 
 ### A11. Information and audits
 
