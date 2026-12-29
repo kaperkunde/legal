@@ -43,14 +43,14 @@ function fail(message) {
 
 /**
  * What ships: every markdown file at the root or one folder down, except the
- * changelogs. The folder READMEs ship too, because the documents link to them.
+ * changelogs and AGENTS.md. The folder READMEs ship too, because the documents link to them.
  * package.json's `files` says the same thing; `verify` holds the two together.
  */
 function isDocument(path) {
   const parts = path.split("/")
   if (parts.length > 2 || !path.endsWith(".md")) return false
   if (parts.some((part) => part.startsWith("."))) return false
-  return parts.at(-1) !== "CHANGELOG.md"
+  return !["AGENTS.md", "CHANGELOG.md"].includes(parts.at(-1))
 }
 
 /** git's own blob hash, so it can be checked with `git hash-object`. */

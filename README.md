@@ -191,8 +191,9 @@ skipped). Tag the merge commit as soon as the pull request is merged, and the ne
 the merge's own run already sees it, provided the tag points at a commit that stays in `main`'s
 history (a plain merge commit keeps it).
 
-The changelogs and the tooling are not in the package. Run `node scripts/manifest.mjs` in a
-full clone to see the manifest a commit would publish.
+The changelogs, `AGENTS.md` (the rules for editing these documents) and the tooling are not in
+the package. Run `node scripts/manifest.mjs` in a full clone to see the manifest a commit would
+publish.
 
 ---
 

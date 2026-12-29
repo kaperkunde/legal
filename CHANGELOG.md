@@ -32,6 +32,18 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.30] — 2026-12-28
+
+**Effective date:** 28 December 2026
+
+- §2.5, §5.4 and §8.1 (AJ): shorter, by kind of data and purpose instead of feature by feature;
+  §2.5 refers to §5.4 for the outside sources
+- §3: what website analytics records is listed once, for all products, whose notices now refer to it
+- §5.1 and §8.1: Honne's processor and cookie are named in Honne's own documents only
+- No change to what is collected, why, who receives it or how long it is kept
+
+---
+
 ## [privacy-2026.29] — 2026-12-28
 
 **Effective date:** 28 December 2026

@@ -1,6 +1,6 @@
 # Kaido Privacy Notice
 
-**Effective date:** 22 December 2026  
+**Effective date:** 28 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -44,9 +44,9 @@ person reads it.
 - **The portal.** You write it on a page at support.kaperkun.de. No account is needed, and you
   choose whether to give an email address.
 - **An app you were using.** The app sends the report to Kaido for you. It sends the text, an id
-  that stands for you in that app (a hashed id, not your name), your email address if the app
-  passes it on and whether the app vouches for it, and any details about the report the app
-  attaches. What the app itself holds about you is covered by that app's own notice.
+  that stands for you in that app (not your name), your email address if the app passes it on and
+  whether the app vouches for it, and any details about the report the app attaches. What the app
+  itself holds about you is covered by that app's own notice.
 - **GitHub.** Where an app's repository is linked, an issue or a comment posted there is taken in
   as a report, with the GitHub username of whoever wrote it. GitHub's own terms apply to what you
   post there.

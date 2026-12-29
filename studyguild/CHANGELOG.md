@@ -27,6 +27,21 @@ Guild picks the new version up as a dependency update (Renovate), so nothing els
 
 ---
 
+## [studyguild-privacy-2026.10] — 2026-12-28
+
+**Effective date:** 28 December 2026
+
+- Shorter: describes kinds of data, purposes and access instead of listing features. Rights,
+  legal bases, recipients, transfers and retention periods are unchanged, and so is the text on the
+  processor for spoken words
+- "An assistant you connect" describes two levels of access, reading and acting for you; the consent
+  page lists the exact permissions. It no longer says that you tick a box for the second
+- Newly stated, though not new in the product: feedback you send about Study Guild goes to Kaido,
+  Kaperkunde's own support system, with your email address and whether it is verified, your
+  member id, the site it came from and whether you sent it yourself or through an assistant
+
+---
+
 ## [studyguild-privacy-2026.9] — 2026-12-22
 
 **Effective date:** 22 December 2026

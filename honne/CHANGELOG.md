@@ -27,6 +27,15 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 
 ---
 
+## [honne-privacy-2026.5] — 2026-12-28
+
+**Effective date:** 28 December 2026
+
+- Usage statistics: the counted events are described by kind instead of one by one
+- No change to what is collected, why, who receives it or how long it is kept
+
+---
+
 ## [honne-privacy-2026.4] — 2026-12-22
 
 **Effective date:** 22 December 2026

@@ -27,6 +27,15 @@ submodule pointer bumped in the app before it reaches the site.
 
 ---
 
+## [lorespawner-privacy-2026.7] — 2026-12-28
+
+**Effective date:** 28 December 2026
+
+- Usage statistics: shorter; what a record holds is in §3 of the Privacy Policy
+- No change to what is collected, why, who receives it or how long it is kept
+
+---
+
 ## [lorespawner-privacy-2026.6] — 2026-12-07
 
 **Effective date:** 7 December 2026

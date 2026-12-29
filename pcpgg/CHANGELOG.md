@@ -27,6 +27,15 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
+## [pcpgg-privacy-2026.8] — 2026-12-28
+
+**Effective date:** 28 December 2026
+
+- Usage statistics: shorter; what a record holds is in §3 of the Privacy Policy
+- No change to what is collected, why, who receives it or how long it is kept
+
+---
+
 ## [pcpgg-privacy-2026.7] — 2026-12-22
 
 **Effective date:** 22 December 2026

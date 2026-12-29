@@ -1,6 +1,6 @@
 # Lore Spawner Privacy Notice
 
-**Effective date:** 7 December 2026  
+**Effective date:** 28 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -72,21 +72,13 @@ person reads it. That address is also where support requests go.
   ours: they go to Stripe, which takes the payment.
 - **Ordinary server logs.** Requests to the site, with IP address and timestamp, kept briefly so
   we can fix things that break and stop people abusing the service.
-
 - **Usage statistics.** Kaperkunde counts how Lore Spawner's pages are used, signed-in pages
-  included. For each page opened we record which page it was, with any name, number or token in
-  the address taken out (a universe is counted as "a universe", never as yours), the site that sent
-  you, any campaign tag and invite or referral code the link carried, whether the device is a
-  desktop, mobile or tablet, its browser and operating system, the approximate country, and a
-  visitor number made from a hashed IP address that changes every day. The IP address itself is
-  not kept, and your name, email address and account are never part of a statistics record, so
-  the statistics cannot tell which player a visit was. They are kept in Kaperkunde's own Token
-  Center, on Kaperkunde's own server, and used by Kaperkunde alone, to see what to fix and
-  build next; they are never sold or given to anyone. Individual records are kept for 14 months;
-  daily totals that name nobody are kept indefinitely. We rely on our legitimate interest in
-  understanding how the service is used, which is why we ask for no consent. If your browser
-  sends Do Not Track or Global Privacy Control, nothing is recorded about your visit. An invite or
-  referral code is removed from the statistics when the account that owns it is deleted.
+  included. Your name, email address and account are never part of a record. Your IP address is
+  not kept, only a visitor number made from a hash of it that changes every day. Individual
+  records are kept for 14 months, and daily totals that name nobody indefinitely. We rely on our
+  legitimate interest in understanding how the service is used. Nothing is recorded if your
+  browser sends Do Not Track or Global Privacy Control. What a record holds is in [§3 of the
+  Privacy Policy](../privacy.md#3-what-we-collect-and-why).
 
 That is the whole list. There is no advertising, no tracking pixel, no profiling of you and no
 analytics service run by anyone else in Lore Spawner. The statistics above set no cookie and

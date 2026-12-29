@@ -12,6 +12,7 @@
     "manifest.json",
     "*.md",
     "*/*.md",
+    "!AGENTS.md",
     "!CHANGELOG.md",
     "!*/CHANGELOG.md"
   ],
