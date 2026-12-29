@@ -197,14 +197,33 @@ Your password and recovery key are yours alone. We cannot reset them, and if you
 the hosted PCP holds is lost. It gets its certificate from Let's Encrypt for your name, under
 Let's Encrypt's subscriber agreement, which you accept by using hosted PCP.
 
+### Less private than running it yourself
+
+**Hosting by us is less private than running PCP yourself.** Self-hosted PCP gives you better
+privacy; we strive to provide the best privacy we can for hosted PCP too. With hosted PCP you
+trust us much as you trust a mail provider, which keeps your mail encrypted on its disks but runs
+the servers. If that is more trust than you want to give, run PCP yourself and use forwarding.
+
 ### What we can and cannot see
 
-While your hosted PCP is at rest, what you keep in its vault is encrypted and we cannot open it
-without your password or recovery key. While it runs, it runs on our server, and somebody who
-runs the server could in principle read it by changing the software. We do not do that. We do
-not read, copy or use what your hosted PCP holds or passes on, except where you ask us to for
-support, or the law requires it. The [Privacy Notice](privacy.md#hosted-pcp) says more. If that
-is more trust than you want to give, run PCP yourself and use forwarding.
+What you keep in your hosted PCP's vault is encrypted at rest, on disk and in our backups, with
+keys that only your credentials open: your password, your recovery key, your signed-in browser and
+the tokens you give your assistants. We hold no key of our own.
+
+To do its work, your PCP opens what a call needs, on our server, while it handles a call from you
+or from a token you made, and for a short time afterwards. Whoever runs that server could, by
+changing the software, read what your PCP opens from your next call or your tokens' next call.
+
+We do not do that. We do not read, copy or use what your hosted PCP holds or passes on, except
+where you ask us to for support, or the law requires it. The
+[Privacy Notice](privacy.md#hosted-pcp) says more.
+
+### Abuse, and the law
+
+If a hosted PCP is reported for something §5 rules out, or something illegal, we act on it from
+the outside, by suspending it: pausing its connection or stopping it, not by looking inside. §6
+applies. We can be bound by law and by orders of courts and authorities, for example to hand over
+what we hold (with the vault encrypted), to keep it, or to stop the service.
 
 ### Price, free month and renewal
 
