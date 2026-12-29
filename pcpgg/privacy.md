@@ -74,20 +74,33 @@ A hosted PCP is a PCP of yours that we run, on servers in the European Union. Co
 name still pass through the relay encrypted and end at your PCP, but that PCP, and the private key
 of its certificate, are on our server.
 
-**What we can see.** What you keep in the vault (passwords, API keys, sign-ins, and the names of
-what you connected) is encrypted at rest with keys only your password, recovery key, sessions and
-tokens open, so a disk or a backup alone does not give it up. Some things are not encrypted: the
-vault's name, the certificate's key, PCP's settings including its pcp.gg connection key, the
-timing and outcome of the calls in the request log, and how much is stored. While your PCP runs,
-whoever runs the server, and we have full administrator access to it, could in principle read
-what it handles, by changing the software. We do
-not do that, we do not look inside a hosted PCP except when you ask us to for support or the law
-requires it, and nothing reads the traffic. If you do not want to rest on that, run PCP yourself
-and use forwarding.
+**Hosting by us is less private than running PCP yourself.** Self-hosted PCP gives you better
+privacy; we strive to provide the best privacy we can for hosted PCP too. It is like a mail
+provider, which keeps your mail encrypted on its disks but runs the servers.
+
+**Encrypted at rest.** What you keep in the vault (passwords, API keys, sign-ins, and the names of
+what you connected) is encrypted on disk and in our backups with keys that only your credentials
+open: your password, your recovery key, your signed-in browser and the tokens you give your
+assistants. We hold no key of our own. A disk or a backup alone does not give it up, though a
+weak password can be guessed. Some things are not encrypted: the vault's name, the certificate's
+key, PCP's settings including its pcp.gg connection key, the timing and outcome of the calls in
+the request log, and how much is stored.
+
+**What could be read.** To do its work, your PCP opens what a call needs, on our server, while it
+handles a call from you or from a token you made, and for a short time afterwards. Whoever runs
+the server, and we have full administrator access to it, could, by changing the software, read
+what your PCP opens from your next call or your tokens' next call.
+
+**What we do.** We do not change the software to read your data, we do not look inside a hosted
+PCP except when you ask us to for support or the law requires it, and nothing reads the traffic.
+If a hosted PCP is reported for abuse or something illegal, we act on it from the outside, by
+suspending it, not by looking inside. We can be bound by law and by orders of courts and
+authorities. If you do not want to rest on all this, run PCP yourself and use forwarding.
 
 **What we keep about running it:** which server it is on and its region, whether it is running
 and connected, how much disk and memory it uses, how many bytes it sends out each day, and when it was
-made, stopped, erased or updated. Not what it sends, or where to.
+made, stopped, erased or updated. Not what it sends, or where to. The daily outbound byte counts
+are kept for 90 days.
 
 **What it reaches.** The servers, mail, calendars and other services you connect are reached from
 our server, so they see its address. They are your own relationships.
@@ -217,6 +230,7 @@ Mail goes out from a mail server Kaperkunde runs itself. We send no marketing ma
 | Daily totals of sign-ups per campaign, which name nobody | Without end |
 | An app you allowed | Until the account goes; disconnecting stops it at once, and only the record that you once allowed it remains |
 | Daily byte totals per name | 90 days |
+| A hosted PCP's daily outbound byte counts | 90 days |
 | A hosted PCP's data | Until it is erased: 30 days after cancelling or after it stops for non-payment, or when you ask |
 | Backups of a hosted PCP | 7 daily and 4 weekly; deleted within a day once the PCP is erased |
 | The copy set aside when a backup is restored | 7 days |
@@ -258,8 +272,9 @@ that list and this page will say so, and who they are, before it does.
 
 The exception every service has to name: if we are ever legally required to hand something
 over, we will, and we will tell you unless we are forbidden to. Because of how pcp.gg is built,
-what passes through your tunnel is not something we have to hand over, and what is in a hosted
-PCP's vault we cannot open without your credentials.
+what passes through your tunnel is not something we have to hand over. A hosted PCP is
+different: what we hold of it has its vault encrypted, and [Hosted PCP](#hosted-pcp) says where
+that ends.
 
 ---
 
