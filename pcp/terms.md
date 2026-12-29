@@ -1,6 +1,6 @@
 # PCP Terms of Use
 
-**Effective date:** 30 September 2026  
+**Effective date:** 29 December 2026  
 **Provider:** Kaperkunde  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -10,8 +10,8 @@
 **Privacy/GDPR requests:** privacy@kaperkun.de  
 **Legal notices:** legal@kaperkun.de  
 
-PCP is free, open-source software that Kaperkunde writes and publishes, and does not run for
-anybody. It is offered as it is, under the MIT licence. These terms add nothing to that licence
+PCP is free, open-source software that Kaperkunde writes and publishes. These terms are about
+running it yourself. It is offered as it is, under the MIT licence. These terms add nothing to that licence
 and take nothing from it: they say, in plain words, what running PCP means for you.
 
 The [PCP Privacy Notice](privacy.md) is the other half, and says what an instance holds and who
@@ -25,8 +25,10 @@ PCP is a self-hosted gateway between an assistant and the servers you use. You i
 machine you control, add your servers and the secrets they need, and connect an assistant to it
 with an API token.
 
-Kaperkunde publishes the code. There is no Kaperkunde-run PCP, no account with Kaperkunde and
-no service to sign up for. Nothing you do with PCP reaches Kaperkunde.
+Kaperkunde publishes the code. Running it yourself needs no account with Kaperkunde and no
+service, and nothing you do with it reaches Kaperkunde. Kaperkunde also offers a paid hosted PCP
+on [pcp.gg](https://pcp.gg), which is covered by the [pcp.gg terms](../pcpgg/terms.md#hosted-pcp)
+and its [privacy notice](../pcpgg/privacy.md#hosted-pcp) instead of these.
 
 ---
 

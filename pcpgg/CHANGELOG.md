@@ -27,6 +27,38 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
+## [pcpgg-terms-2026.3] — 2026-12-29
+
+**Effective date:** 29 December 2026
+
+- Adds hosted PCP: what it is, price (€5 a month or €50 a year), first month free with one per
+  card, renewal, pro-rata refunds on cancelling, stopping and erasure after cancelling or not
+  paying, availability and backups
+- Adds Appendix A, data processing terms for hosted PCP
+- Acceptable use (§5) covers hosted PCPs, adds spam, scanning, mining and getting round limits;
+  §6 adds limiting or stopping a hosted PCP
+- States that hosting by us is less private than running PCP yourself, what is encrypted at rest
+  and when the vault is opened, that abuse is met by suspending from outside, and that law and
+  orders can bind us
+- §2: accounts for hosted PCP need no invite, one hosted PCP per account
+- §8: liability for hosted PCP capped at the fees of the last 12 months
+
+## [pcpgg-privacy-2026.9] — 2026-12-29
+
+**Effective date:** 29 December 2026
+
+- Adds hosted PCP, stated as less private than self-hosting: Kaperkunde as processor of what is
+  in it, outbound byte counts kept 90 days, what it can see and keep, encrypted
+  backups and how long they are kept, Stripe payments, the card fingerprint for one free month per card, and erasure
+
+## [pcpgg-subprocessors-2026.3] — 2026-12-29
+
+**Effective date:** 29 December 2026
+
+- Hetzner also hosts hosted PCPs and their backups; adds Stripe for payments
+
+---
+
 ## [pcpgg-privacy-2026.8] — 2026-12-28
 
 **Effective date:** 28 December 2026

@@ -32,6 +32,15 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2026.31] — 2026-12-29
+
+**Effective date:** 29 December 2026
+
+- pcp.gg also sells a hosted PCP: §1, §6 and §11 say so, and it points to its terms and data
+  processing terms
+
+---
+
 ## [privacy-2026.30] — 2026-12-28
 
 **Effective date:** 28 December 2026

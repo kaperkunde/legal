@@ -1,6 +1,6 @@
 # Kaperkunde Privacy Policy
 
-**Effective date:** 28 December 2026  
+**Effective date:** 29 December 2026  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -10,9 +10,11 @@
 **Privacy/GDPR requests:** privacy@kaperkun.de  
 **Legal notices:** legal@kaperkun.de  
 
-This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **Honne** anonymous answers to a question you ask, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name, or **AJ Radio** (ajrad.io), the AI DJ for parties, or **Kaido** (support.kaperkun.de), where you report problems with our apps.
+This Privacy Policy explains how Kaperkunde handles personal data when you visit our websites (including [kaperkun.de](https://kaperkun.de), kaperkunde.com, kaperkunde.nl, and godutch.us), create an account, comment, subscribe, contact us, or use one of our applications and services — **[plek.je](https://plek.je)** managed hosting, **Lore Spawner** collaborative storytelling, **Study Guild** shared flashcards, **Honne** anonymous answers to a question you ask, **[pcp.gg](https://pcp.gg)**, the bridge that gives the PCP on your own computer a public name and also hosts one for you, or **AJ Radio** (ajrad.io), the AI DJ for parties, or **Kaido** (support.kaperkun.de), where you report problems with our apps.
 
 This Policy is the company-wide one and applies to everything Kaperkunde runs. Each product also publishes a short notice of its own covering what that product holds, who it relies on, and how long it keeps things; where the two speak to the same question, the product notice is the more specific answer.
+
+For hosted PCP customers, the [pcp.gg terms](pcpgg/terms.md), with their [Data Processing Terms](pcpgg/terms.md#appendix-a-data-processing-terms), apply too.
 
 For hosting customers, this Policy forms part of our agreement together with the [Terms of Service](hosting/tos.md), [Acceptable Use Policy](hosting/aup.md), and [Data Processing Terms](hosting/tos.md#appendix-a-data-processing-terms).
 
@@ -40,7 +42,7 @@ This Policy applies if you:
 - sign up for or use **Lore Spawner**, or receive an invitation to join someone there
 - sign up for or use **Study Guild**, add cards to one of its guilds, or open a member's invitation to a guild there
 - sign up for or use **Honne**, or send an answer to a question asked there
-- join the waitlist for, sign up for, or use **[pcp.gg](https://pcp.gg)**
+- join the waitlist for, sign up for, or use **[pcp.gg](https://pcp.gg)**, including buying a hosted PCP
 - join the waitlist for, sign up for, or host a party on **AJ**, or join a party there as a guest
 - report a problem or make a request through **Kaido**, or follow an issue there
 
@@ -393,6 +395,8 @@ list and the invite codes described in §2.5, and Kaperkunde's other apps use it
 
 For **[plek.je](https://plek.je)** hosting customers, Kaperkunde offers a choice of dedicated hosting infrastructure in the European Union or the United States, selected by you for each hosted site. Data for your hosted site is processed on infrastructure in the region you select and is not moved to the other region without your instruction. Details are in the [Terms of Service](hosting/tos.md#a8-international-transfers).
 
+A hosted PCP on **[pcp.gg](https://pcp.gg)** and its backups are kept in the European Union.
+
 Kaperkunde otherwise prefers EU-based infrastructure where practical. If personal data is transferred outside the European Economic Area — including where a hosting customer selects US-based hosting, or where a subprocessor operates outside the EEA — and safeguards are required, we use appropriate mechanisms such as adequacy decisions, Standard Contractual Clauses, or another lawful transfer tool.
 
 ---
@@ -458,7 +462,7 @@ If you are in the Netherlands, you may lodge a complaint with the **Autoriteit P
 
 You must be at least **16** to create an account with Kaperkunde or to use our services. Sixteen is the age from which a person may consent to the processing of their own personal data under the GDPR as it applies in the Netherlands. We do not knowingly collect personal data from anyone younger, and we delete an account if we learn it belongs to someone under 16.
 
-Services involving a payment — **[plek.je](https://plek.je)** hosting among them — additionally require the legal capacity to enter into a contract, which in the Netherlands ordinarily means being 18, or having a parent or guardian contract on your behalf. Sixteen is the data-protection floor; it is not a statement that a minor can sign a paid agreement.
+Services involving a payment — **[plek.je](https://plek.je)** hosting and hosted PCP among them — additionally require the legal capacity to enter into a contract, which in the Netherlands ordinarily means being 18, or having a parent or guardian contract on your behalf. Sixteen is the data-protection floor; it is not a statement that a minor can sign a paid agreement.
 
 If our public websites may be accessed by minors, we do not knowingly collect personal data from children without appropriate consent where required by law.
 

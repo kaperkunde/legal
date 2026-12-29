@@ -1,6 +1,6 @@
 # pcp.gg Privacy Notice
 
-**Effective date:** 28 December 2026  
+**Effective date:** 29 December 2026  
 **Controller:** Kaperkunde, trading as **pcp.gg**  
 **KVK number:** 42061326  
 **Address:** Prof. E.M. Meijerslaan 1, Amstelveen, The Netherlands  
@@ -11,8 +11,9 @@
 **Legal notices:** legal@kaperkun.de  
 
 pcp.gg gives the PCP on your own computer a public name, and passes connections for that name to
-it, still encrypted. It is built so that it cannot read what passes between your assistant and
-your PCP. This notice says plainly what pcp.gg does keep about you, what it is for, who else
+it, still encrypted. That forwarding is built so that pcp.gg cannot read what passes between your
+assistant and your PCP. pcp.gg also offers a paid [hosted PCP](#hosted-pcp), which runs on our
+servers and is a different promise. This notice says plainly what pcp.gg does keep about you, what it is for, who else
 ever sees it, and how to take it with you or have it deleted.
 
 It sits on top of the [Kaperkunde Privacy Policy](../privacy.md), which is the company-wide
@@ -27,7 +28,9 @@ pcp.gg. It never takes away anything the company policy gives you.
 pcp.gg is a trade name of [Kaperkunde](https://kaperkunde.com), the independent software
 business of Kevin Lohman, registered in the Netherlands (KVK 42061326), at Prof. E.M.
 Meijerslaan 1, Amstelveen. Kaperkunde is the data controller for everything described here
-under the General Data Protection Regulation.
+under the General Data Protection Regulation, except what is inside a hosted PCP: there you are
+the controller and Kaperkunde your processor, under
+[Appendix A of the terms](terms.md#appendix-a-data-processing-terms).
 
 Anything on this page, and any request about your data, goes to **privacy@kaperkun.de**. A
 person reads it. Support goes to **support@kaperkun.de**, and a name that is being misused to
@@ -37,11 +40,14 @@ person reads it. Support goes to **support@kaperkun.de**, and a name that is bei
 
 ## What passes through is not ours to read
 
+This section is about forwarding, where PCP runs on your own computer. For a hosted PCP, see
+[Hosted PCP](#hosted-pcp).
+
 This is the one thing to know before anything else. When your assistant connects to your name,
 the encryption on that connection ends at your PCP, with a certificate whose private key is made
 on your computer and never leaves it. pcp.gg's relay reads only the name the connection asks
 for, which every HTTPS connection states in the clear, and passes every other byte down your
-tunnel unopened. It holds no certificate and no key for any owner's name.
+tunnel unopened. The relay holds no certificate and no key for any owner's name.
 
 So pcp.gg never has what your assistant asks for, what your PCP answers, your mail, your files,
 or the passwords, API keys and sign-ins PCP keeps for you. It never has the tokens your
@@ -59,6 +65,60 @@ The one exception is the pcp.gg app in Claude and ChatGPT, which you choose per 
 it is available; see [The pcp.gg app](#the-pcpgg-app) below. The site's
 [security page](https://pcp.gg/security) explains all of this in more detail, including where
 the promise ends.
+
+---
+
+## Hosted PCP
+
+A hosted PCP is a PCP of yours that we run, on servers in the European Union. Connections to your
+name still pass through the relay encrypted and end at your PCP, but that PCP, and the private key
+of its certificate, are on our server.
+
+**Hosting by us is less private than running PCP yourself.** Self-hosted PCP gives you better
+privacy; we strive to provide the best privacy we can for hosted PCP too. It is like a mail
+provider, which keeps your mail encrypted on its disks but runs the servers.
+
+**Encrypted at rest.** What you keep in the vault (passwords, API keys, sign-ins, and the names of
+what you connected) is encrypted on disk and in our backups with keys that only your credentials
+open: your password, your recovery key, your signed-in browser and the tokens you give your
+assistants. We hold no key of our own. A disk or a backup alone does not give it up, though a
+weak password can be guessed. Some things are not encrypted: the vault's name, the certificate's
+key, PCP's settings including its pcp.gg connection key, the timing and outcome of the calls in
+the request log, and how much is stored.
+
+**What could be read.** To do its work, your PCP opens what a call needs, on our server, while it
+handles a call from you or from a token you made, and for a short time afterwards. Whoever runs
+the server, and we have full administrator access to it, could, by changing the software, read
+what your PCP opens from your next call or your tokens' next call.
+
+**What we do.** We do not change the software to read your data, we do not look inside a hosted
+PCP except when you ask us to for support or the law requires it, and nothing reads the traffic.
+If a hosted PCP is reported for abuse or something illegal, we act on it from the outside, by
+suspending it, not by looking inside. We can be bound by law and by orders of courts and
+authorities. If you do not want to rest on all this, run PCP yourself and use forwarding.
+
+**What we keep about running it:** which server it is on and its region, whether it is running
+and connected, how much disk and memory it uses, how many bytes it sends out each day, and when it was
+made, stopped, erased or updated. Not what it sends, or where to. The daily outbound byte counts
+are kept for 90 days.
+
+**What it reaches.** The servers, mail, calendars and other services you connect are reached from
+our server, so they see its address. They are your own relationships.
+
+**Backups.** Every 6 hours we back up each hosted PCP, encrypted, to Hetzner's storage in the
+European Union, to restore it if something breaks. We keep 7 daily and 4 weekly backups. When we
+restore one, a copy of what it replaces is kept for 7 days.
+
+**Billing.** Stripe takes your payment; your card number goes to Stripe, never to us. We keep
+your Stripe customer and subscription references, the plan, its status, what was charged and
+refunded, and invoices. We also keep the card's *fingerprint*, a code Stripe derives from the card
+number that is not the number, for one reason: one free month per card. We rely on our legitimate
+interest in stopping the free month from being taken again and again, and keep it for as long as
+we offer the free month, even after the account is gone. You can object.
+
+**Erasure.** A cancelled or unpaid hosted PCP is erased as
+[the terms](terms.md#after-cancelling-or-not-paying) say: 30 days after you cancel or after it stops
+for non-payment, and its backups are deleted within a day of that.
 
 ---
 
@@ -113,7 +173,7 @@ the promise ends.
   Privacy Policy](../privacy.md#3-what-we-collect-and-why). This covers pcp.gg's pages only:
   nothing about the encrypted connections to your name, or what they carry, is part of it.
 
-That is the whole list. pcp.gg's own code keeps no log of requests or connections beyond the
+That is the whole list, apart from what [Hosted PCP](#hosted-pcp) adds. pcp.gg's own code keeps no log of requests or connections beyond the
 statistics above. There is no advertising, no tracking pixel and no profiling of you anywhere in
 pcp.gg. The statistics set no cookie and keep nothing in your browser. The only cookie pcp.gg
 sets is the one that keeps you signed in, which is why you have never been asked to dismiss a
@@ -141,11 +201,13 @@ asked it to without them — that is the contract between us. Whether your PCP i
 the relay knows where to send a connection for your name, and how your dashboard tells you. The
 waitlist is there because you asked to be told when there is room. The relay's log, the daily byte totals, the session
 records and the rate limits rest on our legitimate interest in keeping the service up, secure
-and worth using. The daily byte totals are there to spot and stop abuse of the relay, so that
+and worth using. What a hosted PCP needs to run and be billed rests on our contract with you, and tax
+law requires us to keep invoices. The daily byte totals are there to spot and stop abuse of the relay, so that
 one name cannot use up what is meant for everyone.
 
 We email you about your account: that you are on the waitlist, your invite (which is the mail
-telling you that you are let in), and password resets. We do not mail you if an application is
+telling you that you are let in), verifying your address, password resets, and, for a hosted PCP,
+about payment, the free month ending, cancellation and erasure. We do not mail you if an application is
 turned down.
 Mail goes out from a mail server Kaperkunde runs itself. We send no marketing mail.
 
@@ -168,6 +230,12 @@ Mail goes out from a mail server Kaperkunde runs itself. We send no marketing ma
 | Daily totals of sign-ups per campaign, which name nobody | Without end |
 | An app you allowed | Until the account goes; disconnecting stops it at once, and only the record that you once allowed it remains |
 | Daily byte totals per name | 90 days |
+| A hosted PCP's daily outbound byte counts | 90 days |
+| A hosted PCP's data | Until it is erased: 30 days after cancelling or after it stops for non-payment, or when you ask |
+| Backups of a hosted PCP | 7 daily and 4 weekly; deleted within a day once the PCP is erased |
+| The copy set aside when a backup is restored | 7 days |
+| Subscription, invoices and refunds | 7 years, as Dutch tax law requires |
+| A card's fingerprint | As long as we offer the free month |
 | The relay's log of connects and disconnects | Until the server's logs are rotated |
 | The web server's request log | Until the server's logs are rotated |
 | Rate-limit counts | A minute, or an hour for app registrations, and never written down |
@@ -182,11 +250,13 @@ expire or are overwritten.
 **We do not sell your data, share it, rent it, give it away, or hand it to advertisers, data
 brokers or AI training sets.**
 
-**One processor for the servers.** pcp.gg runs on a server rented from
-[Hetzner](https://www.hetzner.com), in the European Union. Everything the service is made of — the site,
-the database, the relay, the proxy in front of them and the mail server that sends your invite
-and reset links — is software Kaperkunde runs itself on that server. No outside analytics service, no content delivery network, no
-mail provider, and nothing in front of the relay that could open a connection to your name.
+**Two processors.** pcp.gg runs on servers rented from [Hetzner](https://www.hetzner.com), in
+the European Union. Everything the service is made of — the site, the database, the relay, the
+proxy in front of them, the mail server that sends your invite and reset links, hosted PCPs and
+their backups — runs there. No outside analytics service, no content delivery network, no mail
+provider, and nothing in front of the relay that could open a connection to your name.
+[Stripe](https://stripe.com) takes hosted PCP payments, and may process data outside the EEA with
+safeguards such as Standard Contractual Clauses.
 
 **Certificate Transparency logs, for your name.** Once your PCP has a certificate for your name,
 the name appears in public Certificate Transparency logs, as every HTTPS site's name does. Your
@@ -202,7 +272,9 @@ that list and this page will say so, and who they are, before it does.
 
 The exception every service has to name: if we are ever legally required to hand something
 over, we will, and we will tell you unless we are forbidden to. Because of how pcp.gg is built,
-what passes through your tunnel is not something we have to hand over.
+what passes through your tunnel is not something we have to hand over. A hosted PCP is
+different: what we hold of it has its vault encrypted, and [Hosted PCP](#hosted-pcp) says where
+that ends.
 
 ---
 
@@ -242,7 +314,10 @@ Kaperkunde's company-wide export promise is kept here — see
 export, because pcp.gg holds so little.
 
 Deleting your account removes it, your name, your key's hash, your sessions and the apps you
-allowed. Your PCP is disconnected at once. The name may later be given to somebody else.
+allowed, and erases any hosted PCP (cancel it first to get your refund). Your PCP is
+disconnected at once. The name may later be given to somebody else. Invoices and the card
+fingerprint stay as the table above says. A hosted PCP's own data you take out yourself, with
+PCP's export and its file download.
 
 ---
 

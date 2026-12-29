@@ -4,7 +4,7 @@ Legal documentation for **PCP**, the self-hosted gateway to your MCP servers, pu
 Kaperkunde as open-source software at
 [github.com/kaperkunde/pcp](https://github.com/kaperkunde/pcp).
 
-**Effective date: 6 October 2026** · [Repository overview](../README.md)
+**Effective date: 29 December 2026** · [Repository overview](../README.md)
 
 ---
 
@@ -17,11 +17,12 @@ Kaperkunde as open-source software at
 | [Licence](https://github.com/kaperkunde/pcp/blob/main/LICENSE) | The MIT licence the code is published under |
 | [Privacy Policy](../privacy.md) | The company-wide policy, which covers Kaperkunde's own websites and services and what you send Kaperkunde yourself, not an instance somebody runs |
 
-PCP is free and open source. There is **no account, no service and no acceptance gate**: the MIT
-licence is what you accept by using the code, and these documents say what that means for
-whoever runs it.
+PCP is free and open source. Running it yourself has **no account, no service and no acceptance
+gate**: the MIT licence is what you accept by using the code, and these documents say what that
+means for whoever runs it. The hosted PCP on pcp.gg is covered by
+[pcp.gg's documents](../pcpgg/README.md).
 
-There is **no subprocessor list**, because Kaperkunde processes nothing for PCP. The servers and
+There is **no subprocessor list**, because Kaperkunde processes nothing for a PCP you run. The servers and
 the assistant an operator connects are their own relationships, as the
 [Privacy Notice](privacy.md#where-it-goes) says.
 
