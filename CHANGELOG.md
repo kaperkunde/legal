@@ -32,6 +32,16 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2027.2] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- §2.5 and §5.4 (AJ): new data and a new use of it. If a host allows it for a party, the DJ reads
+  the host's own Apple Music to choose songs, and the names and Apple ids it reads go to the AI
+  provider. §2.5 says what is read, that AJ does not keep it, and that the host can turn it off
+
+---
+
 ## [privacy-2026.31] — 2026-12-29
 
 **Effective date:** 29 December 2026
