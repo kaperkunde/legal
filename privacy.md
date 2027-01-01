@@ -231,23 +231,20 @@ Guests' phones load neither service.
 #### A host's own Apple Music
 
 A host can let the DJ use their own Apple Music to choose songs. This is off until the host turns
-it on for a party, and the host can turn it off at any time.
+it on for a party, and the host can turn it off at any time. We do it because the host asks for
+it, as part of our contract with the host.
 
-- **What is read.** What the host plays most and played recently, their favourites, Apple's
-  recommendations for them, their playlists and their library. The host's own signed-in device
-  reads it from Apple; the Apple sign-in never leaves that device.
-- **Where it goes.** The names of songs, artists, albums and playlists, with Apple's ids for them,
-  pass through AJ's server and go to the AI provider named in §5.4, through the Token Center.
-- **How long.** AJ's server removes them as soon as they are read, and within about two minutes in
-  any case. They are not kept in the DJ's running conversation or in the temporary copies of what
-  it was sent.
-- **What the DJ writes from it.** Its searches, its picks with their reasons, its replies and its
-  reasoning can name what it read. They are kept like everything else the DJ writes, for the
-  periods below; its reasoning is in the temporary copies, for 48 hours at most.
-- **What guests see.** The songs that are queued and what the DJ itself says in the party, never the
-  lists that were read.
-
-We do this because the host asks for it, as part of our contract with the host.
+- **What is read.** A device of the host's that is signed in to Apple Music reads what they play
+  most (now and in their latest yearly summary), what they played recently, their favourite songs,
+  recommendations, playlists and library. The Apple sign-in never leaves that device.
+- **Where it goes.** The names of songs, artists, albums and playlists, their Apple ids, whether a
+  song is a favourite and the year of the summary go to AJ's server and, through the Token Center,
+  to the AI provider named in §5.4.
+- **How long.** AJ's server removes what was read as soon as it takes it, and within about two
+  minutes in any case. It is not kept in the DJ's running conversation or in the temporary copies.
+  What the DJ writes itself (searches, picks with reasons, replies and reasoning) can name some of
+  it, and is kept as set out below.
+- **What guests see.** The songs that are queued and what the DJ says, not what was read.
 
 #### How long
 
@@ -269,7 +266,7 @@ We do this because the host asks for it, as part of our contract with the host.
 | The DJ's running conversation | Deleted with the party, and so with the host's account. Otherwise 48 hours after the party ended or the conversation was last written |
 | The checks made on the DJ's choices | 48 hours after each was made, or until the party is deleted if that is sooner |
 | Temporary copies of what the DJ was sent and answered, for fixing it | 48 hours at most, and gone sooner whenever the app restarts |
-| What is read from a host's own Apple Music | Removed from AJ's server as soon as it is read, and within about two minutes in any case. What the DJ itself writes from it is kept as the rows for that say |
+| What is read from a host's own Apple Music | Removed from AJ's server as soon as the server takes it, and within about two minutes in any case |
 | What the DJ says between songs | In the chat, as long as any chat message. The audio, and the text kept with it: 24 hours |
 | The log of what the DJ did | Deleted with the party |
 | Problem reports | A person's: not kept by AJ. The DJ's: with its running conversation. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md#how-long) says |
@@ -388,7 +385,7 @@ Everyone other than Kaperkunde who touches AJ data, and what each one is for:
 | Subprocessor | Purpose | What it receives | Location / notes |
 |---|---|---|---|
 | **Hetzner Online GmbH** | The server AJ runs on: the application, the database and outbound mail | Everything stored, as the host of any server does | European Union. The only processor with access to stored data. |
-| **Anthropic, PBC** | The AI model that is the DJ | What the AI needs of the party, as set out in §2.5, including the recent chat with the names of whoever wrote it and, if the host allows it, names and Apple ids from the host's own Apple Music | United States, through Kaperkunde's Token Center. Under Anthropic's commercial terms, what it receives through its API is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
+| **Anthropic, PBC** | The AI model that is the DJ | What the AI needs of the party, as set out in §2.5, including the recent chat with the names of whoever wrote it and, if the host allows it, what is read from the host's own Apple Music | United States, through Kaperkunde's Token Center. Under Anthropic's commercial terms, what it receives through its API is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
 | **OpenAI, L.L.C.** | Text-to-speech: the DJ's synthetic voice | The text of each line the DJ speaks, which may include a guest's name | United States, through Kaperkunde's Token Center. Under OpenAI's API terms, what it receives is not used to train its models. A transfer outside the EEA under the safeguards in §6. |
 | **Stripe** | Taking payment when a host buys AJ tokens | As in §5.1 | As in §5.1 |
 
