@@ -12,7 +12,7 @@ Legal documentation for **[plek.je](https://plek.je)** managed Ghost blog hostin
 |----------|-------------|
 | [Terms of Service](tos.md) | Master agreement: service scope, billing, liability, privacy roles, and Data Processing Terms (Appendix A) |
 | [Acceptable Use Policy](aup.md) | Permitted and prohibited use, email/member rules, enforcement |
-| [Subprocessor List](subprocessors.md) | GDPR subprocessor transparency for hosted-site processing (Hetzner Cloud, Let’s Encrypt); controller subprocessors in [Privacy Policy](../privacy.md#51-when-kaperkunde-is-controller) |
+| [Subprocessor List](subprocessors.md) | GDPR subprocessor transparency for hosted-site processing ; providers for your own account in the [Privacy Policy](../privacy.md#4-who-receives-data) |
 | [Privacy Policy](../privacy.md) | Privacy for Kaperkunde websites, plek.je hosting accounts, and hosted-site processing |
 
 The Agreement consists of the Terms of Service, Plan Details, [Privacy Policy](../privacy.md), [AUP](aup.md), Appendix A (DPA), and [Subprocessor List](subprocessors.md).

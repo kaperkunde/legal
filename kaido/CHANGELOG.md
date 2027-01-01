@@ -26,6 +26,32 @@ below. Every push to `main` publishes the documents as `@kaperkunde/legal-docs`.
 
 ---
 
+## [kaido-privacy-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest is in the shared Privacy Policy
+- Corrected: OpenAI’s Codex also works on fixes, log files are kept for 30 days, and confirming an address sets a sign-in cookie
+
+---
+
+## [kaido-terms-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest moved to the shared `terms.md`
+
+---
+
+## [kaido-subprocessors-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to a list of who, for what and where
+- Adds OpenAI, already in use
+
+---
+
 ## [kaido-privacy-2026.2] — 2026-12-28
 
 **Effective date:** 28 December 2026

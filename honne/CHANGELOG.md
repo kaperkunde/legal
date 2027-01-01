@@ -27,6 +27,31 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 
 ---
 
+## [honne-privacy-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest is in the shared Privacy Policy
+- Says that “Report a problem” goes to Kaido
+
+---
+
+## [honne-terms-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest moved to the shared `terms.md`
+
+---
+
+## [honne-subprocessors-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to a list of who, for what and where
+
+---
+
 ## [honne-privacy-2026.5] — 2026-12-28
 
 **Effective date:** 28 December 2026

@@ -27,6 +27,33 @@ submodule pointer bumped in the app before it reaches the site.
 
 ---
 
+## [lorespawner-privacy-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest is in the shared Privacy Policy
+- Corrected: we keep what the AI was sent and answered; a player can pick a model of OpenAI or behind Orq.ai; problem reports go to Kaido
+- Server logs: until they rotate (was: 30 days)
+
+---
+
+## [lorespawner-terms-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest moved to the shared `terms.md`
+
+---
+
+## [lorespawner-subprocessors-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to a list of who, for what and where
+- Adds OpenAI and Orq.ai, already on offer
+
+---
+
 ## [lorespawner-privacy-2026.7] — 2026-12-28
 
 **Effective date:** 28 December 2026
