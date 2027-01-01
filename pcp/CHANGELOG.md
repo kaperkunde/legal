@@ -7,6 +7,7 @@ Documents are versioned independently using git tags:
 | Tag pattern | Document |
 |-------------|----------|
 | `pcp-privacy-{year}.{revision}` | [privacy.md](privacy.md) |
+| `pcp-iphone-{year}.{revision}` | [iphone.md](iphone.md) |
 | `pcp-terms-{year}.{revision}` | [terms.md](terms.md) |
 
 Company-wide documents: [CHANGELOG.md](../CHANGELOG.md) (`privacy-`).
@@ -23,6 +24,14 @@ On GitHub: `https://github.com/kaperkunde/legal/releases/tag/<tag-name>`
 When publishing a new version, commit the change, create the tag, push both, and add an entry
 below. PCP does not pin this repository as a submodule: its footer links to this folder on
 `main`, so a published change is live as soon as it is pushed.
+
+---
+
+## [pcp-iphone-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- First version: what the PCP iPhone app keeps and where it sends it
 
 ---
 

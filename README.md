@@ -26,7 +26,7 @@ What is different per product:
 | [Lore Spawner](lorespawner/README.md) | [privacy](lorespawner/privacy.md) | [terms](lorespawner/terms.md) | [list](lorespawner/subprocessors.md) |
 | [Study Guild](studyguild/README.md) | [privacy](studyguild/privacy.md) | [terms](studyguild/terms.md) | [list](studyguild/subprocessors.md) |
 | [pcp.gg](pcpgg/README.md) | [privacy](pcpgg/privacy.md) | [terms](pcpgg/terms.md) | [list](pcpgg/subprocessors.md) |
-| [PCP](pcp/README.md), run by yourself | [privacy](pcp/privacy.md) | [terms](pcp/terms.md) | none |
+| [PCP](pcp/README.md), run by yourself | [privacy](pcp/privacy.md), [iPhone app](pcp/iphone.md) | [terms](pcp/terms.md) | none |
 | [plek.je](hosting/README.md) | [Privacy Policy](privacy.md) | [terms](hosting/tos.md), [acceptable use](hosting/aup.md) | [list](hosting/subprocessors.md) |
 
 plek.je and pcp.gg keep complete terms of their own, because a customer's acceptance is recorded

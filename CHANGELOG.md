@@ -16,7 +16,7 @@ Product-specific documents have changelogs of their own:
 [studyguild/CHANGELOG.md](studyguild/CHANGELOG.md) (`studyguild-privacy-`, `studyguild-terms-`, `studyguild-subprocessors-`)
 [honne/CHANGELOG.md](honne/CHANGELOG.md) (`honne-privacy-`, `honne-terms-`, `honne-subprocessors-`)
 [pcpgg/CHANGELOG.md](pcpgg/CHANGELOG.md) (`pcpgg-privacy-`, `pcpgg-terms-`, `pcpgg-subprocessors-`)
-[pcp/CHANGELOG.md](pcp/CHANGELOG.md) (`pcp-privacy-`, `pcp-terms-`)
+[pcp/CHANGELOG.md](pcp/CHANGELOG.md) (`pcp-privacy-`, `pcp-terms-`, `pcp-iphone-`)
 [aj/CHANGELOG.md](aj/CHANGELOG.md) (`aj-terms-`)
 and [kaido/CHANGELOG.md](kaido/CHANGELOG.md) (`kaido-privacy-`, `kaido-terms-`, `kaido-subprocessors-`).
 

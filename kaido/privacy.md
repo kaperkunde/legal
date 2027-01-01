@@ -31,7 +31,7 @@ We do this to support and repair our apps and to keep spam out: our legitimate i
 AI groups reports, answers, closes or passes them on, and can work on a fix. It gets your words as you wrote them, not the email address or id we hold for you. Log files go only to the AI that works on a fix, with secrets and addresses taken out as far as we can recognise them.
 
 - **Anthropic** and **Voyage AI** sort and group reports.
-- **Anthropic** (Claude Code) and **OpenAI** (Codex) run the coding agents, on our own accounts there.
+- **Anthropic** (Claude Code) and **OpenAI** (Codex) run the coding agents, on our own accounts there, with training on our data switched off.
 
 AI can close a report or count it as spam without a person looking first. A person looks again if you write to **support@kaperkun.de**.
 

@@ -39,7 +39,7 @@ For the personal data in the site you host with us, **you** are the controller a
 
 ### 2.4 Apps with a page of their own
 
-[Lore Spawner](lorespawner/privacy.md), [Study Guild](studyguild/privacy.md), [Honne](honne/privacy.md), [pcp.gg](pcpgg/privacy.md) (with hosted PCP), [Kaido](kaido/privacy.md) and [PCP](pcp/privacy.md) that you run yourself.
+[Lore Spawner](lorespawner/privacy.md), [Study Guild](studyguild/privacy.md), [Honne](honne/privacy.md), [pcp.gg](pcpgg/privacy.md) (with hosted PCP), [Kaido](kaido/privacy.md), [PCP](pcp/privacy.md) that you run yourself, and [its iPhone app](pcp/iphone.md).
 
 ### 2.5 AJ
 
@@ -76,11 +76,11 @@ A host deletes a party or the account on the parties page. Guests write to **pri
 | **AI use:** your token balance, and each AI call's cost, not its text | Contract |
 | **Waiting lists and invites:** email address (from you, or from the member who invited you), name, how you joined, who invited you, our decision | To let people in step by step: our legitimate interest, at your request |
 | **Support and problem reports:** your message, who sent it, the page you were on and, if you add it, the app's log | To help you and fix faults: our legitimate interest |
-| **Security:** server logs (internet address, time, page, browser) and request counts | To keep services up and safe: our legitimate interest |
+| **Security:** technical logs, which can hold your internet address, and request counts | To keep services up and safe: our legitimate interest |
 | **Statistics** (below) | To see how our sites are used: our legitimate interest |
 | **Newsletters** | Your consent |
 
-**How long.** We keep data to provide the service and to fix problems with it. When you delete your account, or ask us to, we delete the records tied to it, except what the law makes us keep, such as payment records for 7 years. Where an app has no delete button yet, write to us. Two things do not go with the account by themselves, but only if you ask: your AI token balance and use, and [problem reports](kaido/privacy.md#how-long). Without an account: visit statistics go after 14 months, except daily totals that name nobody, and a waiting-list entry we turned down after 12 months. Deleted data can stay in backups until those expire.
+**How long.** We keep data to provide the service and to fix problems with it. When you delete your account, or ask us to, we delete the records tied to it, except what the law makes us keep, such as payment records for 7 years, and what an app's page says stays. Where an app has no delete button yet, write to us. Two things do not go with the account by themselves, but only if you ask: your AI token balance and use, and [problem reports](kaido/privacy.md#how-long). Without an account: visit statistics go after 14 months, except daily totals that name nobody, and a waiting-list entry we turned down after 12 months. Deleted data can stay in backups until those expire.
 
 We need what a form marks as required to give you the service; the rest is up to you. We email you about your account and, if the law allows it, now and then about our products; you can opt out of those with the link in the mail or at privacy@kaperkun.de. No decision with legal or similar effect on you is made by a computer alone.
 
@@ -90,7 +90,7 @@ We need what a form marks as required to give you the service; the rest is up to
 
 ## 4. Who receives data
 
-These companies process data for us, under contracts that oblige them to protect it. Each gets only what its task needs. Anthropic and OpenAI do not train on what our apps send through their APIs.
+These companies handle data for us, under contracts or terms that oblige them to protect it. Each gets only what its task needs. Anthropic and OpenAI do not train on what our apps send through their APIs.
 
 | Provider | For | Used in | Where |
 |---|---|---|---|
