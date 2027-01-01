@@ -146,7 +146,8 @@ code, give a name for the party, and have no account.
   [Kaido](https://support.kaperkun.de), Kaperkunde's own support system, with an id for you (your
   account, guest or device id or, with none of those, a scrambled form of your internet address),
   the page and party you were on, and your email address if your account has a confirmed one or you
-  type one in. The DJ can report a problem of its own; AJ first blanks guests' names, guests'
+  type one in. If you choose to include the app's log with a problem report, we receive it to solve
+  the problem. The DJ can report a problem of its own; AJ first blanks guests' names, guests'
   messages quoted whole and email addresses in it. What Kaido does with a report is in the
   [Kaido Privacy Notice](kaido/privacy.md).
 - **Music searches.** The words typed into a song search with what the music service answered, and

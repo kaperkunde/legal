@@ -32,6 +32,14 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [privacy-2027.2] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- §2.5 (AJ): says that we receive the app's log with a problem report if you choose to include it
+
+---
+
 ## [privacy-2027.1] — 2027-01-01
 
 **Effective date:** 1 January 2027
