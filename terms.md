@@ -50,7 +50,7 @@ AJ and Lore Spawner sell tokens, a prepaid balance that pays for the AI.
 - You see the price, VAT included, before you pay. Stripe takes the payment.
 - Bought tokens do not expire while the app runs. Free tokens may, as the tokens page says.
 - Tokens are not money and cannot be passed on to someone else.
-- **If you change your mind,** you get unused bought tokens back within 90 days of buying them: with the button on the tokens page, or through support@kaperkun.de. The money goes back to the payment method you used: the unused share of what you paid, VAT included, rounded down to the cent. Your oldest tokens are spent first. Free tokens are not refunded.
+- **If you change your mind,** you get unused bought tokens back within 90 days of buying them: with the button on the tokens page, or through support@kaperkun.de. The money goes back to the payment method you used: the unused share of what you paid, VAT included, rounded down to the cent. Of bought tokens, the oldest are spent first. Free tokens are not refunded.
 - As a consumer you also keep your legal 14-day right of withdrawal.
 - If the app shuts down, unused bought tokens are refunded.
 - When your balance is empty the AI stops; the rest keeps working.
