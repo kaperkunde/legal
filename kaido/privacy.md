@@ -49,9 +49,6 @@ We mail you only about a report you sent or follow, at an address you confirmed.
 
 ## How long
 
-| What | How long |
-|---|---|
-| Log files | 30 days |
-| Reports, senders and issues | As long as we support the app, or until you ask us to delete yours |
+Log files go after 30 days. **We do not delete reports automatically:** we keep them, with their senders and issues, as long as they help us support the app, or until you ask us to delete yours.
 
 Ask **privacy@kaperkun.de** to delete your report; we do so within 30 days. We may keep what is needed to keep an abusive sender blocked.

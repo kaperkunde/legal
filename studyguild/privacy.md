@@ -48,13 +48,6 @@ Neither is told who you are.
 
 ## How long
 
-| What | How long |
-|---|---|
-| Account, study history, votes, reports | Until you delete your account |
-| Cards others use, and guilds | Stay with the guild, without your name once your account is gone |
-| Your progress in a guild you left | 30 days |
-| Sign-in sessions | 30 days after last use |
-| Records of decisions about content and accounts | 2 years |
-| The cookie that remembers an invite you opened | 30 days, or until you join |
+Cards that others use, and guilds, stay with the guild, without your name once your account is gone. Records of decisions about content and accounts go after 2 years, also if the account is gone.
 
 In **Settings** you can download your data and delete your account yourself, at once. The beta at beta.studyguild.my uses the same account and data.

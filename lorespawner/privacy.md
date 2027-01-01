@@ -32,10 +32,6 @@ The AI gets the part of the world it works on and what you said to it. That goes
 
 ## How long
 
-| What | How long |
-|---|---|
-| Worlds, AI conversations, AI records and notifications | Until you delete them where the app lets you, or your account goes |
-| A browser's notification address | Until you turn it off or the browser is gone |
-| A friend's address you invited | Until the invitation is accepted, declined or taken back |
+Our log of what the AI was sent and answered is separate from your story. It stays when you delete a world, and goes when your account is deleted.
 
-You can export any world you own from the app. To get a copy of the rest or have your account deleted, write to **privacy@kaperkun.de**. If your writing is part of a world others play in, we first discuss with you how to take it out.
+You can export any world you own from the app. Lore Spawner has no button to delete an account yet. For that, or for a copy of the rest, write to **privacy@kaperkun.de**. If your writing is part of a world others play in, we first discuss with you how to take it out.

@@ -57,11 +57,6 @@ To stop floods we count requests by a scrambled address, in memory only.
 
 ## How long
 
-| What | How long |
-|---|---|
-| Questions, answers and replies | Until you delete them, the question or your account |
-| An account whose email address was never confirmed | 7 days |
-| Sign-in links in notification emails | 7 days |
-| Sign-in sessions | 180 days after last use |
+You delete single answers, questions or your whole account yourself, at once. What belongs to them goes with them.
 
-In **Account** you can download your data and delete your account yourself, at once.
+You can download your data in **Account**.

@@ -41,7 +41,6 @@ picks the new version up as a dependency update, so nothing else needs bumping.
 **Effective date:** 1 January 2027
 
 - Shortened to what is different here; the rest moved to the shared `terms.md`
-- Shutting down is announced at least 30 days before (was: with enough notice)
 
 ---
 

@@ -60,15 +60,7 @@ We hold parties and accounts to perform our contract with you. The guest's devic
 - AJ uses the **YouTube API Services**. On a device that plays from YouTube, Google's player loads, sets Google's cookies and can show advertisements: see the [Google Privacy Policy](https://policies.google.com/privacy) and the [YouTube Terms of Service](https://www.youtube.com/t/terms). AJ never signs in to your Google account.
 - **Apple Music** plays through the sign-in on your own device, which AJ never sees. Only if a host turns it on, that device also reads the host's favourites, playlists, library and recent plays, and the names go to the AI to choose songs. We remove them within minutes, and the host can turn it off at any time. What the DJ writes itself may still name a song.
 
-| What | How long |
-|---|---|
-| Parties, guests' names, votes, songs played | Until the host deletes the party or their account, or a guest asks |
-| Chat and song requests | 90 days |
-| A guest's device id and likes, without an account | 90 days after last use |
-| The DJ's working record | 48 hours after the party ends; its list of actions as long as the party |
-| Spoken lines (audio) | 24 hours |
-| Who is listening along, and with which music service | While they listen, and at most an hour after |
-| Music searches | 30 days |
+A party goes when the host deletes it or their account. Guests have no account: their chat and song requests go after 90 days, and so do their device's id and likes if it is not used for that long. Their name and votes stay with the party, or go when they ask.
 
 A host deletes a party or the account on the parties page. Guests write to **privacy@kaperkun.de** with the party's code and their name. A device that plays music, and a guest's phone, keep what AJ needs to carry on in the browser's storage.
 
@@ -76,19 +68,21 @@ A host deletes a party or the account on the parties page. Guests write to **pri
 
 ## 3. What we collect, why, and for how long
 
-| What | Why, and on what legal basis | How long |
-|---|---|---|
-| **Your account:** name, email address, password (hashed), settings, sign-in sessions (in most apps with internet address and browser) | To give you the service: contract | Until you delete the account or ask us to; sessions until they expire |
-| **What you make or send** in an app or website | To give you the service: contract | Until you delete it or your account, unless the app says otherwise |
-| **Payments:** what you bought, invoices, refunds. Card details go to Stripe, not to us | Contract; tax law | 7 years |
-| **AI use:** your token balance, and each AI call's cost, not its text | Contract | As long as the account; what belongs to a payment, 7 years |
-| **Waiting lists and invites:** email address (from you, or from the member who invited you), name, how you joined, who invited you, our decision | To let people in step by step: our legitimate interest, at your request | Until you delete your account; 12 months if turned down; an invited address until the invite is used, or 30 days after it ends |
-| **Support and problem reports:** your message, who sent it, the page you were on and, if you add it, the app's log | To help you and fix faults: our legitimate interest | As [Kaido's page](kaido/privacy.md) says; emails as long as we need them to deal with it |
-| **Security:** server logs (internet address, time, page, browser) and request counts | To keep services up and safe: our legitimate interest | Until the logs rotate; counts in memory only |
-| **Statistics** (below) | To see how our sites are used: our legitimate interest | 14 months; daily totals that name nobody stay |
-| **Newsletters** | Your consent | Until you unsubscribe |
+| What | Why, and on what legal basis |
+|---|---|
+| **Your account:** name, email address, password (hashed), settings, sign-in sessions (in most apps with internet address and browser) | To give you the service: contract |
+| **What you make or send** in an app or website | To give you the service: contract |
+| **Payments:** what you bought, invoices, refunds. Card details go to Stripe, not to us | Contract; tax law |
+| **AI use:** your token balance, and each AI call's cost, not its text | Contract |
+| **Waiting lists and invites:** email address (from you, or from the member who invited you), name, how you joined, who invited you, our decision | To let people in step by step: our legitimate interest, at your request |
+| **Support and problem reports:** your message, who sent it, the page you were on and, if you add it, the app's log | To help you and fix faults: our legitimate interest |
+| **Security:** server logs (internet address, time, page, browser) and request counts | To keep services up and safe: our legitimate interest |
+| **Statistics** (below) | To see how our sites are used: our legitimate interest |
+| **Newsletters** | Your consent |
 
-We need what a form marks as required to give you the service; the rest is up to you. We email you about your account and, if the law allows it, now and then about our products; you can opt out of those with the link in the mail or at privacy@kaperkun.de. No decision with legal or similar effect on you is made by a computer alone. Deleted data can stay in backups until those expire.
+**How long.** We keep data to provide the service and to fix problems with it. When you delete your account, or ask us to, we delete the records tied to it, except what the law makes us keep, such as payment records for 7 years. Where an app has no delete button yet, write to us. Two things do not go with the account by themselves, but only if you ask: your AI token balance and use, and [problem reports](kaido/privacy.md#how-long). Without an account: visit statistics go after 14 months, except daily totals that name nobody, and a waiting-list entry we turned down after 12 months. Deleted data can stay in backups until those expire.
+
+We need what a form marks as required to give you the service; the rest is up to you. We email you about your account and, if the law allows it, now and then about our products; you can opt out of those with the link in the mail or at privacy@kaperkun.de. No decision with legal or similar effect on you is made by a computer alone.
 
 **Statistics.** For each visit we count the kind of page, the site, campaign or invite code that brought you, the type of device, browser and system, the approximate country, and a visitor number made from your internet address that changes every day. We do not store the address itself, or your name or account. It uses no cookies and nothing kept in your browser, and counts nothing if your browser sends Do Not Track or Global Privacy Control. The country comes from GeoLite2 data created by MaxMind, available from [https://www.maxmind.com](https://www.maxmind.com), which we keep on our own server.
 

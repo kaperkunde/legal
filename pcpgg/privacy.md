@@ -52,15 +52,6 @@ Your name also appears in public Certificate Transparency logs, as every secure 
 
 ## How long
 
-| What | How long |
-|---|---|
-| Your account, name and connection key | Until you ask us to delete the account; a key also until you replace it |
-| Sign-in sessions | 7 days after last use |
-| Bytes per day, for a name or a hosted PCP | 90 days |
-| A hosted PCP's data | 30 days after you cancel or it stops for non-payment, or sooner if you ask |
-| Its backups | 7 daily and 4 weekly; deleted within a day after the PCP is erased |
-| A copy set aside when a backup is restored | 7 days |
-| The card's scrambled code | As long as we offer the free month |
-| The relay's log of PCPs connecting, by number | Until the logs rotate |
+A hosted PCP's data and backups are erased as [the terms](terms.md#after-cancelling-or-not-paying) say: 30 days after you cancel or it stops for non-payment. The card's scrambled code stays as long as we offer the free month, also when your account is gone.
 
 To get a copy of your data or have your account deleted, write to **privacy@kaperkun.de**. Cancel a hosted PCP first to get your refund. What is in a hosted PCP you export yourself. Your name can later go to someone else.

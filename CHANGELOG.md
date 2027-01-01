@@ -37,8 +37,9 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 **Effective date:** 1 January 2027
 
-- Rewritten shorter as the one policy for every app: what we stand for, one table of data with purpose, ground and period, and one table of providers. §2.5 stays AJ’s; the other sections are renumbered
+- Rewritten shorter as the one policy for every app: what we stand for, one table of data with purpose and legal ground, one general rule for how long we keep it, and one table of providers. §2.5 stays AJ’s; the other sections are renumbered
 - Names **Orq.ai** (AJ and Lore Spawner) and, for Kaido and Lore Spawner, **OpenAI**, which were already in use or on offer
+- How long: records tied to an account go when it is deleted, except what the law makes us keep. The exceptions are named
 - The rights and the 16-year age limit are unchanged
 
 ---
