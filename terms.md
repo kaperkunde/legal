@@ -67,7 +67,7 @@ As far as the law allows, we are not liable for loss from using a service or fro
 
 ## 7. Stopping
 
-You can stop at any time and have your account deleted. If we shut a service down, everyone with an account hears about it at least 30 days before.
+You can stop at any time and have your account deleted. If we shut a service down, we tell everyone with an account in time to take their work along.
 
 ---
 

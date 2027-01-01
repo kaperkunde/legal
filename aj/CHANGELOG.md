@@ -31,6 +31,7 @@ publishes, so a published change reaches the site when AJ's dependency on it mov
 **Effective date:** 1 January 2027
 
 - Shortened to what is different here; the rest moved to the shared `terms.md`
+- Shutting down is announced in time, without a fixed period (was: at least thirty days before)
 - The refund rules for tokens are unchanged, and now also name the legal 14-day right of withdrawal
 
 ---
