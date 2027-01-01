@@ -6,6 +6,9 @@
 //
 //   node scripts/manifest.mjs           # write manifest.json
 //   node scripts/manifest.mjs verify    # check what `npm pack` would ship
+//   node scripts/manifest.mjs changes origin/main
+//                                       # check the date and the changelog entry
+//                                       # of every document changed since main
 //
 // The last commit that changed a document is what an app records acceptance
 // against (plek.je does it for hosting/tos.md), so a correction to one
@@ -239,7 +242,83 @@ function verify() {
   console.log(`npm pack ships manifest.json and the ${Object.keys(manifest.documents).length} documents.`)
 }
 
+const MONTHS = [
+  "January", "February", "March", "April", "May", "June", "July",
+  "August", "September", "October", "November", "December",
+]
+
+/** The first `**Effective date:** 1 January 2027` line, as 2027-01-01, or null. */
+function effectiveDate(text) {
+  const match = text.match(/^\*\*Effective date:\*\* (\d{1,2}) ([A-Z][a-z]+) (\d{4})\s*$/m)
+  const month = match ? MONTHS.indexOf(match[2]) + 1 : 0
+  if (month === 0) return null
+  return `${match[3]}-${String(month).padStart(2, "0")}-${match[1].padStart(2, "0")}`
+}
+
+/** A file as a commit has it; empty when the commit does not have it. */
+function textAt(commit, path) {
+  return blobAt(commit, path) ? git("show", `${commit}:${path}`) : ""
+}
+
+/** The newest entry for `path` in its changelog: `## [hosting-tos-2026.6] — …`. */
+function latestEntry(path, commit) {
+  const entries = textAt(commit, join(dirname(path), "CHANGELOG.md"))
+    .split(/^(?=## )/m)
+    .map((text) => ({ name: text.match(/^## \[([^\]]+)\]/)?.[1] ?? "", text }))
+  return latestTag(path, entries)
+}
+
+/** What is wrong with the date and the changelog entry of a changed document. */
+function changeProblem(path, base) {
+  const changelog = join(dirname(path), "CHANGELOG.md")
+  const date = effectiveDate(textAt("HEAD", path))
+  if (!date) return "has no line like `**Effective date:** 1 January 2027`"
+
+  const before = latestEntry(path, base)
+  const entry = latestEntry(path, "HEAD")
+  if (!entry || entry.name === before?.name) {
+    return `changed, but ${changelog} has no new entry for it` +
+      (before ? ` (the newest is still ${before.name})` : "")
+  }
+  const entryDate = effectiveDate(entry.text)
+  if (entryDate !== date) {
+    return `is effective ${date}, but ${entry.name} in ${changelog} says ${entryDate ?? "no effective date"}`
+  }
+
+  const oldDate = effectiveDate(textAt(base, path))
+  if (oldDate && date < oldDate) return `is effective ${date}, before the ${oldDate} it had`
+  if (date === oldDate) {
+    // Two versions can take effect on one day, so the same date is only wrong
+    // when the document was changed after it. A merge commit changes nothing itself.
+    const changed = git("log", "--no-merges", "--format=%as", `${base}..HEAD`, "--", path)
+      .split("\n")
+      .sort()
+      .at(-1)
+    if (changed > date) return `changed on ${changed}, but is still effective ${date}`
+  }
+  return null
+}
+
+/**
+ * Every document changed since `ref` needs a new effective date and a new
+ * changelog entry with that date. The READMEs are indexes without versions.
+ */
+function changes(ref) {
+  const base = git("merge-base", ref, "HEAD")
+  const changed = documents().filter(
+    ({ path, blob }) => !path.endsWith("README.md") && blobAt(base, path) !== blob,
+  )
+  const problems = changed.flatMap(({ path }) => {
+    const problem = changeProblem(path, base)
+    return problem ? [`${path} ${problem}`] : []
+  })
+  if (problems.length > 0) fail(problems.join("\nmanifest: "))
+
+  console.log(`${changed.length} changed documents, each with its date and changelog entry.`)
+}
+
 const mode = process.argv[2]
 if (mode === undefined) generate()
 else if (mode === "verify") verify()
-else fail("usage: node scripts/manifest.mjs [verify]")
+else if (mode === "changes" && process.argv[3]) changes(process.argv[3])
+else fail("usage: node scripts/manifest.mjs [verify | changes <base>]")
