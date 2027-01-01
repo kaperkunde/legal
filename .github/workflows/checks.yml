@@ -1,0 +1,41 @@
+name: checks
+
+# Every pull request into main has to be fit to publish, because a merge
+# publishes. It runs the pull request's own code, so it gets no secrets and
+# can only read.
+on:
+  pull_request:
+    branches: [main]
+
+concurrency:
+  group: checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  documents:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # The pull request merged into main, which is what would be published.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          # The manifest needs the whole history and every tag.
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24
+      # The npm that publish.yml packs with.
+      - run: npm install -g npm@11.21.1
+
+      - name: Build and verify the manifest
+        run: |
+          node scripts/manifest.mjs
+          node scripts/manifest.mjs verify
+
+      # The first parent of the merge commit is main.
+      - name: Check dates and changelog entries
+        run: node scripts/manifest.mjs changes HEAD^1

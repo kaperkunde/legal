@@ -192,6 +192,12 @@ skipped). Tag the merge commit as soon as the pull request is merged, and the ne
 the merge's own run already sees it, provided the tag points at a commit that stays in `main`'s
 history (a plain merge commit keeps it).
 
+Every pull request into `main` is checked first (`.github/workflows/checks.yml`): the manifest has
+to build and verify as it does when publishing, and every changed document needs a new effective
+date and a new changelog entry with the same date. The date may stay only for a second version on
+the same day. Run `node scripts/manifest.mjs changes origin/main` to check your own commits. It
+does not judge the words: who has to agree to a change is in `AGENTS.md`.
+
 The changelogs, `AGENTS.md` (the rules for editing these documents) and the tooling are not in
 the package. Run `node scripts/manifest.mjs` in a full clone to see the manifest a commit would
 publish.
