@@ -36,10 +36,7 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 **Effective date:** 1 January 2027
 
-- §2.5 (AJ): a problem report from the iPhone or iPad app can carry the app's log of the last hour,
-  the versions of the app and the system, and the model of the device. Says what the log holds, that
-  the person can read it first and leave it out, that AJ does not keep it, and that Kaido deletes it
-  after 30 days at most
+- §2.5 (AJ): says that we receive the app's log with a problem report if you choose to include it
 
 ---
 

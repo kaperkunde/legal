@@ -26,25 +26,6 @@ below. Every push to `main` publishes the documents as `@kaperkunde/legal-docs`.
 
 ---
 
-## [kaido-privacy-2027.1] — 2027-01-01
-
-**Effective date:** 1 January 2027
-
-- An app can attach log files to a report. Says that a program first takes out what looks like a
-  secret or an email address, that our administrators and the coding agent can read them, and that
-  they are deleted after 30 days, or sooner with the report
-
----
-
-## [kaido-subprocessors-2027.1] — 2027-01-01
-
-**Effective date:** 1 January 2027
-
-- Anthropic: the coding agent can read the log files that came with a report; the reviewer gets
-  only their names and sizes
-
----
-
 ## [kaido-privacy-2026.2] — 2026-12-28
 
 **Effective date:** 28 December 2026

@@ -146,15 +146,10 @@ code, give a name for the party, and have no account.
   [Kaido](https://support.kaperkun.de), Kaperkunde's own support system, with an id for you (your
   account, guest or device id or, with none of those, a scrambled form of your internet address),
   the page and party you were on, and your email address if your account has a confirmed one or you
-  type one in. The DJ can report a problem of its own; AJ first blanks guests' names, guests'
+  type one in. If you choose to include the app's log with a problem report, we receive it to solve
+  the problem. The DJ can report a problem of its own; AJ first blanks guests' names, guests'
   messages quoted whole and email addresses in it. What Kaido does with a report is in the
   [Kaido Privacy Notice](kaido/privacy.md).
-
-  A report you send from the iPhone or iPad app can also carry the versions of the app and the
-  system, the model of the device, and the app's log of the last hour. The log says which songs
-  were asked for, errors from Apple Music, whether the app may use Apple Music and there is a
-  subscription, its region, changes of the sound output, and the id of the party. You can read all
-  of this before you send the report, and leave it out.
 - **Music searches.** The words typed into a song search with what the music service answered, and
   how many YouTube searches were made each day for each host's account, without saying which guest
   made them.
@@ -252,7 +247,7 @@ Guests' phones load neither service.
 | Temporary copies of what the DJ was sent and answered, for fixing it | 48 hours at most, and gone sooner whenever the app restarts |
 | What the DJ says between songs | In the chat, as long as any chat message. The audio, and the text kept with it: 24 hours |
 | The log of what the DJ did | Deleted with the party |
-| Problem reports | A person's, with any log: not kept by AJ. The DJ's: with its running conversation. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md#how-long) says: a log for 30 days at most |
+| Problem reports | A person's: not kept by AJ. The DJ's: with its running conversation. In Kaido, as long as the [Kaido Privacy Notice](kaido/privacy.md#how-long) says |
 | Music searches | 30 days |
 | The daily counts of YouTube searches | A week after the day counted, or until the host's account is deleted if that is sooner |
 | Sign-in by QR code | Minutes: the code expires |
