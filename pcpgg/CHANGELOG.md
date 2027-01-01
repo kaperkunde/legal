@@ -27,6 +27,31 @@ submodule pointer bumped in the app (`pnpm legal:sync` there) before it reaches 
 
 ---
 
+## [pcpgg-privacy-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest is in the shared Privacy Policy
+
+---
+
+## [pcpgg-terms-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened. Price, free month, refunds, erasure, liability and Appendix A are unchanged
+- The sections are renumbered: the app is §6
+
+---
+
+## [pcpgg-subprocessors-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to a list of who, for what and where
+
+---
+
 ## [pcpgg-terms-2026.3] — 2026-12-29
 
 **Effective date:** 29 December 2026

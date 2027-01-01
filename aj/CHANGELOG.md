@@ -26,6 +26,15 @@ publishes, so a published change reaches the site when AJ's dependency on it mov
 
 ---
 
+## [aj-terms-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened to what is different here; the rest moved to the shared `terms.md`
+- The refund rules for tokens are unchanged, and now also name the legal 14-day right of withdrawal
+
+---
+
 ## [aj-terms-2026.3] — 2026-12-28
 
 **Effective date:** 28 December 2026

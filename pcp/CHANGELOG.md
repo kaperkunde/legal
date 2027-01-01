@@ -26,6 +26,23 @@ below. PCP does not pin this repository as a submodule: its footer links to this
 
 ---
 
+## [pcp-privacy-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened
+- Corrected: problem reports can go to Kaido, and what an instance keeps is no longer listed item by item
+
+---
+
+## [pcp-terms-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened; the MIT licence still decides
+
+---
+
 ## [pcp-terms-2026.2] — 2026-12-29
 
 **Effective date:** 29 December 2026

@@ -7,6 +7,7 @@ Documents are versioned independently using git tags:
 | Tag pattern | Document |
 |-------------|----------|
 | `privacy-{year}.{revision}` | [privacy.md](privacy.md) |
+| `terms-{year}.{revision}` | [terms.md](terms.md) |
 | `notice-and-action-{year}.{revision}` | [notice-and-action.md](notice-and-action.md) |
 
 Product-specific documents have changelogs of their own:
@@ -29,6 +30,32 @@ git show privacy-2026.2:privacy.md
 On GitHub: `https://github.com/kaperkunde/legal/releases/tag/<tag-name>`
 
 When publishing a new version, commit the change, create the tag, push both, and add an entry below.
+
+---
+
+## [privacy-2027.3] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Rewritten shorter as the one policy for every app: what we stand for, one table of data with purpose, ground and period, and one table of providers. §2.5 stays AJ’s; the other sections are renumbered
+- Names **Orq.ai** (AJ and Lore Spawner) and, for Kaido and Lore Spawner, **OpenAI**, which were already in use or on offer
+- The rights and the 16-year age limit are unchanged
+
+---
+
+## [terms-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- First version: the terms AJ, Honne, Kaido, Lore Spawner and Study Guild have in common
+
+---
+
+## [notice-and-action-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened; the procedure is unchanged
 
 ---
 

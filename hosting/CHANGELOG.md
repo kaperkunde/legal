@@ -27,6 +27,14 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
+## [hosting-subprocessors-2027.1] — 2027-01-01
+
+**Effective date:** 1 January 2027
+
+- Shortened; the subprocessors are unchanged
+
+---
+
 ## [hosting-tos-2026.6] — 2026-12-18
 
 **Effective date:** 18 December 2026
