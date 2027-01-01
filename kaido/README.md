@@ -5,7 +5,7 @@ Kaperkunde takes bug reports and requests about its apps. Kaido is open source
 ([github.com/kaperkunde/kaido](https://github.com/kaperkunde/kaido)); these documents cover
 Kaperkunde's own install and nobody else's.
 
-**Effective date: 22 December 2026** · [Repository overview](../README.md)
+**Effective date: 1 January 2027** · [Repository overview](../README.md)
 
 ---
 

@@ -1,6 +1,6 @@
 # Kaido Privacy Notice
 
-**Effective date:** 28 December 2026  
+**Effective date:** 1 January 2027  
 **Controller:** Kaperkunde  
 **KVK number:** 42061326  
 **VAT number:** NL005465494B06  
@@ -45,8 +45,8 @@ person reads it.
   choose whether to give an email address.
 - **An app you were using.** The app sends the report to Kaido for you. It sends the text, an id
   that stands for you in that app (not your name), your email address if the app passes it on and
-  whether the app vouches for it, and any details about the report the app attaches. What the app
-  itself holds about you is covered by that app's own notice.
+  whether the app vouches for it, and any details about the report or log files the app attaches.
+  What the app itself holds about you is covered by that app's own notice.
 - **GitHub.** Where an app's repository is linked, an issue or a comment posted there is taken in
   as a report, with the GitHub username of whoever wrote it. GitHub's own terms apply to what you
   post there.
@@ -58,6 +58,9 @@ person reads it.
 - **Your report.** The text, when it arrived, which app it is about, how it reached us, the
   details an app attached, and any replies you send. Do not put passwords, secrets or other
   people's personal details in a report.
+- **Log files an app attached.** What the app recorded about its own working; the app's notice says
+  what that is. Before we store one, a program takes out what looks like a secret or an email
+  address, which can miss some.
 - **Who sent it.** The id the app gave, or your GitHub username, or your email address, and, if
   you gave one, the address and whether you confirmed it. With it: how trusted the report is, how
   many reports came from the same sender, how many were judged to be spam, and whether the sender
@@ -94,6 +97,8 @@ Much of the sorting is done by AI, without a person reading along first.
    duplicate, leave it open, pass it to a fix, or pass it to a person.
 3. **Fixing.** When an issue is to be fixed, the text of its reports may be given to Claude Code,
    Anthropic's coding agent, running on Kaperkunde's own Claude account, which works on the code.
+   It can also read the log files that came with them. The reviewer in step 2 is told only their
+   names and sizes.
 
 We do not add your email address or the id that stands for you to what is sent to these
 providers. What you write is sent as you wrote it, so whatever is in your words goes with them.
@@ -125,7 +130,7 @@ writing to **privacy@kaperkun.de**.
   problem you reported. Where a repository is public, so is all of this.
 - **The app you reported from.** When there is news on an issue you follow through an app, Kaido
   sends that app a signed message so it can tell you.
-- **Our administrators** see the reports, senders and history.
+- **Our administrators** see the reports, log files, senders and history.
 
 ---
 
@@ -167,16 +172,17 @@ they are rotated.
 | What | How long |
 |---|---|
 | Reports, senders, issues and their history | No fixed period: they are the record of what was wrong and what was done, and are kept while the app they concern is supported, or until you ask us to delete yours |
+| Log files that came with a report | 30 days, then they are deleted automatically, or sooner with the report |
 | Email addresses of senders and followers | As the reports and follows they belong to |
 | Counts kept in memory to limit floods | Until the window passes or the program restarts |
 | Administrator accounts | Until the account is removed |
 | Server logs | Until they are rotated |
 
-Nothing is deleted automatically. Ask **privacy@kaperkun.de** to delete your reports and your
-email address and we do so within 30 days. We may keep the little that is needed to keep a block
-on an abusive sender in place. Copies already on GitHub, in another app or in a mailbox are
-removed by us where we control them; what other people have copied we cannot recall. Deleted data
-can remain for a time in backups until they expire or are overwritten.
+Nothing else about your report is deleted automatically. Ask **privacy@kaperkun.de** to delete
+your reports and your email address and we do so within 30 days. We may keep the little that is
+needed to keep a block on an abusive sender in place. Copies already on GitHub, in another app or
+in a mailbox are removed by us where we control them; what other people have copied we cannot
+recall. Deleted data can remain for a time in backups until they expire or are overwritten.
 
 ---
 
