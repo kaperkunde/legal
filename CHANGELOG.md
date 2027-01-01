@@ -32,7 +32,7 @@ When publishing a new version, commit the change, create the tag, push both, and
 
 ---
 
-## [privacy-2027.2] — 2027-01-01
+## [privacy-2027.1] — 2027-01-01
 
 **Effective date:** 1 January 2027
 
